@@ -72,62 +72,368 @@ export const mockServices = [
   {
     _id: '1',
     arabicName: 'شركة نقل عفش',
-    englishName: 'Furniture Moving Company',
-    englishSlug: 'furniture-moving-company',
+    englishName: 'Furniture Moving',
+    englishSlug: 'furniture-moving',
     popularity: 100,
     icon: 'truck',
     category: 'moving'
   },
   {
     _id: '2',
-    arabicName: 'نقل عفش مع الفك والتركيب',
-    englishName: 'Furniture Moving with Disassembly and Assembly',
-    englishSlug: 'furniture-moving-with-disassembly-assembly',
-    popularity: 90,
-    icon: 'tools',
+    arabicName: 'نقل منازل',
+    englishName: 'House Moving',
+    englishSlug: 'house-moving',
+    popularity: 95,
+    icon: 'home',
     category: 'moving'
   },
   {
     _id: '3',
-    arabicName: 'نقل عفش مع التغليف',
-    englishName: 'Furniture Moving with Packaging',
-    englishSlug: 'furniture-moving-with-packaging',
-    popularity: 80,
-    icon: 'box',
+    arabicName: 'نقل فلل',
+    englishName: 'Villa Moving',
+    englishSlug: 'villa-moving',
+    popularity: 90,
+    icon: 'home',
     category: 'moving'
   },
   {
     _id: '4',
-    arabicName: 'شركة تخزين اثاث',
-    englishName: 'Furniture Storage Company',
-    englishSlug: 'furniture-storage-company',
+    arabicName: 'نقل شقق',
+    englishName: 'Apartment Moving',
+    englishSlug: 'apartment-moving',
+    popularity: 88,
+    icon: 'building',
+    category: 'moving'
+  },
+  {
+    _id: '5',
+    arabicName: 'نقل مكاتب',
+    englishName: 'Office Moving',
+    englishSlug: 'office-moving',
+    popularity: 85,
+    icon: 'briefcase',
+    category: 'moving'
+  },
+  {
+    _id: '6',
+    arabicName: 'نقل محلات',
+    englishName: 'Shop Moving',
+    englishSlug: 'shop-moving',
+    popularity: 82,
+    icon: 'store',
+    category: 'moving'
+  },
+  {
+    _id: '7',
+    arabicName: 'نقل مستودعات',
+    englishName: 'Warehouse Moving',
+    englishSlug: 'warehouse-moving',
+    popularity: 80,
+    icon: 'warehouse',
+    category: 'moving'
+  },
+  {
+    _id: '8',
+    arabicName: 'نقل شركات',
+    englishName: 'Company Moving',
+    englishSlug: 'company-moving',
+    popularity: 78,
+    icon: 'building',
+    category: 'moving'
+  },
+  {
+    _id: '9',
+    arabicName: 'نقل فنادق',
+    englishName: 'Hotel Moving',
+    englishSlug: 'hotel-moving',
+    popularity: 75,
+    icon: 'hotel',
+    category: 'moving'
+  },
+  {
+    _id: '10',
+    arabicName: 'نقل مع التركيب',
+    englishName: 'Moving with Assembly',
+    englishSlug: 'moving-with-assembly',
+    popularity: 72,
+    icon: 'tools',
+    category: 'moving'
+  },
+  {
+    _id: '11',
+    arabicName: 'نقل مع الفك',
+    englishName: 'Moving with Disassembly',
+    englishSlug: 'moving-with-disassembly',
     popularity: 70,
+    icon: 'tools',
+    category: 'moving'
+  },
+  {
+    _id: '12',
+    arabicName: 'نقل مع التأمين',
+    englishName: 'Moving with Insurance',
+    englishSlug: 'moving-with-insurance',
+    popularity: 68,
+    icon: 'shield',
+    category: 'moving'
+  },
+  {
+    _id: '13',
+    arabicName: 'نقل مع الضمان',
+    englishName: 'Moving with Guarantee',
+    englishSlug: 'moving-with-guarantee',
+    popularity: 65,
+    icon: 'check-circle',
+    category: 'moving'
+  },
+  {
+    _id: '14',
+    arabicName: 'نقل أثاث ثقيل',
+    englishName: 'Heavy Furniture Moving',
+    englishSlug: 'heavy-furniture-moving',
+    popularity: 62,
+    icon: 'weight',
+    category: 'moving'
+  },
+  {
+    _id: '15',
+    arabicName: 'نقل مع التغليف',
+    englishName: 'Moving with Packaging',
+    englishSlug: 'moving-with-packaging',
+    popularity: 60,
+    icon: 'box',
+    category: 'moving'
+  },
+  {
+    _id: '16',
+    arabicName: 'نقل مع التخزين',
+    englishName: 'Moving with Storage',
+    englishSlug: 'moving-with-storage',
+    popularity: 58,
     icon: 'warehouse',
     category: 'storage'
   },
   {
-    _id: '5',
-    arabicName: 'ونش رفع اثاث',
-    englishName: 'Furniture Lifting Crane',
-    englishSlug: 'furniture-lifting-crane',
-    popularity: 60,
+    _id: '17',
+    arabicName: 'نقل مع العمال',
+    englishName: 'Moving with Workers',
+    englishSlug: 'moving-with-workers',
+    popularity: 55,
+    icon: 'users',
+    category: 'moving'
+  },
+  {
+    _id: '18',
+    arabicName: 'نقل بالشاحنات',
+    englishName: 'Moving with Trucks',
+    englishSlug: 'moving-with-trucks',
+    popularity: 52,
+    icon: 'truck',
+    category: 'moving'
+  },
+  {
+    _id: '19',
+    arabicName: 'نقل مع التنظيف',
+    englishName: 'Moving with Cleaning',
+    englishSlug: 'moving-with-cleaning',
+    popularity: 50,
+    icon: 'broom',
+    category: 'moving'
+  },
+  {
+    _id: '20',
+    arabicName: 'نقل دولي',
+    englishName: 'International Moving',
+    englishSlug: 'international-moving',
+    popularity: 48,
+    icon: 'globe',
+    category: 'moving'
+  },
+  {
+    _id: '21',
+    arabicName: 'نقل بين المدن',
+    englishName: 'Intercity Moving',
+    englishSlug: 'intercity-moving',
+    popularity: 45,
+    icon: 'road',
+    category: 'moving'
+  },
+  {
+    _id: '22',
+    arabicName: 'نقل محلي',
+    englishName: 'Local Moving',
+    englishSlug: 'local-moving',
+    popularity: 42,
+    icon: 'map-marker',
+    category: 'moving'
+  },
+  {
+    _id: '23',
+    arabicName: 'نقل سريع',
+    englishName: 'Express Moving',
+    englishSlug: 'express-moving',
+    popularity: 40,
+    icon: 'bolt',
+    category: 'moving'
+  },
+  {
+    _id: '24',
+    arabicName: 'نقل آمن',
+    englishName: 'Safe Moving',
+    englishSlug: 'safe-moving',
+    popularity: 38,
+    icon: 'lock',
+    category: 'moving'
+  },
+  {
+    _id: '25',
+    arabicName: 'نقل بالونش',
+    englishName: 'Crane Moving',
+    englishSlug: 'crane-moving',
+    popularity: 35,
     icon: 'crane',
     category: 'equipment'
   },
   {
-    _id: '6',
-    arabicName: 'شركات نقل العفش',
-    englishName: 'Moving Companies',
-    englishSlug: 'moving-companies',
-    popularity: 95,
-    icon: 'building',
-    category: 'moving'
+    _id: '26',
+    arabicName: 'نقل بيانو',
+    englishName: 'Piano Moving',
+    englishSlug: 'piano-moving',
+    popularity: 32,
+    icon: 'music',
+    category: 'specialty'
+  },
+  {
+    _id: '27',
+    arabicName: 'نقل تحف',
+    englishName: 'Antique Moving',
+    englishSlug: 'antique-moving',
+    popularity: 30,
+    icon: 'gem',
+    category: 'specialty'
+  },
+  {
+    _id: '28',
+    arabicName: 'نقل أعمال فنية',
+    englishName: 'Art Moving',
+    englishSlug: 'art-moving',
+    popularity: 28,
+    icon: 'paint-brush',
+    category: 'specialty'
+  },
+  {
+    _id: '29',
+    arabicName: 'نقل صالات رياضية',
+    englishName: 'Gym Moving',
+    englishSlug: 'gym-moving',
+    popularity: 25,
+    icon: 'dumbbell',
+    category: 'specialty'
+  },
+  {
+    _id: '30',
+    arabicName: 'نقل طاولات بلياردو',
+    englishName: 'Pool Table Moving',
+    englishSlug: 'pool-table-moving',
+    popularity: 22,
+    icon: 'table',
+    category: 'specialty'
+  },
+  {
+    _id: '31',
+    arabicName: 'نقل مستشفيات',
+    englishName: 'Hospital Moving',
+    englishSlug: 'hospital-moving',
+    popularity: 20,
+    icon: 'hospital',
+    category: 'commercial'
+  },
+  {
+    _id: '32',
+    arabicName: 'نقل مدارس',
+    englishName: 'School Moving',
+    englishSlug: 'school-moving',
+    popularity: 18,
+    icon: 'school',
+    category: 'commercial'
+  },
+  {
+    _id: '33',
+    arabicName: 'نقل مطاعم',
+    englishName: 'Restaurant Moving',
+    englishSlug: 'restaurant-moving',
+    popularity: 15,
+    icon: 'utensils',
+    category: 'commercial'
+  },
+  {
+    _id: '34',
+    arabicName: 'نقل مولات',
+    englishName: 'Mall Moving',
+    englishSlug: 'mall-moving',
+    popularity: 12,
+    icon: 'shopping-cart',
+    category: 'commercial'
+  },
+  {
+    _id: '35',
+    arabicName: 'نقل مصانع',
+    englishName: 'Factory Moving',
+    englishSlug: 'factory-moving',
+    popularity: 10,
+    icon: 'industry',
+    category: 'commercial'
+  },
+  {
+    _id: '36',
+    arabicName: 'نقل مواقع بناء',
+    englishName: 'Construction Moving',
+    englishSlug: 'construction-moving',
+    popularity: 8,
+    icon: 'hard-hat',
+    category: 'commercial'
+  },
+  {
+    _id: '37',
+    arabicName: 'نقل حدائق',
+    englishName: 'Garden Moving',
+    englishSlug: 'garden-moving',
+    popularity: 5,
+    icon: 'leaf',
+    category: 'specialty'
+  },
+  {
+    _id: '38',
+    arabicName: 'نقل مساجد',
+    englishName: 'Mosque Moving',
+    englishSlug: 'mosque-moving',
+    popularity: 4,
+    icon: 'mosque',
+    category: 'specialty'
+  },
+  {
+    _id: '39',
+    arabicName: 'نقل مكتبات',
+    englishName: 'Library Moving',
+    englishSlug: 'library-moving',
+    popularity: 3,
+    icon: 'book',
+    category: 'specialty'
+  },
+  {
+    _id: '40',
+    arabicName: 'نقل مختبرات',
+    englishName: 'Laboratory Moving',
+    englishSlug: 'laboratory-moving',
+    popularity: 2,
+    icon: 'flask',
+    category: 'specialty'
   }
 ];
 
 // Mock places data
 export const mockPlaces = [
-  // Riyadh - Furniture Moving Company
+  // Riyadh - Furniture Moving
   {
     _id: '1',
     name: 'شركة النقل السريع',
@@ -142,7 +448,7 @@ export const mockPlaces = [
       lng: 46.6753
     },
     citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
@@ -160,12 +466,12 @@ export const mockPlaces = [
       lng: 46.6853
     },
     citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Jeddah - Furniture Moving Company
+  // Jeddah - Furniture Moving
   {
     _id: '2',
     name: 'مؤسسة نقل الأثاث',
@@ -180,7 +486,7 @@ export const mockPlaces = [
       lng: 39.1925
     },
     citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
@@ -198,12 +504,12 @@ export const mockPlaces = [
       lng: 39.2025
     },
     citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Makkah - Furniture Moving Company
+  // Makkah - Furniture Moving
   {
     _id: '3',
     name: 'شركة النقل الأمين',
@@ -218,12 +524,12 @@ export const mockPlaces = [
       lng: 39.8579
     },
     citySlug: 'makkah',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Dammam - Furniture Moving Company
+  // Dammam - Furniture Moving
   {
     _id: '4',
     name: 'شركة الدمام للنقل',
@@ -238,12 +544,12 @@ export const mockPlaces = [
       lng: 50.0888
     },
     citySlug: 'dammam',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Madinah - Furniture Moving Company
+  // Madinah - Furniture Moving
   {
     _id: '5',
     name: 'شركة المدينة للنقل',
@@ -258,12 +564,12 @@ export const mockPlaces = [
       lng: 39.5692
     },
     citySlug: 'madinah',
-    serviceSlug: 'furniture-moving-company',
+    serviceSlug: 'furniture-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Riyadh - Furniture Moving with Disassembly and Assembly
+  // Riyadh - Moving with Disassembly
   {
     _id: '6',
     name: 'شركة الفك والتركيب',
@@ -278,12 +584,12 @@ export const mockPlaces = [
       lng: 46.6853
     },
     citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving-with-disassembly-assembly',
+    serviceSlug: 'moving-with-disassembly',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Jeddah - Furniture Moving with Disassembly and Assembly
+  // Jeddah - Moving with Disassembly
   {
     _id: '7',
     name: 'مؤسسة الفك والتركيب',
@@ -298,12 +604,12 @@ export const mockPlaces = [
       lng: 39.2025
     },
     citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving-with-disassembly-assembly',
+    serviceSlug: 'moving-with-disassembly',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Riyadh - Furniture Moving with Packaging
+  // Riyadh - Moving with Packaging
   {
     _id: '8',
     name: 'شركة التغليف المتميزة',
@@ -318,12 +624,12 @@ export const mockPlaces = [
       lng: 46.6753
     },
     citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving-with-packaging',
+    serviceSlug: 'moving-with-packaging',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Jeddah - Furniture Moving with Packaging
+  // Jeddah - Moving with Packaging
   {
     _id: '9',
     name: 'مؤسسة التغليف الذهبية',
@@ -338,12 +644,12 @@ export const mockPlaces = [
       lng: 39.1925
     },
     citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving-with-packaging',
+    serviceSlug: 'moving-with-packaging',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Riyadh - Moving Companies
+  // Riyadh - House Moving
   {
     _id: '10',
     name: 'مجموعة شركات النقل المتحدة',
@@ -358,7 +664,7 @@ export const mockPlaces = [
       lng: 46.6853
     },
     citySlug: 'riyadh',
-    serviceSlug: 'moving-companies',
+    serviceSlug: 'house-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
@@ -376,12 +682,12 @@ export const mockPlaces = [
       lng: 46.6953
     },
     citySlug: 'riyadh',
-    serviceSlug: 'moving-companies',
+    serviceSlug: 'house-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Jeddah - Moving Companies
+  // Jeddah - House Moving
   {
     _id: '12',
     name: 'اتحاد شركات النقل بجدة',
@@ -396,12 +702,12 @@ export const mockPlaces = [
       lng: 39.2125
     },
     citySlug: 'jeddah',
-    serviceSlug: 'moving-companies',
+    serviceSlug: 'house-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Makkah - Moving Companies
+  // Makkah - House Moving
   {
     _id: '13',
     name: 'مجموعة شركات نقل مكة',
@@ -416,12 +722,12 @@ export const mockPlaces = [
       lng: 39.8679
     },
     citySlug: 'makkah',
-    serviceSlug: 'moving-companies',
+    serviceSlug: 'house-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   },
   
-  // Dammam - Moving Companies
+  // Dammam - House Moving
   {
     _id: '14',
     name: 'تحالف شركات النقل بالدمام',
@@ -436,7 +742,7 @@ export const mockPlaces = [
       lng: 50.0988
     },
     citySlug: 'dammam',
-    serviceSlug: 'moving-companies',
+    serviceSlug: 'house-moving',
     createdAt: new Date(),
     updatedAt: new Date()
   }
