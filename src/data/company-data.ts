@@ -26,6 +26,8 @@ export interface CompanyData {
 // Map of Arabic service names to English slugs
 const serviceNameToSlugMap: Record<string, string> = {
   'نقل عفش': 'furniture-moving',
+  'شركة نقل عفش عمالة فلبينية': 'filipino-labor-moving',
+  'نقل عفش عمالة فلبينية': 'filipino-labor-moving',
   'نقل منازل': 'house-moving',
   'نقل فلل': 'villa-moving',
   'نقل شقق': 'apartment-moving',
@@ -88,6 +90,21 @@ export const companies: CompanyData[] = [
     reviews: 230,
     phone: '0500000000',
     address: 'جدة، المملكة العربية السعودية',
+    featured: true,
+    active: true
+  },
+  {
+    id: 'riyadh-3',
+    cityName: 'riyadh',
+    companyName: 'شركة نقل عفش عمالة فلبينية',
+    shortDescription: 'خدمات نقل عفش احترافية بأيدي عمالة فلبينية مدربة',
+    images: ['/images/placeholder-business.jpg'],
+    services: ['نقل عفش عمالة فلبينية', 'فك وتركيب', 'تغليف'],
+    serviceTypes: ['filipino-labor-moving', 'moving-with-assembly', 'moving-with-packaging'],
+    rating: 4.9,
+    reviews: 175,
+    phone: '0500000003',
+    address: 'حي العليا، الرياض، المملكة العربية السعودية',
     featured: true,
     active: true
   },
