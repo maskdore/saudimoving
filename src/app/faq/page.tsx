@@ -2,6 +2,7 @@ import React from 'react';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import FaqContent from './FaqContent';
+import { faqCategories } from './faqData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -10,9 +11,6 @@ export const metadata: Metadata = {
 };
 
 export default function FaqPage() {
-  // Import FAQ data inside component to avoid page export issues
-  const { faqCategories } = require('./faqData');
-  
   // Generate structured data for SEO
   const structuredData = {
     '@context': 'https://schema.org',
