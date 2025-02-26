@@ -83,16 +83,56 @@ export async function generateMetadata(
   };
 }
 
-// Get city and service data from the database
+// Get city and service data from the database or mock data
 async function getCityAndService(citySlug: string, serviceSlug: string) {
   try {
-    // Cities and services are in the primary database
-    const { db } = await connectToDatabase('cities');
+    // Try to get from database first
+    try {
+      // Cities and services are in the primary database
+      const { db } = await connectToDatabase('cities');
+      
+      const city = await db.collection('cities').findOne({ englishSlug: citySlug });
+      const service = await db.collection('services').findOne({ englishSlug: serviceSlug });
+      
+      // If both city and service are found in the database, return them
+      if (city && service) {
+        return { city, service };
+      }
+      
+      // If only city is found, try to get service from mock data
+      if (city) {
+        // Import getMockServiceBySlug dynamically to avoid circular dependencies
+        const { getMockServiceBySlug } = await import('@/lib/mock-data');
+        const mockService = getMockServiceBySlug(serviceSlug);
+        
+        if (mockService) {
+          return { city, service: mockService };
+        }
+      }
+      
+      // If only service is found, try to get city from mock data
+      if (service) {
+        // Import getMockCityBySlug dynamically to avoid circular dependencies
+        const { getMockCityBySlug } = await import('@/lib/mock-data');
+        const mockCity = getMockCityBySlug(citySlug);
+        
+        if (mockCity) {
+          return { city: mockCity, service };
+        }
+      }
+    } catch (dbError) {
+      console.error('Error connecting to database:', dbError);
+      // Fall back to mock data if database connection fails
+    }
     
-    const city = await db.collection('cities').findOne({ englishSlug: citySlug });
-    const service = await db.collection('services').findOne({ englishSlug: serviceSlug });
+    // If we get here, either the database connection failed or one or both of city and service were not found
+    // Try to get both from mock data
+    const { getMockCityBySlug, getMockServiceBySlug } = await import('@/lib/mock-data');
     
-    return { city, service };
+    const mockCity = getMockCityBySlug(citySlug);
+    const mockService = getMockServiceBySlug(serviceSlug);
+    
+    return { city: mockCity, service: mockService };
   } catch (error) {
     console.error('Error fetching city and service:', error);
     return { city: null, service: null };
@@ -102,31 +142,58 @@ async function getCityAndService(citySlug: string, serviceSlug: string) {
 // Get top cities and services for related links
 async function getTopCitiesAndServices() {
   try {
-    // Cities and services are in the primary database
-    const { db } = await connectToDatabase('cities');
+    try {
+      // Cities and services are in the primary database
+      const { db } = await connectToDatabase('cities');
+      
+      // Get top 20 cities
+      const citiesResult = await db.collection('cities')
+        .find({})
+        .sort({ population: -1 }) // Sort by population if available
+        .limit(20)
+        .toArray();
+      
+      // Get top 20 services
+      const servicesResult = await db.collection('services')
+        .find({})
+        .limit(20)
+        .toArray();
+      
+      // If we have results from the database, use them
+      if (citiesResult.length > 0 && servicesResult.length > 0) {
+        // Map the results to the expected types
+        const topCities = citiesResult.map(city => ({
+          englishSlug: city.englishSlug as string,
+          arabicName: city.arabicName as string
+        }));
+        
+        const topServices = servicesResult.map(service => ({
+          englishSlug: service.englishSlug as string,
+          arabicName: service.arabicName as string
+        }));
+        
+        return { topCities, topServices };
+      }
+    } catch (dbError) {
+      console.error('Error connecting to database for top cities and services:', dbError);
+      // Fall back to mock data if database connection fails
+    }
     
-    // Get top 20 cities
-    const citiesResult = await db.collection('cities')
-      .find({})
-      .sort({ population: -1 }) // Sort by population if available
-      .limit(20)
-      .toArray();
+    // If we get here, either the database connection failed or we didn't get results
+    // Try to get from mock data
+    const { getMockCities, getMockServices } = await import('@/lib/mock-data');
     
-    // Get top 20 services
-    const servicesResult = await db.collection('services')
-      .find({})
-      .limit(20)
-      .toArray();
+    const mockCities = getMockCities(20);
+    const mockServices = getMockServices(20);
     
-    // Map the results to the expected types
-    const topCities = citiesResult.map(city => ({
-      englishSlug: city.englishSlug as string,
-      arabicName: city.arabicName as string
+    const topCities = mockCities.map(city => ({
+      englishSlug: city.englishSlug,
+      arabicName: city.arabicName
     }));
     
-    const topServices = servicesResult.map(service => ({
-      englishSlug: service.englishSlug as string,
-      arabicName: service.arabicName as string
+    const topServices = mockServices.map(service => ({
+      englishSlug: service.englishSlug,
+      arabicName: service.arabicName
     }));
     
     return { topCities, topServices };
