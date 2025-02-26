@@ -6,6 +6,18 @@
 // Mock cities data
 export const mockCities = [
   {
+    _id: '11',
+    arabicName: 'الباحة',
+    englishName: 'Al-Baha',
+    englishSlug: 'al-baha',
+    region: 'الغربية',
+    population: 500000,
+    coordinates: {
+      lat: 20.0169,
+      lng: 41.4675
+    }
+  },
+  {
     _id: '1',
     arabicName: 'الرياض',
     englishName: 'Riyadh',
@@ -64,6 +76,66 @@ export const mockCities = [
       lat: 26.4207,
       lng: 50.0888
     }
+  },
+  {
+    _id: '6',
+    arabicName: 'الطائف',
+    englishName: 'Taif',
+    englishSlug: 'taif',
+    region: 'الغربية',
+    population: 1000000,
+    coordinates: {
+      lat: 21.2667,
+      lng: 40.4167
+    }
+  },
+  {
+    _id: '7',
+    arabicName: 'الخبر',
+    englishName: 'Khobar',
+    englishSlug: 'khobar',
+    region: 'الشرقية',
+    population: 900000,
+    coordinates: {
+      lat: 26.2794,
+      lng: 50.2083
+    }
+  },
+  {
+    _id: '8',
+    arabicName: 'تبوك',
+    englishName: 'Tabuk',
+    englishSlug: 'tabuk',
+    region: 'الشمالية',
+    population: 800000,
+    coordinates: {
+      lat: 28.3998,
+      lng: 36.5714
+    }
+  },
+  {
+    _id: '9',
+    arabicName: 'بريدة',
+    englishName: 'Buraidah',
+    englishSlug: 'buraidah',
+    region: 'القصيم',
+    population: 700000,
+    coordinates: {
+      lat: 26.3333,
+      lng: 43.9667
+    }
+  },
+  {
+    _id: '10',
+    arabicName: 'الهفوف',
+    englishName: 'Hofuf',
+    englishSlug: 'hofuf',
+    region: 'الشرقية',
+    population: 650000,
+    coordinates: {
+      lat: 25.3647,
+      lng: 49.5885
+    }
   }
 ];
 
@@ -90,8 +162,8 @@ export const mockServices = [
   {
     _id: '41',
     arabicName: 'شركات نقل',
-    englishName: 'Moving Companies',
-    englishSlug: 'moving-companies',
+    englishName: 'Moving Company',
+    englishSlug: 'moving-company',
     popularity: 98,
     icon: 'truck',
     category: 'moving'
@@ -453,6 +525,22 @@ export const mockServices = [
 function generateMockPlaces() {
   const cities = [
     {
+      slug: 'al-baha',
+      arabicName: 'الباحة',
+      locations: [
+        { lat: 20.0169, lng: 41.4675 },
+        { lat: 20.0269, lng: 41.4775 },
+        { lat: 20.0369, lng: 41.4875 },
+        { lat: 20.0469, lng: 41.4975 }
+      ],
+      addresses: [
+        'شارع الملك فهد، الباحة',
+        'حي الخالدية، الباحة',
+        'حي النزهة، الباحة',
+        'حي الروضة، الباحة'
+      ]
+    },
+    {
       slug: 'riyadh',
       arabicName: 'الرياض',
       locations: [
@@ -504,6 +592,22 @@ function generateMockPlaces() {
       ]
     },
     {
+      slug: 'madinah',
+      arabicName: 'المدينة المنورة',
+      locations: [
+        { lat: 24.5247, lng: 39.5692 },
+        { lat: 24.5347, lng: 39.5792 },
+        { lat: 24.5447, lng: 39.5892 },
+        { lat: 24.5547, lng: 39.5992 }
+      ],
+      addresses: [
+        'شارع قباء، المدينة المنورة',
+        'حي العنابس، المدينة المنورة',
+        'حي العوالي، المدينة المنورة',
+        'حي الحرم، المدينة المنورة'
+      ]
+    },
+    {
       slug: 'dammam',
       arabicName: 'الدمام',
       locations: [
@@ -520,19 +624,83 @@ function generateMockPlaces() {
       ]
     },
     {
-      slug: 'madinah',
-      arabicName: 'المدينة المنورة',
+      slug: 'taif',
+      arabicName: 'الطائف',
       locations: [
-        { lat: 24.5247, lng: 39.5692 },
-        { lat: 24.5347, lng: 39.5792 },
-        { lat: 24.5447, lng: 39.5892 },
-        { lat: 24.5547, lng: 39.5992 }
+        { lat: 21.2667, lng: 40.4167 },
+        { lat: 21.2767, lng: 40.4267 },
+        { lat: 21.2867, lng: 40.4367 },
+        { lat: 21.2967, lng: 40.4467 }
       ],
       addresses: [
-        'شارع قباء، المدينة المنورة',
-        'حي العنابس، المدينة المنورة',
-        'حي العوالي، المدينة المنورة',
-        'حي الحرم، المدينة المنورة'
+        'شارع الملك فهد، الطائف',
+        'حي الشهداء، الطائف',
+        'حي شبرا، الطائف',
+        'حي الفيصلية، الطائف'
+      ]
+    },
+    {
+      slug: 'khobar',
+      arabicName: 'الخبر',
+      locations: [
+        { lat: 26.2794, lng: 50.2083 },
+        { lat: 26.2894, lng: 50.2183 },
+        { lat: 26.2994, lng: 50.2283 },
+        { lat: 26.3094, lng: 50.2383 }
+      ],
+      addresses: [
+        'شارع الملك فهد، الخبر',
+        'حي العقربية، الخبر',
+        'حي الثقبة، الخبر',
+        'حي اليرموك، الخبر'
+      ]
+    },
+    {
+      slug: 'tabuk',
+      arabicName: 'تبوك',
+      locations: [
+        { lat: 28.3998, lng: 36.5714 },
+        { lat: 28.4098, lng: 36.5814 },
+        { lat: 28.4198, lng: 36.5914 },
+        { lat: 28.4298, lng: 36.6014 }
+      ],
+      addresses: [
+        'شارع الملك فهد، تبوك',
+        'حي المروج، تبوك',
+        'حي السليمانية، تبوك',
+        'حي الورود، تبوك'
+      ]
+    },
+    {
+      slug: 'buraidah',
+      arabicName: 'بريدة',
+      locations: [
+        { lat: 26.3333, lng: 43.9667 },
+        { lat: 26.3433, lng: 43.9767 },
+        { lat: 26.3533, lng: 43.9867 },
+        { lat: 26.3633, lng: 43.9967 }
+      ],
+      addresses: [
+        'شارع الملك فهد، بريدة',
+        'حي الصفراء، بريدة',
+        'حي الريان، بريدة',
+        'حي النقع، بريدة'
+      ]
+    },
+    {
+      slug: 'hofuf',
+      arabicName: 'الهفوف',
+      locations: [
+        { lat: 25.3647, lng: 49.5885 },
+        { lat: 25.3747, lng: 49.5985 },
+        { lat: 25.3847, lng: 49.6085 },
+        { lat: 25.3947, lng: 49.6185 }
+      ],
+      addresses: [
+        'شارع الملك فهد، الهفوف',
+        'حي المبرز، الهفوف',
+        'حي الفيصلية، الهفوف',
+        'حي الخالدية، الهفوف'
       ]
     }
   ];
