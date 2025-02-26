@@ -10,9 +10,12 @@ const nextConfig = {
     ignoreDuringBuilds: true,
   },
   
-  // Configure image domains
+  // Configure image domains and options
   images: {
-    domains: ['maps.googleapis.com', 'placehold.co'],
+    domains: ['maps.googleapis.com', 'placehold.co', 'lh3.googleusercontent.com', 'via.placeholder.com'],
+    dangerouslyAllowSVG: true,
+    contentDispositionType: 'attachment',
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
 };
 

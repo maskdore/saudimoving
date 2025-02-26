@@ -52,6 +52,11 @@ export default function EnhancedBusinessCard({ business, featured = false }: Enh
     if (business.photos && business.photos.length > 0 && business.photos[0].photo_reference) {
       // If the photo reference is already a full URL
       if (business.photos[0].photo_reference.startsWith('http')) {
+        // For Google content URLs, use a more reliable format
+        if (business.photos[0].photo_reference.includes('googleusercontent.com')) {
+          // Use a more reliable image size parameter
+          return business.photos[0].photo_reference.split('=')[0] + '=w400-h300-s';
+        }
         return business.photos[0].photo_reference;
       }
       
@@ -61,11 +66,19 @@ export default function EnhancedBusinessCard({ business, featured = false }: Enh
       }
     }
     
-    // Default placeholder
-    return `https://placehold.co/400x200?text=${encodeURIComponent(business.name)}`;
+    // Default placeholder - use a static image from the public directory
+    return '/images/placeholder-business.jpg';
   };
   
-  const photoUrl = getPhotoUrl();
+  const [photoUrl, setPhotoUrl] = React.useState(getPhotoUrl());
+  const [imageError, setImageError] = React.useState(false);
+  
+  // Handle image loading error
+  const handleImageError = () => {
+    setImageError(true);
+    // Use a static image from the public directory
+    setPhotoUrl('/images/placeholder-business.jpg');
+  };
   
   // Format services based on business types or custom services
   const getServices = () => {
@@ -144,6 +157,7 @@ export default function EnhancedBusinessCard({ business, featured = false }: Enh
           alt={business.name}
           fill
           className="object-cover"
+          onError={handleImageError}
         />
       </div>
       
