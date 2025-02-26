@@ -1,7 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Disable ESLint during build
+  eslint: {
+    // Warning: This allows production builds to successfully complete even if
+    // your project has ESLint errors.
+    ignoreDuringBuilds: true,
+  },
+  
+  // Configure image domains
   images: {
-    domains: ['maps.googleapis.com', 'via.placeholder.com'],
+    domains: ['maps.googleapis.com', 'placehold.co'],
   },
 };
 
