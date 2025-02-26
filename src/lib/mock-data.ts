@@ -113,6 +113,15 @@ export const mockServices = [
     popularity: 60,
     icon: 'crane',
     category: 'equipment'
+  },
+  {
+    _id: '6',
+    arabicName: 'شركات نقل العفش',
+    englishName: 'Moving Companies',
+    englishSlug: 'moving-companies',
+    popularity: 95,
+    icon: 'building',
+    category: 'moving'
   }
 ];
 
@@ -330,6 +339,104 @@ export const mockPlaces = [
     },
     citySlug: 'jeddah',
     serviceSlug: 'furniture-moving-with-packaging',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Riyadh - Moving Companies
+  {
+    _id: '10',
+    name: 'مجموعة شركات النقل المتحدة',
+    address: 'طريق الملك عبدالله، الرياض',
+    phone: '+966 12 345 7000',
+    website: 'https://example.com',
+    rating: 4.8,
+    reviews: 220,
+    photos: ['https://placehold.co/400x300?text=Moving+Companies+Riyadh'],
+    location: {
+      lat: 24.7336,
+      lng: 46.6853
+    },
+    citySlug: 'riyadh',
+    serviceSlug: 'moving-companies',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  {
+    _id: '11',
+    name: 'تحالف شركات النقل السعودية',
+    address: 'حي العليا، الرياض',
+    phone: '+966 12 345 7001',
+    website: 'https://example.com',
+    rating: 4.6,
+    reviews: 180,
+    photos: ['https://placehold.co/400x300?text=Saudi+Moving+Alliance'],
+    location: {
+      lat: 24.7236,
+      lng: 46.6953
+    },
+    citySlug: 'riyadh',
+    serviceSlug: 'moving-companies',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Jeddah - Moving Companies
+  {
+    _id: '12',
+    name: 'اتحاد شركات النقل بجدة',
+    address: 'شارع فلسطين، جدة',
+    phone: '+966 12 345 7002',
+    website: 'https://example.com',
+    rating: 4.7,
+    reviews: 190,
+    photos: ['https://placehold.co/400x300?text=Jeddah+Moving+Union'],
+    location: {
+      lat: 21.4958,
+      lng: 39.2125
+    },
+    citySlug: 'jeddah',
+    serviceSlug: 'moving-companies',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Makkah - Moving Companies
+  {
+    _id: '13',
+    name: 'مجموعة شركات نقل مكة',
+    address: 'شارع إبراهيم الخليل، مكة المكرمة',
+    phone: '+966 12 345 7003',
+    website: 'https://example.com',
+    rating: 4.5,
+    reviews: 160,
+    photos: ['https://placehold.co/400x300?text=Makkah+Moving+Group'],
+    location: {
+      lat: 21.3891,
+      lng: 39.8679
+    },
+    citySlug: 'makkah',
+    serviceSlug: 'moving-companies',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Dammam - Moving Companies
+  {
+    _id: '14',
+    name: 'تحالف شركات النقل بالدمام',
+    address: 'طريق الملك فهد، الدمام',
+    phone: '+966 12 345 7004',
+    website: 'https://example.com',
+    rating: 4.4,
+    reviews: 150,
+    photos: ['https://placehold.co/400x300?text=Dammam+Moving+Alliance'],
+    location: {
+      lat: 26.4307,
+      lng: 50.0988
+    },
+    citySlug: 'dammam',
+    serviceSlug: 'moving-companies',
     createdAt: new Date(),
     updatedAt: new Date()
   }
