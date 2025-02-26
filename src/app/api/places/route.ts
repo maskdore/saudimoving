@@ -15,7 +15,7 @@ export async function GET(request: NextRequest) {
     const serviceSlug = searchParams.get('serviceSlug');
     const nextPageToken = searchParams.get('nextPageToken');
     const forceRefresh = searchParams.get('forceRefresh') === 'true';
-    const limit = parseInt(searchParams.get('limit') || '10', 10); // Default to 10 results
+    const limit = parseInt(searchParams.get('limit') || '1', 10); // Default to 1 result
     const useMockData = searchParams.get('useMockData') === 'true'; // Force using mock data
     
     if (!citySlug || !serviceSlug) {

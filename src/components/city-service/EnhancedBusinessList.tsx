@@ -2,11 +2,12 @@
 
 import React from 'react';
 import EnhancedBusinessCard from '../ui/EnhancedBusinessCard';
-import { getCompaniesByCity, companyToBusiness } from '@/data/company-data';
+import { getCompaniesByCity, getCompaniesByCityAndService, companyToBusiness } from '@/data/company-data';
 
 interface EnhancedBusinessListProps {
   businesses?: any[];
   citySlug?: string;
+  serviceSlug?: string;
   loading?: boolean;
   error?: string;
   useMockCompanies?: boolean;
@@ -15,18 +16,38 @@ interface EnhancedBusinessListProps {
 export default function EnhancedBusinessList({ 
   businesses, 
   citySlug, 
+  serviceSlug,
   loading = false, 
   error, 
-  useMockCompanies = false 
+  useMockCompanies = true // Default to true to always show sheet companies
 }: EnhancedBusinessListProps) {
-  // If useMockCompanies is true and citySlug is provided, get companies from the mock data
+  // Get companies from the sheet data
   const displayBusinesses = React.useMemo(() => {
-    if (useMockCompanies && citySlug) {
-      const companies = getCompaniesByCity(citySlug);
-      return companies.map(company => companyToBusiness(company));
+    let sheetCompanies: any[] = [];
+    let apiBusinesses: any[] = [];
+    
+    // If citySlug and serviceSlug are provided, get companies by city and service
+    if (useMockCompanies && citySlug && serviceSlug) {
+      const companies = getCompaniesByCityAndService(citySlug, serviceSlug);
+      sheetCompanies = companies.map(company => companyToBusiness(company));
     }
-    return businesses || [];
-  }, [businesses, citySlug, useMockCompanies]);
+    // If only citySlug is provided, get all companies in that city
+    else if (useMockCompanies && citySlug) {
+      const companies = getCompaniesByCity(citySlug);
+      sheetCompanies = companies.map(company => companyToBusiness(company));
+    }
+    
+    // Add Google Maps API businesses after sheet companies
+    if (businesses && businesses.length > 0) {
+      // Filter out any API businesses that have the same name as sheet companies
+      // to avoid duplicates
+      const sheetCompanyNames = new Set(sheetCompanies.map(company => company.name));
+      apiBusinesses = businesses.filter(business => !sheetCompanyNames.has(business.name));
+    }
+    
+    // Combine sheet companies and API businesses, with sheet companies first
+    return [...sheetCompanies, ...apiBusinesses];
+  }, [businesses, citySlug, serviceSlug, useMockCompanies]);
 
   if (loading) {
     return (
@@ -36,7 +57,7 @@ export default function EnhancedBusinessList({
     );
   }
 
-  if (error) {
+  if (error && displayBusinesses.length === 0) {
     return (
       <div className="bg-red-50 border border-red-200 text-red-800 rounded-md p-4 my-4">
         <p>{error}</p>
@@ -58,7 +79,7 @@ export default function EnhancedBusinessList({
         <EnhancedBusinessCard 
           key={business.place_id || index} 
           business={business} 
-          featured={index === 0} // Mark the first business as featured
+          featured={business.featured || false} // Use featured flag from business data
         />
       ))}
     </div>

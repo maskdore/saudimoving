@@ -651,21 +651,15 @@ export default async function CityServicePage({ params }: Props) {
             أفضل شركات {service.arabicName} في {city.arabicName}
           </h2>
           
-          {/* Use EnhancedBusinessList for Jeddah and Riyadh, regular BusinessList for other cities */}
-          {(params.city === 'jeddah' || params.city === 'riyadh') ? (
-            <EnhancedBusinessList
-              citySlug={params.city}
-              useMockCompanies={true}
-              loading={false}
-              error={placesData?.error}
-            />
-          ) : (
-            <BusinessList
-              businesses={businesses}
-              loading={false}
-              error={placesData?.error}
-            />
-          )}
+          {/* Use EnhancedBusinessList for all cities */}
+          <EnhancedBusinessList
+            citySlug={params.city}
+            serviceSlug={params.service}
+            businesses={businesses}
+            useMockCompanies={true}
+            loading={false}
+            error={placesData?.error}
+          />
         </section>
         
         {/* Content Section */}
