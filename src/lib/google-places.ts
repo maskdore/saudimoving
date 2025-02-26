@@ -1,6 +1,5 @@
-import { Client, PlaceInputType, Language } from '@googlemaps/google-maps-services-js';
-import { connectToDatabase } from './db/mongodb';
-import Place from '../models/Place';
+import { Client, Language } from '@googlemaps/google-maps-services-js';
+import * as database from './db/database';
 
 // Initialize Google Maps client
 const googleMapsClient = new Client({});
@@ -24,12 +23,9 @@ export async function searchPlaces(
   forceRefresh = false
 ) {
   try {
-    // Connect to the secondary database for places collection
-    const { db } = await connectToDatabase('places');
-    
-    // Check if we have cached results
+    // Find cached results if not forcing refresh
     if (!forceRefresh) {
-      const cachedResults = await db.collection('places').findOne({
+      const cachedResults = await database.findOneDocument('places', {
         citySlug,
         serviceSlug,
         expiresAt: { $gt: new Date() } // Only return if not expired
@@ -124,7 +120,7 @@ export async function searchPlaces(
         })
       );
       
-      // Store the results in MongoDB with TTL
+      // Store the results with TTL
       const expiresAt = new Date();
       expiresAt.setDate(expiresAt.getDate() + 180); // 6 months from now
       
@@ -141,10 +137,9 @@ export async function searchPlaces(
       };
       
       // Use upsert to update if exists or insert if not
-      await db.collection('places').updateOne(
+      await database.updateDocument('places', 
         { citySlug, serviceSlug },
-        { $set: placeData },
-        { upsert: true }
+        placeData
       );
       
       return placeData;
@@ -170,9 +165,6 @@ export async function getNextPageResults(
   nextPageToken: string
 ) {
   try {
-    // Connect to the secondary database for places collection
-    const { db } = await connectToDatabase('places');
-    
     // Call Google Places API with next page token and timeout
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 15000); // 15 second timeout
@@ -200,7 +192,7 @@ export async function getNextPageResults(
     
     if (response.data.status === 'OK' || response.data.status === 'ZERO_RESULTS') {
       // Get the existing document
-      const existingDoc = await db.collection('places').findOne({
+      const existingDoc = await database.findOneDocument('places', {
         citySlug,
         serviceSlug,
       });
@@ -266,14 +258,12 @@ export async function getNextPageResults(
       const updatedResults = [...existingDoc.results, ...enhancedResults];
       
       // Update the document
-      await db.collection('places').updateOne(
+      await database.updateDocument('places',
         { citySlug, serviceSlug },
         {
-          $set: {
-            results: updatedResults,
-            nextPageToken: response.data.next_page_token || null,
-            updatedAt: new Date(),
-          },
+          results: updatedResults,
+          nextPageToken: response.data.next_page_token || null,
+          updatedAt: new Date(),
         }
       );
       
@@ -298,22 +288,17 @@ export async function getNextPageResults(
  */
 export async function refreshExpiringSoonPlaces() {
   try {
-    // Connect to the secondary database for places collection
-    const { db } = await connectToDatabase('places');
-    
     // Calculate the date 7 days from now
     const sevenDaysFromNow = new Date();
     sevenDaysFromNow.setDate(sevenDaysFromNow.getDate() + 7);
     
     // Find places that will expire in the next 7 days
-    const expiringSoonPlaces = await db.collection('places')
-      .find({
-        expiresAt: {
-          $lt: sevenDaysFromNow,
-          $gt: new Date(), // Not expired yet
-        },
-      })
-      .toArray();
+    const expiringSoonPlaces = await database.findDocuments('places', {
+      expiresAt: {
+        $lt: sevenDaysFromNow,
+        $gt: new Date(), // Not expired yet
+      },
+    });
     
     console.log(`Found ${expiringSoonPlaces.length} places that need refreshing`);
     

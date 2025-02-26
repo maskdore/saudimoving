@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { connectToDatabase } from '@/lib/db/mongodb';
+import * as database from '@/lib/db/database';
 import { searchPlaces, getNextPageResults } from '@/lib/google-places';
 import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, getMockServices } from '@/lib/mock-data';
 
@@ -38,12 +38,9 @@ export async function GET(request: NextRequest) {
       
       // Try to connect to MongoDB and get data with a timeout
       const dbPromise = async () => {
-        // Connect to primary database for cities and services
-        const { db: primaryDb } = await connectToDatabase('cities');
-        
         // Get city and service from database
-        const city = await primaryDb.collection('cities').findOne({ englishSlug: citySlug });
-        const service = await primaryDb.collection('services').findOne({ englishSlug: serviceSlug });
+        const city = await database.findOneDocument('cities', { englishSlug: citySlug });
+        const service = await database.findOneDocument('services', { englishSlug: serviceSlug });
         
         if (!city || !service) {
           throw new Error('City or service not found');
