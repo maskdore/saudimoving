@@ -17,6 +17,15 @@ const nextConfig = {
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
+  
+  // Configure webpack to ignore firebase-admin modules
+  webpack: (config, { isServer }) => {
+    if (isServer) {
+      config.resolve.alias['firebase-admin/app'] = false;
+      config.resolve.alias['firebase-admin/firestore'] = false;
+    }
+    return config;
+  },
 };
 
 export default nextConfig;

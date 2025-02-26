@@ -1,5 +1,4 @@
-import { initializeApp, getApps, cert } from 'firebase-admin/app';
-import { getFirestore, Firestore } from 'firebase-admin/firestore';
+import * as admin from 'firebase-admin';
 
 // Firebase service account key (should be stored in environment variables in production)
 const FIREBASE_SERVICE_ACCOUNT = process.env.FIREBASE_SERVICE_ACCOUNT || `{
@@ -16,7 +15,7 @@ const FIREBASE_SERVICE_ACCOUNT = process.env.FIREBASE_SERVICE_ACCOUNT || `{
 }`;
 
 // Global Firestore instance
-let firestoreDb: Firestore | null = null;
+let firestoreDb: admin.firestore.Firestore | null = null;
 
 /**
  * Initialize Firebase Admin SDK and Firestore
@@ -24,7 +23,7 @@ let firestoreDb: Firestore | null = null;
 export function initializeFirestore() {
   try {
     // Check if Firebase is already initialized
-    if (getApps().length === 0) {
+    if (admin.apps.length === 0) {
       // Initialize Firebase Admin SDK
       let serviceAccount;
       
@@ -35,14 +34,14 @@ export function initializeFirestore() {
         throw new Error('Invalid Firebase service account configuration');
       }
       
-      initializeApp({
-        credential: cert(serviceAccount),
+      admin.initializeApp({
+        credential: admin.credential.cert(serviceAccount),
         databaseURL: `https://${serviceAccount.project_id}.firebaseio.com`
       });
     }
     
     // Get Firestore instance
-    firestoreDb = getFirestore();
+    firestoreDb = admin.firestore();
     
     return firestoreDb;
   } catch (error) {
@@ -75,7 +74,7 @@ export function getCollection(collectionName: string) {
  * Convert Firestore document to plain object
  * @param doc Firestore document
  */
-export function convertDocToObject(doc: FirebaseFirestore.DocumentSnapshot) {
+export function convertDocToObject(doc: admin.firestore.DocumentSnapshot) {
   const data = doc.data();
   
   if (!data) {
@@ -92,7 +91,7 @@ export function convertDocToObject(doc: FirebaseFirestore.DocumentSnapshot) {
  * Convert Firestore query snapshot to array of plain objects
  * @param snapshot Firestore query snapshot
  */
-export function convertQueryToArray(snapshot: FirebaseFirestore.QuerySnapshot) {
+export function convertQueryToArray(snapshot: admin.firestore.QuerySnapshot) {
   return snapshot.docs.map(convertDocToObject).filter(Boolean);
 }
 
@@ -167,12 +166,13 @@ export async function deleteDocument(collectionName: string, id: string) {
  */
 export async function queryDocuments(
   collectionName: string,
-  queries: { field: string; operator: FirebaseFirestore.WhereFilterOp; value: any }[] = [],
+  queries: { field: string; operator: admin.firestore.WhereFilterOp; value: any }[] = [],
   limit?: number,
   orderBy?: string,
   orderDirection: 'asc' | 'desc' = 'asc'
 ) {
-  let query = getCollection(collectionName);
+  const collection = getCollection(collectionName);
+  let query: admin.firestore.Query = collection;
   
   // Apply queries
   queries.forEach(q => {

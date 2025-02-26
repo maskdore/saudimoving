@@ -154,7 +154,7 @@ export const mockServices = [
     _id: '42',
     arabicName: 'شركة نقل عفش عمالة فلبينية',
     englishName: 'Filipino Labor Furniture Moving',
-    englishSlug: 'filipino-labor-moving',
+    englishSlug: 'furniture-moving-company',
     popularity: 99,
     icon: 'users',
     category: 'moving'

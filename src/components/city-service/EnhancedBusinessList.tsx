@@ -28,25 +28,33 @@ export default function EnhancedBusinessList({
     
     // If citySlug and serviceSlug are provided, get companies by city and service
     if (useMockCompanies && citySlug && serviceSlug) {
+      console.log(`Getting companies for ${citySlug} and ${serviceSlug}`);
       const companies = getCompaniesByCityAndService(citySlug, serviceSlug);
+      console.log(`Found ${companies.length} companies from sheet for ${citySlug} and ${serviceSlug}`);
       sheetCompanies = companies.map(company => companyToBusiness(company));
     }
     // If only citySlug is provided, get all companies in that city
     else if (useMockCompanies && citySlug) {
+      console.log(`Getting all companies for ${citySlug}`);
       const companies = getCompaniesByCity(citySlug);
+      console.log(`Found ${companies.length} companies from sheet for ${citySlug}`);
       sheetCompanies = companies.map(company => companyToBusiness(company));
     }
     
     // Add Google Maps API businesses after sheet companies
     if (businesses && businesses.length > 0) {
+      console.log(`Found ${businesses.length} businesses from API`);
       // Filter out any API businesses that have the same name as sheet companies
       // to avoid duplicates
       const sheetCompanyNames = new Set(sheetCompanies.map(company => company.name));
       apiBusinesses = businesses.filter(business => !sheetCompanyNames.has(business.name));
+      console.log(`After filtering, ${apiBusinesses.length} API businesses remain`);
     }
     
     // Combine sheet companies and API businesses, with sheet companies first
-    return [...sheetCompanies, ...apiBusinesses];
+    const result = [...sheetCompanies, ...apiBusinesses];
+    console.log(`Total businesses to display: ${result.length}`);
+    return result;
   }, [businesses, citySlug, serviceSlug, useMockCompanies]);
 
   if (loading) {

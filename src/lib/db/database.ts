@@ -1,6 +1,9 @@
 import { connectToDatabase as connectToMongoDB } from './mongodb';
 import * as firestoreDB from './firestore';
-import { WhereFilterOp } from 'firebase-admin/firestore';
+import * as admin from 'firebase-admin';
+
+// Type alias for WhereFilterOp
+type WhereFilterOp = admin.firestore.WhereFilterOp;
 
 // Environment variable to control which database to use
 const USE_FIRESTORE = process.env.USE_FIRESTORE === 'true';
@@ -160,7 +163,8 @@ export async function updateDocument(collectionName: string, query: any, update:
       throw new Error('Document not found');
     }
     
-    return await firestoreDB.updateDocument(collectionName, results[0].id, update);
+    // Non-null assertion since we've checked results.length > 0
+    return await firestoreDB.updateDocument(collectionName, results[0]!.id, update);
   }
 }
 
@@ -191,7 +195,8 @@ export async function deleteDocument(collectionName: string, query: any) {
       throw new Error('Document not found');
     }
     
-    return await firestoreDB.deleteDocument(collectionName, results[0].id);
+    // Non-null assertion since we've checked results.length > 0
+    return await firestoreDB.deleteDocument(collectionName, results[0]!.id);
   }
 }
 

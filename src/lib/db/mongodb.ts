@@ -24,10 +24,18 @@ const options = {
   },
   ssl: true,
   tls: true,
+  tlsInsecure: !isProd, // Only allow insecure connections in development
   tlsAllowInvalidCertificates: !isProd, // Only allow invalid certs in development
   tlsAllowInvalidHostnames: !isProd, // Only allow invalid hostnames in development
+  minVersion: 'TLSv1.2', // Require at least TLSv1.2
+  maxVersion: 'TLSv1.3', // Allow up to TLSv1.3
+  rejectUnauthorized: isProd, // Reject unauthorized connections in production
   connectTimeoutMS: 30000, // 30 seconds
   socketTimeoutMS: 45000, // 45 seconds
+  retryWrites: true,
+  w: 'majority',
+  useNewUrlParser: true,
+  useUnifiedTopology: true,
 };
 
 // Simplified options for local connections
