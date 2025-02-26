@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "دليل شركات نقل العفش في المملكة العربية السعودية | Saudi Moving",
+  title: "دليل شركات نقل العفش في المملكة العربية السعودية | سعودي موفينج",
   description: "دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية مع التقييمات والأسعار",
   keywords: "نقل عفش, شركات نقل العفش, نقل اثاث, السعودية, الرياض, جدة, مكة",
-  authors: [{ name: "Saudi Moving Directory" }],
-  creator: "Saudi Moving Directory",
-  publisher: "Saudi Moving Directory",
+  authors: [{ name: "سعودي موفينج" }],
+  creator: "سعودي موفينج",
+  publisher: "سعودي موفينج",
   formatDetection: {
     email: false,
     telephone: false,

@@ -27,7 +27,7 @@ export default function Header() {
             <Link href="/" className="flex items-center">
               <Image
                 src="/saudimoving_logo.png"
-                alt="Saudi Moving Logo"
+                alt="سعودي موفينج Logo"
                 width={150}
                 height={40}
                 style={{ height: '40px', width: 'auto' }}

@@ -39,7 +39,7 @@ export default function Footer() {
             <Link href="/" className="flex items-center">
               <Image
                 src="/saudimoving_logo.png"
-                alt="Saudi Moving Logo"
+                alt="سعودي موفينج Logo"
                 width={150}
                 height={40}
                 style={{ height: '40px', width: 'auto' }}
@@ -96,7 +96,7 @@ export default function Footer() {
         {/* Copyright */}
         <div className="mt-12 border-t border-gray-700 pt-8">
           <p className="text-base text-gray-300 text-center">
-            &copy; {currentYear} Saudi Moving Directory. جميع الحقوق محفوظة.
+            &copy; {currentYear} سعودي موفينج. جميع الحقوق محفوظة.
           </p>
         </div>
       </div>
