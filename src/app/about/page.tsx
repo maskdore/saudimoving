@@ -5,8 +5,8 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 
 // Generate metadata for the page
 export const metadata: Metadata = {
-  title: 'عن Saudi Moving | دليل شركات نقل العفش في المملكة العربية السعودية',
-  description: 'تعرف على Saudi Moving، الدليل الشامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية',
+  title: 'عن سعودي موفينج | دليل شركات نقل العفش في المملكة العربية السعودية',
+  description: 'تعرف على سعودي موفينج، الدليل الشامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية',
 };
 
 // Main page component
@@ -26,7 +26,7 @@ export default function AboutPage() {
         {/* Page Header */}
         <div className="py-8">
           <h1 className="text-3xl font-bold text-primary mb-4">
-            عن Saudi Moving
+            عن سعودي موفينج
           </h1>
           <p className="text-gray-600 mb-8">
             دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية
@@ -38,11 +38,11 @@ export default function AboutPage() {
           <div>
             <div className="prose max-w-none">
               <p>
-                Saudi Moving هو دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية. نهدف إلى توفير تجربة سهلة وموثوقة للعملاء للعثور على أفضل شركات نقل العفش في مدينتهم.
+                سعودي موفينج هو دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية. نهدف إلى توفير تجربة سهلة وموثوقة للعملاء للعثور على أفضل شركات نقل العفش في مدينتهم.
               </p>
               
               <p>
-                تأسس موقع Saudi Moving في عام 2025 بهدف سد الفجوة بين العملاء وشركات نقل العفش في المملكة العربية السعودية. نحن نؤمن بأن عملية نقل العفش يجب أن تكون سهلة وخالية من التوتر، ولذلك نعمل على توفير جميع المعلومات التي يحتاجها العملاء لاتخاذ قرار مستنير.
+                تأسس موقع سعودي موفينج في عام 2025 بهدف سد الفجوة بين العملاء وشركات نقل العفش في المملكة العربية السعودية. نحن نؤمن بأن عملية نقل العفش يجب أن تكون سهلة وخالية من التوتر، ولذلك نعمل على توفير جميع المعلومات التي يحتاجها العملاء لاتخاذ قرار مستنير.
               </p>
               
               <p>
@@ -54,7 +54,7 @@ export default function AboutPage() {
           <div className="relative h-64 md:h-80">
             <Image
               src="/saudimoving_hero.jpg"
-              alt="About Saudi Moving"
+              alt="عن سعودي موفينج"
               fill
               className="object-cover rounded-lg"
             />

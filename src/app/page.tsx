@@ -11,7 +11,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0 overflow-hidden">
           <Image
             src="/saudimoving_hero.jpg"
-            alt="Saudi Moving Hero"
+            alt="سعودي موفينج Hero"
             fill
             sizes="100vw"
             className="object-cover opacity-20"
@@ -71,7 +71,7 @@ export default function Home() {
       {/* Features Section */}
       <section className="py-12">
         <div className="container">
-          <h2 className="text-2xl font-bold text-primary mb-8 text-center">لماذا تختار Saudi Moving؟</h2>
+          <h2 className="text-2xl font-bold text-primary mb-8 text-center">لماذا تختار سعودي موفينج؟</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="card p-6 text-center">
@@ -118,9 +118,9 @@ export default function Home() {
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
-              <h2 className="text-2xl font-bold text-primary mb-4">عن Saudi Moving</h2>
+              <h2 className="text-2xl font-bold text-primary mb-4">عن سعودي موفينج</h2>
               <p className="text-gray-600 mb-4">
-                Saudi Moving هو دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية. نهدف إلى توفير تجربة سهلة وموثوقة للعملاء للعثور على أفضل شركات نقل العفش في مدينتهم.
+                سعودي موفينج هو دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية. نهدف إلى توفير تجربة سهلة وموثوقة للعملاء للعثور على أفضل شركات نقل العفش في مدينتهم.
               </p>
               <p className="text-gray-600 mb-4">
                 نقدم معلومات مفصلة عن كل شركة، بما في ذلك التقييمات والأسعار والخدمات المقدمة، لمساعدتك في اتخاذ القرار المناسب.
@@ -133,7 +133,7 @@ export default function Home() {
             <div className="relative h-64 md:h-80">
               <Image
                 src="/saudimoving_hero.jpg"
-                alt="About Saudi Moving"
+                alt="عن سعودي موفينج"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover rounded-lg"

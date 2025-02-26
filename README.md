@@ -1,10 +1,10 @@
-# Saudi Moving Directory
+# سعودي موفينج
 
 A comprehensive directory website for Saudi Arabian moving services, featuring 31,000+ city-service combination pages.
 
 ## Overview
 
-Saudi Moving Directory is a Next.js-based website that provides a comprehensive directory of moving services across Saudi Arabia. The website features dynamic city-service combination pages, Google Places API integration, and a cost calculator to help users find and estimate the cost of moving services.
+سعودي موفينج is a Next.js-based website that provides a comprehensive directory of moving services across Saudi Arabia. The website features dynamic city-service combination pages, Google Places API integration, and a cost calculator to help users find and estimate the cost of moving services.
 
 ## Features
 
