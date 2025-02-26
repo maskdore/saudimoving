@@ -118,6 +118,7 @@ export const mockServices = [
 
 // Mock places data
 export const mockPlaces = [
+  // Riyadh - Furniture Moving Company
   {
     _id: '1',
     name: 'شركة النقل السريع',
@@ -137,6 +138,26 @@ export const mockPlaces = [
     updatedAt: new Date()
   },
   {
+    _id: '101',
+    name: 'شركة الرياض للنقل',
+    address: 'حي النخيل، الرياض',
+    phone: '+966 12 345 6799',
+    website: 'https://example.com',
+    rating: 4.3,
+    reviews: 95,
+    photos: ['https://placehold.co/400x300?text=Riyadh+Moving'],
+    location: {
+      lat: 24.7236,
+      lng: 46.6853
+    },
+    citySlug: 'riyadh',
+    serviceSlug: 'furniture-moving-company',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Jeddah - Furniture Moving Company
+  {
     _id: '2',
     name: 'مؤسسة نقل الأثاث',
     address: 'شارع التحلية، جدة',
@@ -155,6 +176,26 @@ export const mockPlaces = [
     updatedAt: new Date()
   },
   {
+    _id: '102',
+    name: 'شركة جدة للنقل',
+    address: 'حي الروضة، جدة',
+    phone: '+966 12 345 6798',
+    website: 'https://example.com',
+    rating: 4.4,
+    reviews: 105,
+    photos: ['https://placehold.co/400x300?text=Jeddah+Moving'],
+    location: {
+      lat: 21.4958,
+      lng: 39.2025
+    },
+    citySlug: 'jeddah',
+    serviceSlug: 'furniture-moving-company',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Makkah - Furniture Moving Company
+  {
     _id: '3',
     name: 'شركة النقل الأمين',
     address: 'شارع العزيزية، مكة المكرمة',
@@ -169,6 +210,126 @@ export const mockPlaces = [
     },
     citySlug: 'makkah',
     serviceSlug: 'furniture-moving-company',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Dammam - Furniture Moving Company
+  {
+    _id: '4',
+    name: 'شركة الدمام للنقل',
+    address: 'شارع الملك فهد، الدمام',
+    phone: '+966 12 345 6792',
+    website: 'https://example.com',
+    rating: 4.6,
+    reviews: 130,
+    photos: ['https://placehold.co/400x300?text=Dammam+Moving'],
+    location: {
+      lat: 26.4207,
+      lng: 50.0888
+    },
+    citySlug: 'dammam',
+    serviceSlug: 'furniture-moving-company',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Madinah - Furniture Moving Company
+  {
+    _id: '5',
+    name: 'شركة المدينة للنقل',
+    address: 'شارع قباء، المدينة المنورة',
+    phone: '+966 12 345 6793',
+    website: 'https://example.com',
+    rating: 4.5,
+    reviews: 110,
+    photos: ['https://placehold.co/400x300?text=Madinah+Moving'],
+    location: {
+      lat: 24.5247,
+      lng: 39.5692
+    },
+    citySlug: 'madinah',
+    serviceSlug: 'furniture-moving-company',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Riyadh - Furniture Moving with Disassembly and Assembly
+  {
+    _id: '6',
+    name: 'شركة الفك والتركيب',
+    address: 'حي الورود، الرياض',
+    phone: '+966 12 345 6794',
+    website: 'https://example.com',
+    rating: 4.4,
+    reviews: 95,
+    photos: ['https://placehold.co/400x300?text=Disassembly+Company'],
+    location: {
+      lat: 24.7236,
+      lng: 46.6853
+    },
+    citySlug: 'riyadh',
+    serviceSlug: 'furniture-moving-with-disassembly-assembly',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Jeddah - Furniture Moving with Disassembly and Assembly
+  {
+    _id: '7',
+    name: 'مؤسسة الفك والتركيب',
+    address: 'حي الحمراء، جدة',
+    phone: '+966 12 345 6795',
+    website: 'https://example.com',
+    rating: 4.3,
+    reviews: 85,
+    photos: ['https://placehold.co/400x300?text=Jeddah+Disassembly'],
+    location: {
+      lat: 21.4958,
+      lng: 39.2025
+    },
+    citySlug: 'jeddah',
+    serviceSlug: 'furniture-moving-with-disassembly-assembly',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Riyadh - Furniture Moving with Packaging
+  {
+    _id: '8',
+    name: 'شركة التغليف المتميزة',
+    address: 'حي الملز، الرياض',
+    phone: '+966 12 345 6796',
+    website: 'https://example.com',
+    rating: 4.5,
+    reviews: 100,
+    photos: ['https://placehold.co/400x300?text=Packaging+Company'],
+    location: {
+      lat: 24.7136,
+      lng: 46.6753
+    },
+    citySlug: 'riyadh',
+    serviceSlug: 'furniture-moving-with-packaging',
+    createdAt: new Date(),
+    updatedAt: new Date()
+  },
+  
+  // Jeddah - Furniture Moving with Packaging
+  {
+    _id: '9',
+    name: 'مؤسسة التغليف الذهبية',
+    address: 'حي الشاطئ، جدة',
+    phone: '+966 12 345 6797',
+    website: 'https://example.com',
+    rating: 4.2,
+    reviews: 80,
+    photos: ['https://placehold.co/400x300?text=Jeddah+Packaging'],
+    location: {
+      lat: 21.4858,
+      lng: 39.1925
+    },
+    citySlug: 'jeddah',
+    serviceSlug: 'furniture-moving-with-packaging',
     createdAt: new Date(),
     updatedAt: new Date()
   }

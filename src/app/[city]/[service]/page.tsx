@@ -139,12 +139,15 @@ async function getTopCitiesAndServices() {
 // Get Google Places API results for the city-service combination
 async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: boolean = false) {
   try {
-    // Add a longer timeout for the fetch request (10 seconds)
+    // Add a longer timeout for the fetch request (15 seconds)
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 10000);
+    const timeoutId = setTimeout(() => controller.abort(), 15000);
+    
+    // Add useMockData=true parameter to force using mock data if needed for testing
+    // const useMockData = true; // Uncomment this line to force using mock data
     
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}`,
+      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}${useMockData ? '&useMockData=true' : ''}`,
       { 
         next: { revalidate: 60 * 60 * 24 }, // Revalidate every 24 hours
         signal: controller.signal
@@ -154,21 +157,57 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
     clearTimeout(timeoutId);
     
     if (!response.ok) {
-      throw new Error(`Failed to fetch places: ${response.status}`);
+      console.error(`Failed to fetch places: ${response.status}`);
+      // Try again with mock data
+      return getMockPlacesData(citySlug, serviceSlug);
     }
     
     const data = await response.json();
+    
+    // If no results were returned, try to get mock data
+    if (!data || !data.results || data.results.length === 0) {
+      console.log('No results returned from API, using mock data');
+      return getMockPlacesData(citySlug, serviceSlug);
+    }
+    
     return data;
   } catch (error) {
     console.error('Error fetching places:', error);
     
+    // Try to get mock data as a fallback
+    return getMockPlacesData(citySlug, serviceSlug);
+  }
+}
+
+// Get mock places data as a fallback
+async function getMockPlacesData(citySlug: string, serviceSlug: string) {
+  try {
+    // Make a direct request to the API with useMockData=true
+    const response = await fetch(
+      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&useMockData=true`,
+      { next: { revalidate: 0 } } // Don't cache this request
+    );
+    
+    if (!response.ok) {
+      throw new Error(`Failed to fetch mock places: ${response.status}`);
+    }
+    
+    const data = await response.json();
+    return data;
+  } catch (mockError) {
+    console.error('Error fetching mock places:', mockError);
+    
     // Return a structured error object that can be handled by the BusinessList component
     return { 
-      error: error instanceof Error ? error.message : 'Failed to fetch companies',
-      results: [] 
+      error: 'Failed to fetch companies. Please try again later.',
+      results: [],
+      source: 'error'
     };
   }
 }
+
+// Define useMockData variable
+const useMockData = false; // Set to true to force using mock data
 
 // City characteristics for generating unique content
 const cityCharacteristics: Record<string, any> = {

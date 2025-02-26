@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { searchPlaces, getNextPageResults } from '@/lib/google-places';
-import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces } from '@/lib/mock-data';
+import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, mockPlaces } from '@/lib/mock-data';
 
 // Set a timeout for API requests
 const API_TIMEOUT = 8000; // 8 seconds
@@ -16,12 +16,18 @@ export async function GET(request: NextRequest) {
     const nextPageToken = searchParams.get('nextPageToken');
     const forceRefresh = searchParams.get('forceRefresh') === 'true';
     const limit = parseInt(searchParams.get('limit') || '10', 10); // Default to 10 results
+    const useMockData = searchParams.get('useMockData') === 'true'; // Force using mock data
     
     if (!citySlug || !serviceSlug) {
       return NextResponse.json(
         { error: 'City slug and service slug are required' },
         { status: 400 }
       );
+    }
+    
+    // If mock data is explicitly requested, use it directly
+    if (useMockData) {
+      return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
     }
     
     try {
@@ -70,50 +76,94 @@ export async function GET(request: NextRequest) {
       // Race between the database operation and the timeout
       const { result } = await Promise.race([dbPromise(), timeoutPromise]) as any;
       
+      // If no results were found, fall back to mock data
+      if (!result || !result.results || result.results.length === 0) {
+        console.log('No results found, falling back to mock data');
+        return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
+      }
+      
       return NextResponse.json(result);
     } catch (dbError) {
       console.error('MongoDB or Google Places API error, using mock data:', dbError);
-      
-      // Use mock data as fallback
-      const mockCity = getMockCityBySlug(citySlug);
-      const mockService = getMockServiceBySlug(serviceSlug);
-      
-      if (!mockCity || !mockService) {
-        return NextResponse.json(
-          { error: 'City or service not found in mock data' },
-          { status: 404 }
-        );
-      }
-      
-      // Get mock places
-      const mockPlacesData = getMockPlaces(citySlug, serviceSlug, limit);
-      
-      // Format the response to match the Google Places API response
-      const result = {
-        results: mockPlacesData.map(place => ({
-          place_id: place._id,
-          name: place.name,
-          formatted_address: place.address,
-          rating: place.rating,
-          user_ratings_total: place.reviews,
-          photos: place.photos ? place.photos.map(photo => ({ photo_reference: photo })) : [],
-          geometry: {
-            location: place.location
-          },
-          website: place.website,
-          formatted_phone_number: place.phone
-        })),
-        next_page_token: null, // No pagination in mock data
-        source: 'mock'
-      };
-      
-      return NextResponse.json(result);
+      return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
     }
   } catch (error) {
     console.error('Error in places API route:', error);
+    // Even in case of a general error, try to return mock data
+    try {
+      const searchParams = request.nextUrl.searchParams;
+      const citySlug = searchParams.get('citySlug');
+      const serviceSlug = searchParams.get('serviceSlug');
+      const limit = parseInt(searchParams.get('limit') || '10', 10);
+      
+      if (citySlug && serviceSlug) {
+        return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
+      }
+    } catch (mockError) {
+      console.error('Failed to get mock data:', mockError);
+    }
+    
     return NextResponse.json(
-      { error: 'Failed to fetch places' },
+      { error: 'Failed to fetch places', results: [] },
       { status: 500 }
     );
   }
+}
+
+// Helper function to get formatted mock places response
+function getMockPlacesResponse(citySlug: string, serviceSlug: string, limit: number) {
+  const mockCity = getMockCityBySlug(citySlug);
+  const mockService = getMockServiceBySlug(serviceSlug);
+  
+  if (!mockCity || !mockService) {
+    return {
+      error: 'City or service not found in mock data',
+      results: [],
+      source: 'mock'
+    };
+  }
+  
+  // Get mock places
+  const mockPlacesData = getMockPlaces(citySlug, serviceSlug, limit);
+  
+  // If no mock places found for this combination, try to get places for any service in this city
+  if (mockPlacesData.length === 0) {
+    const anyServiceMockPlaces = mockPlaces
+      .filter((place: any) => place.citySlug === citySlug)
+      .slice(0, limit);
+    
+    if (anyServiceMockPlaces.length > 0) {
+      return formatMockPlacesResponse(anyServiceMockPlaces);
+    }
+    
+    // If still no results, return places from any city
+    return formatMockPlacesResponse(mockPlaces.slice(0, limit));
+  }
+  
+  return formatMockPlacesResponse(mockPlacesData);
+}
+
+// Helper function to format mock places data to match Google Places API response
+function formatMockPlacesResponse(mockPlacesData: any[]) {
+  return {
+    results: mockPlacesData.map((place: any) => ({
+      place_id: place._id,
+      name: place.name,
+      vicinity: place.address,
+      formatted_address: place.address,
+      rating: place.rating,
+      user_ratings_total: place.reviews,
+      photos: place.photos ? place.photos.map((photo: any) => 
+        typeof photo === 'string' ? { photo_reference: photo } : photo
+      ) : [],
+      geometry: {
+        location: place.location
+      },
+      website: place.website,
+      formatted_phone_number: place.phone,
+      types: ['moving_company', 'business_service', 'point_of_interest', 'establishment']
+    })),
+    next_page_token: null, // No pagination in mock data
+    source: 'mock'
+  };
 }

@@ -25,10 +25,26 @@ interface BusinessCardProps {
 }
 
 export default function BusinessCard({ business }: BusinessCardProps) {
-  // Generate placeholder image URL if no photo is available
-  const photoUrl = business.photos && business.photos.length > 0
-    ? `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${business.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`
-    : 'https://placehold.co/400x200?text=No+Image+Available';
+  // Generate image URL
+  const getPhotoUrl = () => {
+    // If the photo is a direct URL (from mock data)
+    if (business.photos && business.photos.length > 0 && typeof business.photos[0] === 'string') {
+      return business.photos[0];
+    }
+    
+    // If the photo is a Google Places photo reference
+    if (business.photos && business.photos.length > 0 && business.photos[0].photo_reference) {
+      // Check if we have an API key
+      if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY) {
+        return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${business.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
+      }
+    }
+    
+    // Default placeholder
+    return `https://placehold.co/400x200?text=${encodeURIComponent(business.name)}`;
+  };
+  
+  const photoUrl = getPhotoUrl();
   
   // Format services based on business types
   const getServices = () => {
