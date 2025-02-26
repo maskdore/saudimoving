@@ -46,7 +46,7 @@ export async function searchPlaces(
     
     // Call Google Places API with timeout
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 second timeout
+    const timeoutId = setTimeout(() => controller.abort(), 15000); // 15 second timeout
     
     const response = await googleMapsClient.textSearch({
       params: {
@@ -55,7 +55,7 @@ export async function searchPlaces(
         language: 'ar' as Language, // Arabic results
         region: 'sa', // Saudi Arabia
       },
-      timeout: 5000, // 5 second timeout
+      timeout: 15000, // 15 second timeout
     }).catch(error => {
       console.error('Google Places API error:', error);
       // Return a minimal response structure to avoid breaking the code
@@ -77,7 +77,7 @@ export async function searchPlaces(
           try {
             // Get place details with timeout
             const detailsController = new AbortController();
-            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 3000); // 3 second timeout
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 10000); // 10 second timeout
             
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
@@ -94,7 +94,7 @@ export async function searchPlaces(
                   'types',
                 ],
               },
-              timeout: 3000, // 3 second timeout
+              timeout: 10000, // 10 second timeout
             }).catch(error => {
               console.error(`Error fetching details for place ${place.place_id}:`, error);
               // Return a minimal response structure
@@ -175,7 +175,7 @@ export async function getNextPageResults(
     
     // Call Google Places API with next page token and timeout
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 second timeout
+    const timeoutId = setTimeout(() => controller.abort(), 15000); // 15 second timeout
     
     const response = await googleMapsClient.textSearch({
       params: {
@@ -183,7 +183,7 @@ export async function getNextPageResults(
         pagetoken: nextPageToken,
         key: GOOGLE_PLACES_API_KEY,
       },
-      timeout: 5000, // 5 second timeout
+      timeout: 15000, // 15 second timeout
     }).catch(error => {
       console.error('Google Places API error with next page token:', error);
       // Return a minimal response structure to avoid breaking the code
@@ -215,7 +215,7 @@ export async function getNextPageResults(
           try {
             // Get place details with timeout
             const detailsController = new AbortController();
-            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 3000); // 3 second timeout
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 10000); // 10 second timeout
             
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
@@ -232,7 +232,7 @@ export async function getNextPageResults(
                   'types',
                 ],
               },
-              timeout: 3000, // 3 second timeout
+              timeout: 10000, // 10 second timeout
             }).catch(error => {
               console.error(`Error fetching details for place ${place.place_id}:`, error);
               // Return a minimal response structure

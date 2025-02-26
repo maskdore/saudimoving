@@ -4,7 +4,7 @@ import { searchPlaces, getNextPageResults } from '@/lib/google-places';
 import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, getMockServices } from '@/lib/mock-data';
 
 // Set a timeout for API requests
-const API_TIMEOUT = 8000; // 8 seconds
+const API_TIMEOUT = 20000; // 20 seconds
 
 export async function GET(request: NextRequest) {
   try {
