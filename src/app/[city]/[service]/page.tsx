@@ -4,6 +4,7 @@ import Image from 'next/image';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import BusinessList from '@/components/city-service/BusinessList';
+import EnhancedBusinessList from '@/components/city-service/EnhancedBusinessList';
 import FaqSection from '@/components/city-service/FaqSection';
 import RelatedLinks from '@/components/city-service/RelatedLinks';
 import SearchForm from '@/components/ui/SearchForm';
@@ -650,11 +651,21 @@ export default async function CityServicePage({ params }: Props) {
             أفضل شركات {service.arabicName} في {city.arabicName}
           </h2>
           
-          <BusinessList
-            businesses={businesses}
-            loading={false}
-            error={placesData?.error}
-          />
+          {/* Use EnhancedBusinessList for Jeddah and Riyadh, regular BusinessList for other cities */}
+          {(params.city === 'jeddah' || params.city === 'riyadh') ? (
+            <EnhancedBusinessList
+              citySlug={params.city}
+              useMockCompanies={true}
+              loading={false}
+              error={placesData?.error}
+            />
+          ) : (
+            <BusinessList
+              businesses={businesses}
+              loading={false}
+              error={placesData?.error}
+            />
+          )}
         </section>
         
         {/* Content Section */}
