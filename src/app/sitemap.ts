@@ -1,0 +1,131 @@
+import { MetadataRoute } from 'next';
+import { connectToDatabase } from '@/lib/db/mongodb';
+import { getMockCities, getMockServices } from '@/lib/mock-data';
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const baseUrl = 'https://saudimoving.com'; // Replace with your actual domain
+
+  // Static routes
+  const staticRoutes = [
+    {
+      url: baseUrl,
+      lastModified: new Date(),
+      changeFrequency: 'daily' as const,
+      priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/about`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/services`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/cities`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/calculator`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/add-company`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.6,
+    },
+    {
+      url: `${baseUrl}/blog`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/faq`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/privacy`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly' as const,
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/terms`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly' as const,
+      priority: 0.5,
+    },
+  ];
+
+  // Get all cities and services
+  let cities = [];
+  let services = [];
+
+  try {
+    // Try to get data from MongoDB
+    const { db } = await connectToDatabase();
+    
+    // Get all cities
+    cities = await db
+      .collection('cities')
+      .find({})
+      .sort({ arabicName: 1 })
+      .toArray();
+    
+    // Get all services
+    services = await db
+      .collection('services')
+      .find({})
+      .sort({ arabicName: 1 })
+      .toArray();
+  } catch (error) {
+    console.error('Error fetching data for sitemap, using mock data:', error);
+    
+    // Use mock data as fallback
+    cities = getMockCities();
+    services = getMockServices();
+  }
+
+  // Generate city routes
+  const cityRoutes = cities.map((city) => ({
+    url: `${baseUrl}/${city.englishSlug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.8,
+  }));
+
+  // Generate city-service routes
+  const cityServiceRoutes = [];
+  
+  for (const city of cities) {
+    for (const service of services) {
+      cityServiceRoutes.push({
+        url: `${baseUrl}/${city.englishSlug}/${service.englishSlug}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly' as const,
+        priority: 0.7,
+      });
+    }
+  }
+
+  // Combine all routes
+  return [...staticRoutes, ...cityRoutes, ...cityServiceRoutes];
+}

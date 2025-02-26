@@ -1,0 +1,43 @@
+{
+  "name": "saudimoving-25",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.4.0",
+    "@headlessui/react": "^2.2.0",
+    "@heroicons/react": "^2.2.0",
+    "axios": "^1.7.9",
+    "csv-parse": "^5.6.0",
+    "mongodb": "^6.13.1",
+    "mongoose": "^8.10.1",
+    "next": "14.2.23",
+    "next-auth": "^4.24.11",
+    "next-i18next": "^15.4.2",
+    "next-seo": "^6.6.0",
+    "next-themes": "^0.4.4",
+    "react": "^18",
+    "react-datepicker": "^8.1.0",
+    "react-dom": "^18",
+    "react-hook-form": "^7.54.2",
+    "react-icons": "^5.5.0",
+    "react-query": "^3.39.3",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.23",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5"
+  }
+}
