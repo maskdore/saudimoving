@@ -1,6 +1,6 @@
 import React from 'react';
 import MainLayout from '@/components/layout/MainLayout';
-import Breadcrumbs from '@/components/ui/Breadcrumbs';
+import Breadcrumbs from '@/components/ui/Breadcrumbs'; // Import Breadcrumbs component
 import FaqContent from './FaqContent';
 
 export const metadata = {
