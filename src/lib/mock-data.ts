@@ -79,6 +79,15 @@ export const mockServices = [
     category: 'moving'
   },
   {
+    _id: '41',
+    arabicName: 'شركات نقل',
+    englishName: 'Moving Companies',
+    englishSlug: 'moving-companies',
+    popularity: 98,
+    icon: 'truck',
+    category: 'moving'
+  },
+  {
     _id: '2',
     arabicName: 'نقل منازل',
     englishName: 'House Moving',

@@ -211,7 +211,7 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
     const timeoutId = setTimeout(() => controller.abort(), 15000);
     
     // Add useMockData=true parameter to force using mock data if needed for testing
-    // const useMockData = true; // Uncomment this line to force using mock data
+    const useMockData = true; // Uncomment this line to force using mock data
     
     const response = await fetch(
       `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}${useMockData ? '&useMockData=true' : ''}`,
@@ -274,7 +274,7 @@ async function getMockPlacesData(citySlug: string, serviceSlug: string) {
 }
 
 // Define useMockData variable
-const useMockData = false; // Set to true to force using mock data
+const useMockData = true; // Set to true to force using mock data
 
 // City characteristics for generating unique content
 const cityCharacteristics: Record<string, any> = {
