@@ -1,9 +1,11 @@
 import * as admin from 'firebase-admin';
 
 // Firebase service account key (should be stored in environment variables in production)
+// This is a placeholder. In production, you should use environment variables to store the service account key.
+// The project ID should match the one in the client-side configuration: saudimoving-fdf64
 const FIREBASE_SERVICE_ACCOUNT = process.env.FIREBASE_SERVICE_ACCOUNT || `{
   "type": "service_account",
-  "project_id": "saudimoving-app",
+  "project_id": "saudimoving-fdf64",
   "private_key_id": "your-private-key-id",
   "private_key": "your-private-key",
   "client_email": "your-client-email",
@@ -13,6 +15,17 @@ const FIREBASE_SERVICE_ACCOUNT = process.env.FIREBASE_SERVICE_ACCOUNT || `{
   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
   "client_x509_cert_url": "your-cert-url"
 }`;
+
+// Client-side Firebase configuration (for reference)
+// const firebaseConfig = {
+//   apiKey: "AIzaSyB2eX_Ebla3NKRxQiorr71xfKc-vleoSW8",
+//   authDomain: "saudimoving-fdf64.firebaseapp.com",
+//   projectId: "saudimoving-fdf64",
+//   storageBucket: "saudimoving-fdf64.firebasestorage.app",
+//   messagingSenderId: "200672390405",
+//   appId: "1:200672390405:web:2d834a158d44964f7adb6c",
+//   measurementId: "G-YTTE27SK9V"
+// };
 
 // Global Firestore instance
 let firestoreDb: admin.firestore.Firestore | null = null;

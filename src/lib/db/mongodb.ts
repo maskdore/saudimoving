@@ -1,10 +1,12 @@
 import { MongoClient, ServerApiVersion, Db } from 'mongodb';
 
 // Primary MongoDB connection (for cities, services, etc.)
-const PRIMARY_MONGODB_URI = process.env.PRIMARY_MONGODB_URI || 'mongodb+srv://senatorever:QCZBGMfWNqGbRJGt@cluster0.jyp3b.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
+const PRIMARY_MONGODB_URI = process.env.PRIMARY_MONGODB_URI || 
+  `mongodb+srv://saudimovingcom:1ezofjxwnUO2QnEb@cluster0.vfvo3.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 // Secondary MongoDB connection (for places, users, etc.)
-const SECONDARY_MONGODB_URI = process.env.SECONDARY_MONGODB_URI || 'mongodb+srv://taysirco:BUA85gcvIBgFKyFk@cluster0.24rk8.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
+const SECONDARY_MONGODB_URI = process.env.SECONDARY_MONGODB_URI || 
+  `mongodb+srv://althaqelco:NNxjVquQf9WqXxe4@cluster0.0z967.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 // For development, use a local MongoDB if available
 const USE_LOCAL_MONGODB = process.env.USE_LOCAL_MONGODB === 'true';
@@ -24,11 +26,11 @@ const options = {
   },
   ssl: true,
   tls: true,
-  tlsInsecure: !isProd, // Only allow insecure connections in development
-  tlsAllowInvalidCertificates: !isProd, // Only allow invalid certs in development
+  // Fix for the conflicting TLS options error
+  // Use only one of these options, not both
+  ...(isProd ? {} : { tlsAllowInvalidCertificates: true }), // Only allow invalid certs in development
   tlsAllowInvalidHostnames: !isProd, // Only allow invalid hostnames in development
-  minVersion: 'TLSv1.2', // Require at least TLSv1.2
-  maxVersion: 'TLSv1.3', // Allow up to TLSv1.3
+  // Remove minVersion and maxVersion as they're not supported
   rejectUnauthorized: isProd, // Reject unauthorized connections in production
   connectTimeoutMS: 30000, // 30 seconds
   socketTimeoutMS: 45000, // 45 seconds
