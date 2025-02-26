@@ -431,322 +431,197 @@ export const mockServices = [
   }
 ];
 
-// Mock places data
-export const mockPlaces = [
-  // Riyadh - Furniture Moving
-  {
-    _id: '1',
-    name: 'شركة النقل السريع',
-    address: 'شارع الملك فهد، الرياض',
-    phone: '+966 12 345 6789',
-    website: 'https://example.com',
-    rating: 4.5,
-    reviews: 120,
-    photos: ['https://placehold.co/400x300?text=Moving+Company+1'],
-    location: {
-      lat: 24.7136,
-      lng: 46.6753
+// Function to generate mock places for all services in all cities
+function generateMockPlaces() {
+  const cities = [
+    {
+      slug: 'riyadh',
+      arabicName: 'الرياض',
+      locations: [
+        { lat: 24.7136, lng: 46.6753 },
+        { lat: 24.7236, lng: 46.6853 },
+        { lat: 24.7336, lng: 46.6953 },
+        { lat: 24.7436, lng: 46.7053 }
+      ],
+      addresses: [
+        'شارع الملك فهد، الرياض',
+        'حي النخيل، الرياض',
+        'طريق الملك عبدالله، الرياض',
+        'حي العليا، الرياض',
+        'حي الورود، الرياض',
+        'حي الملز، الرياض'
+      ]
     },
-    citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  {
-    _id: '101',
-    name: 'شركة الرياض للنقل',
-    address: 'حي النخيل، الرياض',
-    phone: '+966 12 345 6799',
-    website: 'https://example.com',
-    rating: 4.3,
-    reviews: 95,
-    photos: ['https://placehold.co/400x300?text=Riyadh+Moving'],
-    location: {
-      lat: 24.7236,
-      lng: 46.6853
+    {
+      slug: 'jeddah',
+      arabicName: 'جدة',
+      locations: [
+        { lat: 21.4858, lng: 39.1925 },
+        { lat: 21.4958, lng: 39.2025 },
+        { lat: 21.5058, lng: 39.2125 },
+        { lat: 21.5158, lng: 39.2225 }
+      ],
+      addresses: [
+        'شارع التحلية، جدة',
+        'حي الروضة، جدة',
+        'شارع فلسطين، جدة',
+        'حي الحمراء، جدة',
+        'حي الشاطئ، جدة'
+      ]
     },
-    citySlug: 'riyadh',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Jeddah - Furniture Moving
-  {
-    _id: '2',
-    name: 'مؤسسة نقل الأثاث',
-    address: 'شارع التحلية، جدة',
-    phone: '+966 12 345 6790',
-    website: 'https://example.com',
-    rating: 4.2,
-    reviews: 85,
-    photos: ['https://placehold.co/400x300?text=Moving+Company+2'],
-    location: {
-      lat: 21.4858,
-      lng: 39.1925
+    {
+      slug: 'makkah',
+      arabicName: 'مكة المكرمة',
+      locations: [
+        { lat: 21.3891, lng: 39.8579 },
+        { lat: 21.3991, lng: 39.8679 },
+        { lat: 21.4091, lng: 39.8779 },
+        { lat: 21.4191, lng: 39.8879 }
+      ],
+      addresses: [
+        'شارع العزيزية، مكة المكرمة',
+        'شارع إبراهيم الخليل، مكة المكرمة',
+        'حي العوالي، مكة المكرمة',
+        'حي الرصيفة، مكة المكرمة'
+      ]
     },
-    citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  {
-    _id: '102',
-    name: 'شركة جدة للنقل',
-    address: 'حي الروضة، جدة',
-    phone: '+966 12 345 6798',
-    website: 'https://example.com',
-    rating: 4.4,
-    reviews: 105,
-    photos: ['https://placehold.co/400x300?text=Jeddah+Moving'],
-    location: {
-      lat: 21.4958,
-      lng: 39.2025
+    {
+      slug: 'dammam',
+      arabicName: 'الدمام',
+      locations: [
+        { lat: 26.4207, lng: 50.0888 },
+        { lat: 26.4307, lng: 50.0988 },
+        { lat: 26.4407, lng: 50.1088 },
+        { lat: 26.4507, lng: 50.1188 }
+      ],
+      addresses: [
+        'شارع الملك فهد، الدمام',
+        'طريق الملك فهد، الدمام',
+        'حي الشاطئ، الدمام',
+        'حي الفيصلية، الدمام'
+      ]
     },
-    citySlug: 'jeddah',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Makkah - Furniture Moving
-  {
-    _id: '3',
-    name: 'شركة النقل الأمين',
-    address: 'شارع العزيزية، مكة المكرمة',
-    phone: '+966 12 345 6791',
-    website: 'https://example.com',
-    rating: 4.7,
-    reviews: 150,
-    photos: ['https://placehold.co/400x300?text=Moving+Company+3'],
-    location: {
-      lat: 21.3891,
-      lng: 39.8579
-    },
-    citySlug: 'makkah',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Dammam - Furniture Moving
-  {
-    _id: '4',
-    name: 'شركة الدمام للنقل',
-    address: 'شارع الملك فهد، الدمام',
-    phone: '+966 12 345 6792',
-    website: 'https://example.com',
-    rating: 4.6,
-    reviews: 130,
-    photos: ['https://placehold.co/400x300?text=Dammam+Moving'],
-    location: {
-      lat: 26.4207,
-      lng: 50.0888
-    },
-    citySlug: 'dammam',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Madinah - Furniture Moving
-  {
-    _id: '5',
-    name: 'شركة المدينة للنقل',
-    address: 'شارع قباء، المدينة المنورة',
-    phone: '+966 12 345 6793',
-    website: 'https://example.com',
-    rating: 4.5,
-    reviews: 110,
-    photos: ['https://placehold.co/400x300?text=Madinah+Moving'],
-    location: {
-      lat: 24.5247,
-      lng: 39.5692
-    },
-    citySlug: 'madinah',
-    serviceSlug: 'furniture-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Riyadh - Moving with Disassembly
-  {
-    _id: '6',
-    name: 'شركة الفك والتركيب',
-    address: 'حي الورود، الرياض',
-    phone: '+966 12 345 6794',
-    website: 'https://example.com',
-    rating: 4.4,
-    reviews: 95,
-    photos: ['https://placehold.co/400x300?text=Disassembly+Company'],
-    location: {
-      lat: 24.7236,
-      lng: 46.6853
-    },
-    citySlug: 'riyadh',
-    serviceSlug: 'moving-with-disassembly',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Jeddah - Moving with Disassembly
-  {
-    _id: '7',
-    name: 'مؤسسة الفك والتركيب',
-    address: 'حي الحمراء، جدة',
-    phone: '+966 12 345 6795',
-    website: 'https://example.com',
-    rating: 4.3,
-    reviews: 85,
-    photos: ['https://placehold.co/400x300?text=Jeddah+Disassembly'],
-    location: {
-      lat: 21.4958,
-      lng: 39.2025
-    },
-    citySlug: 'jeddah',
-    serviceSlug: 'moving-with-disassembly',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Riyadh - Moving with Packaging
-  {
-    _id: '8',
-    name: 'شركة التغليف المتميزة',
-    address: 'حي الملز، الرياض',
-    phone: '+966 12 345 6796',
-    website: 'https://example.com',
-    rating: 4.5,
-    reviews: 100,
-    photos: ['https://placehold.co/400x300?text=Packaging+Company'],
-    location: {
-      lat: 24.7136,
-      lng: 46.6753
-    },
-    citySlug: 'riyadh',
-    serviceSlug: 'moving-with-packaging',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Jeddah - Moving with Packaging
-  {
-    _id: '9',
-    name: 'مؤسسة التغليف الذهبية',
-    address: 'حي الشاطئ، جدة',
-    phone: '+966 12 345 6797',
-    website: 'https://example.com',
-    rating: 4.2,
-    reviews: 80,
-    photos: ['https://placehold.co/400x300?text=Jeddah+Packaging'],
-    location: {
-      lat: 21.4858,
-      lng: 39.1925
-    },
-    citySlug: 'jeddah',
-    serviceSlug: 'moving-with-packaging',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Riyadh - House Moving
-  {
-    _id: '10',
-    name: 'مجموعة شركات النقل المتحدة',
-    address: 'طريق الملك عبدالله، الرياض',
-    phone: '+966 12 345 7000',
-    website: 'https://example.com',
-    rating: 4.8,
-    reviews: 220,
-    photos: ['https://placehold.co/400x300?text=Moving+Companies+Riyadh'],
-    location: {
-      lat: 24.7336,
-      lng: 46.6853
-    },
-    citySlug: 'riyadh',
-    serviceSlug: 'house-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  {
-    _id: '11',
-    name: 'تحالف شركات النقل السعودية',
-    address: 'حي العليا، الرياض',
-    phone: '+966 12 345 7001',
-    website: 'https://example.com',
-    rating: 4.6,
-    reviews: 180,
-    photos: ['https://placehold.co/400x300?text=Saudi+Moving+Alliance'],
-    location: {
-      lat: 24.7236,
-      lng: 46.6953
-    },
-    citySlug: 'riyadh',
-    serviceSlug: 'house-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Jeddah - House Moving
-  {
-    _id: '12',
-    name: 'اتحاد شركات النقل بجدة',
-    address: 'شارع فلسطين، جدة',
-    phone: '+966 12 345 7002',
-    website: 'https://example.com',
-    rating: 4.7,
-    reviews: 190,
-    photos: ['https://placehold.co/400x300?text=Jeddah+Moving+Union'],
-    location: {
-      lat: 21.4958,
-      lng: 39.2125
-    },
-    citySlug: 'jeddah',
-    serviceSlug: 'house-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Makkah - House Moving
-  {
-    _id: '13',
-    name: 'مجموعة شركات نقل مكة',
-    address: 'شارع إبراهيم الخليل، مكة المكرمة',
-    phone: '+966 12 345 7003',
-    website: 'https://example.com',
-    rating: 4.5,
-    reviews: 160,
-    photos: ['https://placehold.co/400x300?text=Makkah+Moving+Group'],
-    location: {
-      lat: 21.3891,
-      lng: 39.8679
-    },
-    citySlug: 'makkah',
-    serviceSlug: 'house-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
-  },
-  
-  // Dammam - House Moving
-  {
-    _id: '14',
-    name: 'تحالف شركات النقل بالدمام',
-    address: 'طريق الملك فهد، الدمام',
-    phone: '+966 12 345 7004',
-    website: 'https://example.com',
-    rating: 4.4,
-    reviews: 150,
-    photos: ['https://placehold.co/400x300?text=Dammam+Moving+Alliance'],
-    location: {
-      lat: 26.4307,
-      lng: 50.0988
-    },
-    citySlug: 'dammam',
-    serviceSlug: 'house-moving',
-    createdAt: new Date(),
-    updatedAt: new Date()
+    {
+      slug: 'madinah',
+      arabicName: 'المدينة المنورة',
+      locations: [
+        { lat: 24.5247, lng: 39.5692 },
+        { lat: 24.5347, lng: 39.5792 },
+        { lat: 24.5447, lng: 39.5892 },
+        { lat: 24.5547, lng: 39.5992 }
+      ],
+      addresses: [
+        'شارع قباء، المدينة المنورة',
+        'حي العنابس، المدينة المنورة',
+        'حي العوالي، المدينة المنورة',
+        'حي الحرم، المدينة المنورة'
+      ]
+    }
+  ];
+
+  // Company name templates
+  const companyNameTemplates = [
+    'شركة {city} لـ{service}',
+    'مؤسسة {service} المتميزة',
+    'شركة {service} الاحترافية',
+    'مجموعة {city} لخدمات {service}',
+    'شركة {service} السريعة',
+    'مؤسسة {service} الموثوقة',
+    'شركة {service} المتحدة',
+    'مجموعة {service} المتكاملة',
+    'شركة {service} الأمين',
+    'مؤسسة {service} الذهبية'
+  ];
+
+  // Generate a unique ID starting from the last used ID
+  let lastId = 1000;
+  function generateId() {
+    lastId++;
+    return lastId.toString();
   }
-];
+
+  // Generate a random rating between 3.5 and 5.0
+  function generateRating() {
+    return Math.round((3.5 + Math.random() * 1.5) * 10) / 10;
+  }
+
+  // Generate a random number of reviews between 50 and 250
+  function generateReviews() {
+    return Math.floor(50 + Math.random() * 200);
+  }
+
+  // Generate a random phone number
+  function generatePhone() {
+    const areaCode = '+966 1';
+    const randomDigits = Math.floor(1000000 + Math.random() * 9000000);
+    return `${areaCode}${randomDigits}`;
+  }
+
+  // Generate a company name based on templates
+  function generateCompanyName(cityName: string, serviceName: string): string {
+    const template = companyNameTemplates[Math.floor(Math.random() * companyNameTemplates.length)];
+    return template.replace('{city}', cityName).replace('{service}', serviceName);
+  }
+
+  // Get service name from service object
+  function getServiceName(service: { arabicName: string }): string {
+    return service.arabicName;
+  }
+
+  // Generate mock places for all services in all cities
+  const allMockPlaces: Array<{
+    _id: string;
+    name: string;
+    address: string;
+    phone: string;
+    website: string;
+    rating: number;
+    reviews: number;
+    photos: string[];
+    location: { lat: number; lng: number };
+    citySlug: string;
+    serviceSlug: string;
+    createdAt: Date;
+    updatedAt: Date;
+  }> = [];
+  let idCounter = 100;
+
+  // For each service
+  mockServices.forEach((service) => {
+    // For each city
+    cities.forEach((city) => {
+      // Generate 2 companies for each city-service combination
+      for (let i = 0; i < 2; i++) {
+        const locationIndex = Math.floor(Math.random() * city.locations.length);
+        const addressIndex = Math.floor(Math.random() * city.addresses.length);
+        
+        const serviceName = getServiceName(service);
+        const companyName = generateCompanyName(city.arabicName, serviceName);
+        
+        allMockPlaces.push({
+          _id: (idCounter++).toString(),
+          name: companyName,
+          address: city.addresses[addressIndex],
+          phone: generatePhone(),
+          website: 'https://example.com',
+          rating: generateRating(),
+          reviews: generateReviews(),
+          photos: [`https://placehold.co/400x300?text=${service.englishSlug}+${city.slug}`],
+          location: city.locations[locationIndex],
+          citySlug: city.slug,
+          serviceSlug: service.englishSlug,
+          createdAt: new Date(),
+          updatedAt: new Date()
+        });
+      }
+    });
+  });
+
+  return allMockPlaces;
+}
+
+// Generate all mock places
+const mockPlaces = generateMockPlaces();
 
 // Function to get mock cities
 export function getMockCities(limit = 100) {

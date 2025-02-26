@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { searchPlaces, getNextPageResults } from '@/lib/google-places';
-import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, mockPlaces } from '@/lib/mock-data';
+import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, getMockServices } from '@/lib/mock-data';
 
 // Set a timeout for API requests
 const API_TIMEOUT = 8000; // 8 seconds
@@ -128,16 +128,40 @@ function getMockPlacesResponse(citySlug: string, serviceSlug: string, limit: num
   
   // If no mock places found for this combination, try to get places for any service in this city
   if (mockPlacesData.length === 0) {
-    const anyServiceMockPlaces = mockPlaces
-      .filter((place: any) => place.citySlug === citySlug)
-      .slice(0, limit);
+    // Try to find places for any service in this city
+    const mockServices = getMockServices();
+    let anyServiceMockPlaces: any[] = [];
+    
+    // Try each service until we find some places
+    for (const service of mockServices) {
+      const places = getMockPlaces(citySlug, service.englishSlug, limit);
+      if (places.length > 0) {
+        anyServiceMockPlaces = places;
+        break;
+      }
+    }
     
     if (anyServiceMockPlaces.length > 0) {
       return formatMockPlacesResponse(anyServiceMockPlaces);
     }
     
-    // If still no results, return places from any city
-    return formatMockPlacesResponse(mockPlaces.slice(0, limit));
+    // If still no results, return places from any city and any service
+    const mockCities = getMockCities();
+    let anyPlaces: any[] = [];
+    
+    // Try each city and service until we find some places
+    for (const city of mockCities) {
+      for (const service of mockServices) {
+        const places = getMockPlaces(city.englishSlug, service.englishSlug, limit);
+        if (places.length > 0) {
+          anyPlaces = places;
+          break;
+        }
+      }
+      if (anyPlaces.length > 0) break;
+    }
+    
+    return formatMockPlacesResponse(anyPlaces);
   }
   
   return formatMockPlacesResponse(mockPlacesData);
