@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -25,6 +26,32 @@ export default function RootLayout({
         <main className="flex flex-col min-h-screen">
           {children}
         </main>
+        
+        {/* StatCounter Tracking Code */}
+        <Script id="statcounter-tracking" strategy="afterInteractive">
+          {`
+            var sc_project=13087897; 
+            var sc_invisible=1; 
+            var sc_security="5d107ca6";
+          `}
+        </Script>
+        <Script 
+          src="https://www.statcounter.com/counter/counter.js"
+          strategy="afterInteractive"
+          async
+        />
+        <noscript>
+          <div className="statcounter">
+            <a title="Web Analytics" href="https://statcounter.com/" target="_blank" rel="noopener noreferrer">
+              <img 
+                className="statcounter"
+                src="https://c.statcounter.com/13087897/0/5d107ca6/1/"
+                alt="Web Analytics"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </a>
+          </div>
+        </noscript>
       </body>
     </html>
   );
