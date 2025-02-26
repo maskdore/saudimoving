@@ -7,30 +7,66 @@ export default function UpdateSlugsPage() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [apiKey, setApiKey] = useState('');
+  const [debugMessage, setDebugMessage] = useState<string>('');
+
+  // Add debug message to the UI
+  const addDebugMessage = (message: string) => {
+    setDebugMessage(prev => prev + '\n' + message);
+    console.log(message);
+  };
+
+  // Clear debug messages
+  const clearDebugMessages = () => {
+    setDebugMessage('');
+  };
+
+  // Initialize with default API key for testing
+  useEffect(() => {
+    setApiKey('admin-key');
+    addDebugMessage('Component mounted');
+  }, []);
 
   const updateSlugs = async () => {
+    clearDebugMessages();
     setLoading(true);
     setError(null);
     
     try {
+      addDebugMessage(`Updating slugs with API key: ${apiKey}`);
+      
       const response = await fetch(`/api/services/update-slugs?apiKey=${apiKey}`);
+      addDebugMessage(`Response status: ${response.status}`);
+      
       const data = await response.json();
+      addDebugMessage(`API response received: ${data.success ? 'Success' : 'Failed'}`);
+      addDebugMessage(`Updated ${data.updatedServices?.length || 0} services`);
       
       if (!response.ok) {
         throw new Error(data.error || 'Failed to update slugs');
       }
       
       setResults(data);
+      addDebugMessage('Results state updated');
     } catch (err: any) {
+      addDebugMessage(`Error: ${err.message}`);
       setError(err.message || 'An error occurred');
     } finally {
       setLoading(false);
+      addDebugMessage('Loading state set to false');
     }
   };
 
   return (
     <div className="container mx-auto p-4 max-w-4xl">
       <h1 className="text-2xl font-bold mb-4">تحديث روابط الخدمات</h1>
+      
+      {/* Debug Messages */}
+      {debugMessage && (
+        <div className="mb-4 p-2 bg-gray-100 border border-gray-300 rounded text-xs font-mono whitespace-pre-wrap">
+          <h3 className="font-bold mb-1">Debug Messages:</h3>
+          {debugMessage}
+        </div>
+      )}
       
       <div className="mb-6">
         <label className="block mb-2">مفتاح API:</label>
@@ -65,7 +101,7 @@ export default function UpdateSlugsPage() {
             {results.message}
           </div>
           
-          {results.updatedServices.length > 0 ? (
+          {results.updatedServices && results.updatedServices.length > 0 ? (
             <div className="overflow-x-auto">
               <table className="min-w-full bg-white border">
                 <thead>
