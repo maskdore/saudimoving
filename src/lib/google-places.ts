@@ -44,7 +44,10 @@ export async function searchPlaces(
     // Format the query as specified: {service-name} في {city-name}
     const query = `${serviceName} في ${cityName}`;
     
-    // Call Google Places API
+    // Call Google Places API with timeout
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 second timeout
+    
     const response = await googleMapsClient.textSearch({
       params: {
         query,
@@ -52,14 +55,30 @@ export async function searchPlaces(
         language: 'ar' as Language, // Arabic results
         region: 'sa', // Saudi Arabia
       },
+      timeout: 5000, // 5 second timeout
+    }).catch(error => {
+      console.error('Google Places API error:', error);
+      // Return a minimal response structure to avoid breaking the code
+      return {
+        data: {
+          status: 'TIMEOUT_ERROR',
+          results: [],
+          next_page_token: null
+        }
+      };
     });
+    
+    clearTimeout(timeoutId);
     
     if (response.data.status === 'OK' || response.data.status === 'ZERO_RESULTS') {
       // Get detailed information for each place
       const enhancedResults = await Promise.all(
         response.data.results.map(async (place) => {
           try {
-            // Get place details
+            // Get place details with timeout
+            const detailsController = new AbortController();
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 3000); // 3 second timeout
+            
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
                 place_id: place.place_id || '',
@@ -75,7 +94,19 @@ export async function searchPlaces(
                   'types',
                 ],
               },
+              timeout: 3000, // 3 second timeout
+            }).catch(error => {
+              console.error(`Error fetching details for place ${place.place_id}:`, error);
+              // Return a minimal response structure
+              return {
+                data: {
+                  status: 'TIMEOUT_ERROR',
+                  result: {}
+                }
+              };
             });
+            
+            clearTimeout(detailsTimeoutId);
             
             if (detailsResponse.data.status === 'OK') {
               // Merge the place details with the original place data
@@ -142,14 +173,30 @@ export async function getNextPageResults(
     // Connect to the secondary database for places collection
     const { db } = await connectToDatabase('places');
     
-    // Call Google Places API with next page token
+    // Call Google Places API with next page token and timeout
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000); // 5 second timeout
+    
     const response = await googleMapsClient.textSearch({
       params: {
         query: '', // Empty query is required when using pagetoken
         pagetoken: nextPageToken,
         key: GOOGLE_PLACES_API_KEY,
       },
+      timeout: 5000, // 5 second timeout
+    }).catch(error => {
+      console.error('Google Places API error with next page token:', error);
+      // Return a minimal response structure to avoid breaking the code
+      return {
+        data: {
+          status: 'TIMEOUT_ERROR',
+          results: [],
+          next_page_token: null
+        }
+      };
     });
+    
+    clearTimeout(timeoutId);
     
     if (response.data.status === 'OK' || response.data.status === 'ZERO_RESULTS') {
       // Get the existing document
@@ -166,7 +213,10 @@ export async function getNextPageResults(
       const enhancedResults = await Promise.all(
         response.data.results.map(async (place) => {
           try {
-            // Get place details
+            // Get place details with timeout
+            const detailsController = new AbortController();
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 3000); // 3 second timeout
+            
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
                 place_id: place.place_id || '',
@@ -182,7 +232,19 @@ export async function getNextPageResults(
                   'types',
                 ],
               },
+              timeout: 3000, // 3 second timeout
+            }).catch(error => {
+              console.error(`Error fetching details for place ${place.place_id}:`, error);
+              // Return a minimal response structure
+              return {
+                data: {
+                  status: 'TIMEOUT_ERROR',
+                  result: {}
+                }
+              };
             });
+            
+            clearTimeout(detailsTimeoutId);
             
             if (detailsResponse.data.status === 'OK') {
               // Merge the place details with the original place data

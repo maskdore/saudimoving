@@ -139,10 +139,19 @@ async function getTopCitiesAndServices() {
 // Get Google Places API results for the city-service combination
 async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: boolean = false) {
   try {
+    // Add a longer timeout for the fetch request (10 seconds)
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 10000);
+    
     const response = await fetch(
       `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}`,
-      { next: { revalidate: 60 * 60 * 24 } } // Revalidate every 24 hours
+      { 
+        next: { revalidate: 60 * 60 * 24 }, // Revalidate every 24 hours
+        signal: controller.signal
+      }
     );
+    
+    clearTimeout(timeoutId);
     
     if (!response.ok) {
       throw new Error(`Failed to fetch places: ${response.status}`);
@@ -152,7 +161,12 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
     return data;
   } catch (error) {
     console.error('Error fetching places:', error);
-    return null;
+    
+    // Return a structured error object that can be handled by the BusinessList component
+    return { 
+      error: error instanceof Error ? error.message : 'Failed to fetch companies',
+      results: [] 
+    };
   }
 }
 
