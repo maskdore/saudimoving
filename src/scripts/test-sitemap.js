@@ -63,11 +63,23 @@ async function main() {
     console.log(`\nSitemap contains ${urls.length} URLs:`);
     
     // Count URLs by type
-    const staticUrls = urls.filter(url => !url.loc[0].includes('/')).length;
+    const staticPages = [
+      'about', 'services', 'cities', 'calculator', 'add-company', 
+      'blog', 'contact', 'faq', 'privacy', 'terms'
+    ];
+    
+    const staticUrls = urls.filter(url => {
+      const path = new URL(url.loc[0]).pathname;
+      const segments = path.split('/').filter(Boolean);
+      return segments.length === 0 || staticPages.includes(segments[0]);
+    }).length;
+    
     const cityUrls = urls.filter(url => {
       const path = new URL(url.loc[0]).pathname;
-      return path.split('/').filter(Boolean).length === 1;
+      const segments = path.split('/').filter(Boolean);
+      return segments.length === 1 && !staticPages.includes(segments[0]);
     }).length;
+    
     const serviceUrls = urls.filter(url => {
       const path = new URL(url.loc[0]).pathname;
       return path.split('/').filter(Boolean).length === 2;
