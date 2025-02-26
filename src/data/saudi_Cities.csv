@@ -4,53 +4,60 @@ arabic_name,english_slug
 مكة المكرمة,makkah
 المدينة المنورة,madinah
 الدمام,dammam
-الخبر,khobar
 الطائف,taif
+الخبر,khobar
 تبوك,tabuk
 بريدة,buraidah
-أبها,abha
-الجبيل,jubail
-الأحساء,ahsa
+الهفوف,hofuf
+حفر الباطن,hafer-albatin
 حائل,hail
+الجبيل,jubail
 نجران,najran
-الخرج,kharj
+ينبع,yanbu
+سكاكا,sakaka
+جازان,jazan
+عرعر,arar
 القطيف,qatif
 الباحة,baha
-سكاكا,sakaka
-عرعر,arar
-جازان,jazan
-ينبع,yanbu
-الهفوف,hofuf
+وادي الدواسر,wadi-aldawasir
+القنفذة,qunfudhah
 خميس مشيط,khamis-mushait
+أبها,abha
+الخرج,kharj
 عنيزة,unaizah
-القريات,qurayyat
-رفحاء,rafha
-الرس,rass
-المجمعة,majmaah
-الظهران,dhahran
-بيشة,bisha
 الزلفي,zulfi
-صبيا,sabya
-أبو عريش,abu-arish
+بيشة,bisha
+سيهات,saihat
+الرس,rass
+القريات,qurayyat
+الأحساء,ahsa
+المجمعة,majmaah
 الدوادمي,dawadmi
+شقراء,shaqra
+رابغ,rabigh
+صبيا,sabya
+الليث,laith
+بلجرشي,baljurashi
+الوجه,wajh
+طريف,turaif
+الخفجي,khafji
+الأفلاج,aflaj
+رفحاء,rafha
+الشنان,shanan
+الدرعية,diriyah
+تاروت,tarut
+ضباء,duba
+بقيق,buqayq
+أملج,umluj
+الظهران,dhahran
 شرورة,sharurah
 صامطة,samtah
-وادي الدواسر,wadi-aldawasir
-الأفلاج,aflaj
-رابغ,rabigh
-القنفذة,qunfudhah
 المزاحمية,muzahmiyah
 الجموم,jumum
-الليث,laith
 رنية,ranyah
-الخفجي,khafji
 البدائع,badayea
-الدرعية,diriyah
-ضباء,duba
 تيماء,tayma
-بقيق,buqayq
 النعيرية,nuairiyah
-طريف,turaif
 دومة الجندل,dumat-aljandal
 المذنب,midhnab
 البكيرية,bukayriyah
@@ -60,12 +67,10 @@ arabic_name,english_slug
 المجاردة,majardah
 بيش,bish
 ثادق,thadiq
-الشنان,shinan
 الحناكية,hanakiyah
 العلا,ula
 تربة,turbah
 ضرماء,dharmaa
-شقراء,shaqraa
 الأسياح,asyah
 الطوال,tuwal
 محايل عسير,mahayil-asir
@@ -77,7 +82,6 @@ arabic_name,english_slug
 حقل,haql
 القوز,qawz
 النماص,namas
-أملج,umluj
 رياض الخبراء,riyadh-alkhabra
 البدع,badaa
 ثول,thuwal
@@ -118,8 +122,6 @@ arabic_name,english_slug
 ثريبان,thuriban
 العقيق,aqiq
 صفوى,safwa
-سيهات,saihat
-تاروت,tarout
 الجبيل الصناعية,jubail-industrial
 ينبع الصناعية,yanbu-industrial
 رابغ الصناعية,rabigh-industrial
@@ -159,7 +161,6 @@ arabic_name,english_slug
 صفانية,safaniyah
 تناجيب,tanajib
 منيفة,munifah
-الوجه,wajh
 الرايس,rais
 البئر,bir
 المويلح,muwailih
@@ -172,7 +173,6 @@ arabic_name,english_slug
 ذهبان,dhahban
 المستورة,masturah
 برابغ,barabigh
-مستورة,masturah
 الكامل,kamil
 الخرماء,kharma
 عسفان,asfan
@@ -181,10 +181,8 @@ arabic_name,english_slug
 الفريش,fraish
 العيص,ais
 المهد,mahd
-الحناكية,hanakiyah
 العشاش,ashash
 الصلصلة,salsalah
-الشقيق,shaqiq
 فرسان,farasan
 الريث,rayth
 الدائر,dair
@@ -194,7 +192,6 @@ arabic_name,english_slug
 الشقيري,shuqairi
 المظيلف,muzaylif
 الحقو,haqw
-القوز,qawz
 الفطيحة,fatihah
 عثوان,athwan
 البحر,bahr
@@ -208,7 +205,6 @@ arabic_name,english_slug
 روضة سدير,rawdat-sudair
 تمير,tumair
 حرمة,harmah
-مرات,marat
 العطار,attar
 جلاجل,jalajil
 نفي,naffi
@@ -230,8 +226,6 @@ arabic_name,english_slug
 البجادية,bajadiyah
 الدغمية,dughmiyah
 روضة الخفس,rawdat-alkhifs
-الأرطاوية,artawiyah
-الثمامة,thamamah
 ملهم,malham
 مشرفة,mushrifah
 الجله,jallah
@@ -240,17 +234,13 @@ arabic_name,english_slug
 القرائن,qarain
 الفيضة,faidah
 الحيسية,haisiyah
-القرين,qurain
-العيون,uyun
 الخبراء,khabra
-البكيرية,bukayriyah
 الشماسية,shamasiyah
 عيون الجواء,uyun-aljawa
 الربيعية,rabiiyah
 الهلالية,hilaliyah
 البصر,basr
 النبهانية,nabhaniyah
-العقلة,uqlah
 الخشيبي,khushaibi
 الشيحية,shihiyah
 الصريف,suraif
@@ -258,11 +248,6 @@ arabic_name,english_slug
 الدليمية,dulaimiyah
 الفوارة,fawwarah
 القوارة,quwwarah
-الرس,rass
-البدع,badaa
-الخبراء,khabra
-عنيزة,unaizah
-الأسياح,asyah
 النقرة,naqrah
 قصيباء,qusaiba
 الخشة,khashah
@@ -276,7 +261,6 @@ arabic_name,english_slug
 مليجة,mulaijah
 الفرحة,farhah
 الدثينية,duthainiyah
-العمار,ammar
 المريدسية,muraidisiyah
 البعيثة,buaithah
 الطرفية,tarfiyah
@@ -292,23 +276,12 @@ arabic_name,english_slug
 الصلبية,sulbiyah
 الخرانق,kharaniq
 المحوى,mahwa
-تربة,turbah
-رنية,ranyah
-الخرمة,khurmah
-العقيق,aqiq
 القرى,qura
 بني سار,bani-sar
 الصفا,safa
 وادي بن هشبل,wadi-bin-hashbal
 الفرع,faraa
-المخواة,makhwah
-قلوة,qilwah
 الشرق,sharq
-الحجرة,hajrah
 غامد الزناد,ghamid-alzinnad
-الباحة,baha
-بلجرشي,baljurashi
-المندق,mandaq
-العقيق,aqiq
-القرى,qura
 ظلم,zulm
+أبو عريش,abu-arish
