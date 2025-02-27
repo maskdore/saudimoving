@@ -1,15 +1,17 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
+import '@/app/blog/blog.css';
 import Image from 'next/image';
 import Link from 'next/link';
-import { motion } from 'framer-motion';
+import { motion, AnimatePresence } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import SocialShareButtons from '@/components/ui/SocialShareButtons';
 import TableOfContents from '@/components/ui/TableOfContents';
 import AnimatedContent from '@/components/ui/AnimatedContent';
+import CalloutBox from '@/components/ui/CalloutBox';
+import StyledTable from '@/components/ui/StyledTable';
 import { PostWithRelations } from '@/data/blog/posts';
-import '@/app/blog/blog.css';
 
 interface EnhancedBlogPostProps {
   post: PostWithRelations;
@@ -24,6 +26,10 @@ const EnhancedBlogPost: React.FC<EnhancedBlogPostProps> = ({
   formattedDate,
   relatedPosts,
 }) => {
+  const [readingProgress, setReadingProgress] = useState(0);
+  const [showScrollToTop, setShowScrollToTop] = useState(false);
+  const [activeSection, setActiveSection] = useState<string | null>(null);
+  
   const { ref: headerRef, inView: headerInView } = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -51,15 +57,143 @@ const EnhancedBlogPost: React.FC<EnhancedBlogPostProps> = ({
     });
   }, [contentHtml]);
 
+  // Track reading progress
+  useEffect(() => {
+    const handleScroll = () => {
+      const totalHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const progress = (window.scrollY / totalHeight) * 100;
+      setReadingProgress(progress);
+      
+      // Show scroll to top button after scrolling down a bit
+      setShowScrollToTop(window.scrollY > 500);
+      
+      // Update active section based on scroll position
+      const article = document.querySelector('article');
+      if (article) {
+        const headings = Array.from(article.querySelectorAll('h2, h3, h4, h5, h6'));
+        
+        // Find the heading that's currently in view
+        for (let i = headings.length - 1; i >= 0; i--) {
+          const heading = headings[i];
+          const rect = heading.getBoundingClientRect();
+          
+          if (rect.top <= 100) {
+            setActiveSection(heading.id);
+            break;
+          }
+        }
+      }
+    };
+    
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  // Scroll to top function
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth',
+    });
+  };
+
+  // Process content HTML to add interactive elements
+  useEffect(() => {
+    // This would be a good place to enhance the HTML with interactive elements
+    // For example, adding lightbox to images, syntax highlighting to code blocks, etc.
+    const article = document.querySelector('article');
+    if (!article) return;
+    
+    // Add lightbox to images
+    const images = article.querySelectorAll('img:not(.no-lightbox)');
+    images.forEach((img) => {
+      img.classList.add('cursor-pointer', 'transition-transform', 'hover:scale-105');
+      img.addEventListener('click', () => {
+        // Implement lightbox functionality here
+        console.log('Lightbox for', img.getAttribute('src'));
+      });
+    });
+    
+    // Add copy button to code blocks
+    const codeBlocks = article.querySelectorAll('pre code');
+    codeBlocks.forEach((codeBlock) => {
+      const pre = codeBlock.parentElement;
+      if (!pre) return;
+      
+      const copyButton = document.createElement('button');
+      copyButton.className = 'absolute top-2 right-2 p-1 rounded bg-gray-700 text-white text-xs hover:bg-gray-600 transition-colors';
+      copyButton.textContent = 'نسخ';
+      copyButton.addEventListener('click', () => {
+        navigator.clipboard.writeText(codeBlock.textContent || '');
+        copyButton.textContent = 'تم النسخ!';
+        setTimeout(() => {
+          copyButton.textContent = 'نسخ';
+        }, 2000);
+      });
+      
+      pre.style.position = 'relative';
+      pre.appendChild(copyButton);
+    });
+  }, [contentHtml]);
+
   // Get the current URL for sharing
   const shareUrl = typeof window !== 'undefined' 
     ? window.location.href 
     : `https://saudimoving.com/blog/${post.slug}`;
 
+  // Example data for a styled table that might be used in the blog
+  const exampleTableHeaders = ['الخدمة', 'السعر', 'الوقت المتوقع'];
+  const exampleTableRows = [
+    ['نقل أثاث منزلي', '500-1500 ريال', '4-8 ساعات'],
+    ['نقل أثاث مكتبي', '800-2000 ريال', '6-10 ساعات'],
+    ['تغليف وتخزين', '300-800 ريال', '2-4 ساعات'],
+    ['فك وتركيب', '200-600 ريال', '3-6 ساعات'],
+  ];
+
   return (
     <>
+      {/* Reading Progress Bar */}
+      <motion.div 
+        className="fixed top-0 left-0 right-0 h-1 bg-primary z-50"
+        style={{ width: `${readingProgress}%` }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: readingProgress > 0 ? 1 : 0 }}
+        transition={{ duration: 0.3 }}
+      />
+      
       {/* Floating Table of Contents */}
       <TableOfContents />
+      
+      {/* Floating Social Share */}
+      <SocialShareButtons 
+        url={shareUrl}
+        title={post.title}
+        description={post.excerpt}
+        hashtags={post.tags}
+        floating={true}
+        position="right"
+        showLabel={true}
+        vertical={true}
+      />
+      
+      {/* Scroll to Top Button */}
+      <AnimatePresence>
+        {showScrollToTop && (
+          <motion.button
+            className="fixed bottom-6 right-6 p-3 rounded-full bg-primary text-white shadow-lg z-50"
+            onClick={scrollToTop}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 20 }}
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.9 }}
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
+            </svg>
+          </motion.button>
+        )}
+      </AnimatePresence>
       
       <article className="py-8">
         {/* Post Header */}
@@ -121,6 +255,7 @@ const EnhancedBlogPost: React.FC<EnhancedBlogPostProps> = ({
                 title={post.title}
                 description={post.excerpt}
                 hashtags={post.tags}
+                showLabel={true}
               />
             </div>
           </div>
@@ -147,6 +282,7 @@ const EnhancedBlogPost: React.FC<EnhancedBlogPostProps> = ({
             description={post.excerpt}
             hashtags={post.tags}
             className="justify-center"
+            showLabel={true}
           />
         </div>
         
@@ -160,9 +296,50 @@ const EnhancedBlogPost: React.FC<EnhancedBlogPostProps> = ({
             <p className="lead text-xl text-gray-700 mb-8">{post.excerpt}</p>
           </AnimatedContent>
           
+          {/* Example Callout Box */}
+          <AnimatedContent animation="slideUp" delay={0.4}>
+            <CalloutBox 
+              title="نصيحة مهمة" 
+              type="tip"
+              expandable={true}
+            >
+              <p>
+                عند اختيار شركة نقل، تأكد من سؤالهم عن خبرتهم في التعامل مع الأثاث المشابه لأثاثك، 
+                خاصة إذا كان لديك قطع ثمينة أو هشة تتطلب عناية خاصة.
+              </p>
+            </CalloutBox>
+          </AnimatedContent>
+          
           {/* Post content from markdown */}
-          <AnimatedContent animation="fadeIn" delay={0.4}>
+          <AnimatedContent animation="fadeIn" delay={0.5}>
             <div dangerouslySetInnerHTML={{ __html: contentHtml }} />
+          </AnimatedContent>
+          
+          {/* Example Table */}
+          <AnimatedContent animation="slideUp" delay={0.6}>
+            <h3>أسعار خدمات النقل التقريبية</h3>
+            <StyledTable 
+              headers={exampleTableHeaders}
+              rows={exampleTableRows}
+              caption="الأسعار تقريبية وتختلف حسب المسافة وحجم الأثاث"
+              sortable={true}
+              searchable={true}
+              animated={true}
+              delay={0.1}
+            />
+          </AnimatedContent>
+          
+          {/* Warning Callout */}
+          <AnimatedContent animation="slideUp" delay={0.7}>
+            <CalloutBox 
+              title="تنبيه" 
+              type="warning"
+            >
+              <p>
+                تأكد دائماً من الحصول على عقد مكتوب يوضح جميع تفاصيل الخدمة والأسعار قبل البدء في عملية النقل.
+                هذا سيحميك من أي زيادات غير متوقعة في التكلفة.
+              </p>
+            </CalloutBox>
           </AnimatedContent>
           
           {/* Tags */}

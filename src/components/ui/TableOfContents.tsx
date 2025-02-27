@@ -25,19 +25,41 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ className = '' }) => 
 
   // Extract headings from the article
   useEffect(() => {
-    const article = document.querySelector('article');
-    if (!article) return;
+    const extractHeadings = () => {
+      const article = document.querySelector('article');
+      if (!article) return;
 
-    const elements = Array.from(article.querySelectorAll('h2, h3, h4, h5, h6'));
-    const items: TOCItem[] = elements
-      .filter((el) => el.id) // Only include elements with IDs
-      .map((el) => ({
-        id: el.id,
-        text: el.textContent || '',
-        level: parseInt(el.tagName.substring(1)), // Get heading level (2 for h2, 3 for h3, etc.)
-      }));
+      const elements = Array.from(article.querySelectorAll('h2, h3, h4, h5, h6'));
+      
+      // Add IDs to headings that don't have them
+      elements.forEach((el) => {
+        if (!el.id) {
+          const id = el.textContent
+            ?.toLowerCase()
+            .replace(/[^\w\s]/g, '')
+            .replace(/\s+/g, '-');
+          if (id) el.id = id;
+        }
+      });
+      
+      const items: TOCItem[] = elements
+        .filter((el) => el.id) // Only include elements with IDs
+        .map((el) => ({
+          id: el.id,
+          text: el.textContent || '',
+          level: parseInt(el.tagName.substring(1)), // Get heading level (2 for h2, 3 for h3, etc.)
+        }));
 
-    setHeadings(items);
+      setHeadings(items);
+    };
+
+    // Run once on mount
+    extractHeadings();
+    
+    // Also run after a short delay to catch any dynamically rendered content
+    const timer = setTimeout(extractHeadings, 1000);
+    
+    return () => clearTimeout(timer);
   }, []);
 
   // Update active heading based on scroll position
@@ -74,6 +96,18 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ className = '' }) => 
     setIsOpen(!isOpen);
   };
 
+  const scrollToHeading = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      // Add a small delay to ensure any animations have completed
+      setTimeout(() => {
+        const yOffset = -80; // Adjust this value based on your header height
+        const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }, 100);
+    }
+  };
+
   if (headings.length === 0) return null;
 
   return (
@@ -89,7 +123,7 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ className = '' }) => 
       transition={{ duration: 0.3 }}
       whileHover={{ opacity: 1 }}
     >
-      <div className="flex items-center justify-between p-3 bg-primary text-white">
+      <div className="flex items-center justify-between p-3 bg-primary text-white cursor-pointer" onClick={toggleOpen}>
         <AnimatePresence>
           {isOpen && (
             <motion.h3
@@ -103,7 +137,6 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ className = '' }) => 
           )}
         </AnimatePresence>
         <button
-          onClick={toggleOpen}
           className="p-1 rounded-full hover:bg-primary-dark transition-colors"
           aria-label={isOpen ? 'إغلاق جدول المحتويات' : 'فتح جدول المحتويات'}
         >
@@ -142,13 +175,7 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ className = '' }) => 
                     }`}
                     onClick={(e) => {
                       e.preventDefault();
-                      const element = document.getElementById(heading.id);
-                      if (element) {
-                        window.scrollTo({
-                          top: element.offsetTop - 100,
-                          behavior: 'smooth',
-                        });
-                      }
+                      scrollToHeading(heading.id);
                     }}
                   >
                     {heading.text}
