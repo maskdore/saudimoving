@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
+import SessionProvider from "@/components/auth/SessionProvider";
 
 export const metadata: Metadata = {
   title: "دليل شركات نقل العفش في المملكة العربية السعودية | سعودي موفينج",
@@ -23,9 +24,11 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl">
       <body className="min-h-screen font-body antialiased">
-        <main className="flex flex-col min-h-screen">
-          {children}
-        </main>
+        <SessionProvider>
+          <main className="flex flex-col min-h-screen">
+            {children}
+          </main>
+        </SessionProvider>
         
         {/* StatCounter Tracking Code */}
         <Script id="statcounter-tracking" strategy="afterInteractive">

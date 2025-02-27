@@ -10,6 +10,7 @@ import RelatedLinks from '@/components/city-service/RelatedLinks';
 import SearchForm from '@/components/ui/SearchForm';
 import FreePricingForm from '@/components/ui/FreePricingForm';
 import SocialShareButtons from '@/components/ui/SocialShareButtons';
+import ReviewSection from '@/components/reviews/ReviewSection';
 import { connectToDatabase } from '@/lib/db/mongodb';
 
 // Generate static params for all city-service combinations
@@ -55,6 +56,30 @@ type Props = {
   searchParams?: Record<string, string | string[] | undefined>;
 };
 
+// Generate varied SEO titles for better CTR
+function generateSeoTitle(citySlug: string, cityName: string, serviceName: string, serviceSlug: string): string {
+  // Create a hash based on city and service to ensure consistent but varied titles
+  const hash = (citySlug + serviceSlug).split('').reduce((acc, char) => acc + char.charCodeAt(0), 0);
+  const titleVariant = hash % 10; // Use modulo to get a number between 0-9
+  
+  // Array of title templates
+  const titleTemplates = [
+    `أفضل 10 شركات ${serviceName} في ${cityName} | تقييمات حقيقية ومراجعات`,
+    `احسن شركات ${serviceName} في ${cityName} | الأعلى تقييماً لعام ${new Date().getFullYear()}`,
+    `الأكثر طلباً من شركات ${serviceName} في ${cityName} | احصل على عرض سعر`,
+    `دليل شامل لأفضل شركات ${serviceName} في ${cityName} | مقارنة الأسعار والخدمات`,
+    `شركات ${serviceName} الموثوقة في ${cityName} | تجارب العملاء والتقييمات`,
+    `أرخص شركات ${serviceName} في ${cityName} مع ضمان الجودة | قارن الأسعار`,
+    `خبراء ${serviceName} في ${cityName} | أفضل 10 شركات بأسعار تنافسية`,
+    `اختر أفضل شركة ${serviceName} في ${cityName} | مقارنة شاملة وتقييمات`,
+    `شركات ${serviceName} المعتمدة في ${cityName} | ضمان الخدمة وجودة العمل`,
+    `تجارب حقيقية مع شركات ${serviceName} في ${cityName} | الأكثر موثوقية`
+  ];
+  
+  // Return a title based on the hash
+  return titleTemplates[titleVariant];
+}
+
 // Generate metadata for the page
 export async function generateMetadata(
   { params }: Props,
@@ -70,8 +95,8 @@ export async function generateMetadata(
     };
   }
   
-  // Generate meta title and description
-  const title = `أفضل 10 شركات ${service.arabicName} في ${city.arabicName} | الأسعار والتقييمات`;
+  // Generate meta title and description with varied formats
+  const title = generateSeoTitle(params.city, city.arabicName, service.arabicName, params.service);
   const description = `ابحث عن أفضل شركات ${service.arabicName} في ${city.arabicName}. قارن بين الأسعار والتقييمات واختر الشركة المناسبة لك.`;
   
   return {
@@ -649,11 +674,16 @@ export default async function CityServicePage({ params }: Props) {
   
   return (
     <MainLayout>
-      {/* Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-      />
+          {/* Structured Data */}
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ 
+              __html: JSON.stringify({
+                ...structuredData,
+                name: generateSeoTitle(params.city, city.arabicName, service.arabicName, params.service).split('|')[0].trim()
+              })
+            }}
+          />
       
       <div className="container py-8">
         {/* Breadcrumbs */}
@@ -662,12 +692,20 @@ export default async function CityServicePage({ params }: Props) {
         {/* Page Header */}
         <div className="py-8">
           <div className="flex justify-between items-center mb-4">
-            <h1 className="text-3xl font-bold text-primary animate-fadeIn">
-              <span className="text-accent">أفضل 10</span> شركات {service.arabicName} في {city.arabicName}
-            </h1>
+            <h1 className="text-3xl font-bold text-primary animate-fadeIn" dangerouslySetInnerHTML={{ 
+              __html: generateSeoTitle(params.city, city.arabicName, service.arabicName, params.service)
+                .split('|')[0] // Only use the first part of the title before the pipe symbol
+                .replace(/أفضل 10/g, '<span class="text-accent">أفضل 10</span>')
+                .replace(/أفضل/g, '<span class="text-accent">أفضل</span>')
+                .replace(/احسن/g, '<span class="text-accent">احسن</span>')
+                .replace(/الأكثر طلباً/g, '<span class="text-accent">الأكثر طلباً</span>')
+                .replace(/الأعلى تقييماً/g, '<span class="text-accent">الأعلى تقييماً</span>')
+                .replace(/أرخص/g, '<span class="text-accent">أرخص</span>')
+                .replace(/خبراء/g, '<span class="text-accent">خبراء</span>')
+            }} />
             <SocialShareButtons 
               url={`${process.env.NEXT_PUBLIC_SITE_URL || 'https://saudimoving.com'}/${params.city}/${params.service}`}
-              title={`أفضل 10 شركات ${service.arabicName} في ${city.arabicName} | الأسعار والتقييمات`}
+              title={generateSeoTitle(params.city, city.arabicName, service.arabicName, params.service)}
               description={`ابحث عن أفضل شركات ${service.arabicName} في ${city.arabicName}. قارن بين الأسعار والتقييمات واختر الشركة المناسبة لك.`}
               iconSize={28}
               showLabel={true}
@@ -810,6 +848,16 @@ export default async function CityServicePage({ params }: Props) {
           cityName={city.arabicName}
           serviceName={service.arabicName}
         />
+        
+        {/* Reviews Section */}
+        <section className="py-8">
+          <ReviewSection
+            companyId={businesses[0]?.place_id || 'sample-company-id'}
+            cityId={params.city}
+            companyName={businesses[0]?.name || `شركة ${service.arabicName}`}
+            cityName={city.arabicName}
+          />
+        </section>
         
         {/* Related Links Section */}
         <section className="py-8">
