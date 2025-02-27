@@ -7,6 +7,9 @@ const googleMapsClient = new Client({});
 // Google Places API key
 const GOOGLE_PLACES_API_KEY = process.env.GOOGLE_PLACES_API_KEY || 'AIzaSyATvZ4XzErB6VgEL1TbIThyiN7xCAAn_5I';
 
+// Log the API key (masked for security)
+console.log(`Using Google Places API Key: ${GOOGLE_PLACES_API_KEY.substring(0, 8)}...`);
+
 /**
  * Search for places using Google Places API
  * @param cityName Arabic city name
@@ -23,8 +26,11 @@ export async function searchPlaces(
   forceRefresh = false
 ) {
   try {
+    console.log(`searchPlaces called for ${cityName}/${serviceName} (${citySlug}/${serviceSlug}), forceRefresh=${forceRefresh}`);
+    
     // Find cached results if not forcing refresh
     if (!forceRefresh) {
+      console.log(`Checking cache for ${citySlug}/${serviceSlug}`);
       const cachedResults = await database.findOneDocument('places', {
         citySlug,
         serviceSlug,
@@ -32,18 +38,23 @@ export async function searchPlaces(
       });
       
       if (cachedResults) {
-        console.log('Using cached Google Places results');
+        console.log(`Using cached Google Places results for ${citySlug}/${serviceSlug} with ${cachedResults.results?.length || 0} results`);
         return cachedResults;
       }
+      console.log(`No valid cache found for ${citySlug}/${serviceSlug}`);
+    } else {
+      console.log(`Force refresh requested for ${citySlug}/${serviceSlug}, skipping cache`);
     }
     
     // Format the query as specified: {service-name} في {city-name}
     const query = `${serviceName} في ${cityName}`;
+    console.log(`Formatted query: "${query}"`);
     
     // Call Google Places API with timeout
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 15000); // 15 second timeout
+    const timeoutId = setTimeout(() => controller.abort(), 25000); // Increased to 25 second timeout
     
+    console.log(`Calling Google Places API textSearch with query: "${query}"`);
     const response = await googleMapsClient.textSearch({
       params: {
         query,
@@ -51,9 +62,9 @@ export async function searchPlaces(
         language: 'ar' as Language, // Arabic results
         region: 'sa', // Saudi Arabia
       },
-      timeout: 15000, // 15 second timeout
+      timeout: 25000, // Increased to 25 second timeout
     }).catch(error => {
-      console.error('Google Places API error:', error);
+      console.error(`Google Places API textSearch error for "${query}":`, error);
       // Return a minimal response structure to avoid breaking the code
       return {
         data: {
@@ -66,14 +77,25 @@ export async function searchPlaces(
     
     clearTimeout(timeoutId);
     
+    console.log(`Google Places API textSearch response status: ${response.data.status}, found ${response.data.results?.length || 0} results`);
+    
+    // Log the first result for debugging if there's only one
+    if (response.data.results?.length === 1) {
+      console.log('Single result details:', JSON.stringify(response.data.results[0]));
+    }
+    
     if (response.data.status === 'OK' || response.data.status === 'ZERO_RESULTS') {
+      console.log(`Processing ${response.data.results?.length || 0} results to get detailed information`);
+      
       // Get detailed information for each place
       const enhancedResults = await Promise.all(
-        response.data.results.map(async (place) => {
+        response.data.results.map(async (place, index) => {
           try {
+            console.log(`Getting details for place ${index + 1}/${response.data.results.length}: ${place.name} (${place.place_id})`);
+            
             // Get place details with timeout
             const detailsController = new AbortController();
-            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 10000); // 10 second timeout
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 15000); // Increased to 15 second timeout
             
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
@@ -90,7 +112,7 @@ export async function searchPlaces(
                   'types',
                 ],
               },
-              timeout: 10000, // 10 second timeout
+              timeout: 15000, // Increased to 15 second timeout
             }).catch(error => {
               console.error(`Error fetching details for place ${place.place_id}:`, error);
               // Return a minimal response structure
@@ -104,14 +126,18 @@ export async function searchPlaces(
             
             clearTimeout(detailsTimeoutId);
             
+            console.log(`Place details response status for ${place.name}: ${detailsResponse.data.status}`);
+            
             if (detailsResponse.data.status === 'OK') {
               // Merge the place details with the original place data
+              console.log(`Successfully got details for ${place.name}`);
               return {
                 ...place,
                 ...detailsResponse.data.result,
               };
             }
             
+            console.log(`Failed to get details for ${place.name}, using basic data only`);
             return place;
           } catch (error) {
             console.error(`Error fetching details for place ${place.place_id}:`, error);
@@ -119,6 +145,8 @@ export async function searchPlaces(
           }
         })
       );
+      
+      console.log(`Enhanced ${enhancedResults.length} results with details`);
       
       // Store the results with TTL
       const expiresAt = new Date();
@@ -136,19 +164,22 @@ export async function searchPlaces(
         updatedAt: new Date(),
       };
       
+      console.log(`Storing ${enhancedResults.length} results in database for ${citySlug}/${serviceSlug}`);
+      
       // Use upsert to update if exists or insert if not
       await database.updateDocument('places', 
         { citySlug, serviceSlug },
         placeData
       );
       
+      console.log(`Successfully stored results for ${citySlug}/${serviceSlug}`);
       return placeData;
     } else {
-      console.error('Google Places API error:', response.data.status);
+      console.error(`Google Places API error for "${query}": ${response.data.status}`);
       throw new Error(`Google Places API error: ${response.data.status}`);
     }
   } catch (error) {
-    console.error('Error searching places:', error);
+    console.error(`Error searching places for ${citySlug}/${serviceSlug}:`, error);
     throw error;
   }
 }
@@ -165,17 +196,20 @@ export async function getNextPageResults(
   nextPageToken: string
 ) {
   try {
+    console.log(`getNextPageResults called for ${citySlug}/${serviceSlug} with token: ${nextPageToken.substring(0, 10)}...`);
+    
     // Call Google Places API with next page token and timeout
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 15000); // 15 second timeout
+    const timeoutId = setTimeout(() => controller.abort(), 25000); // Increased to 25 second timeout
     
+    console.log(`Calling Google Places API textSearch with next page token`);
     const response = await googleMapsClient.textSearch({
       params: {
         query: '', // Empty query is required when using pagetoken
         pagetoken: nextPageToken,
         key: GOOGLE_PLACES_API_KEY,
       },
-      timeout: 15000, // 15 second timeout
+      timeout: 25000, // Increased to 25 second timeout
     }).catch(error => {
       console.error('Google Places API error with next page token:', error);
       // Return a minimal response structure to avoid breaking the code
@@ -190,24 +224,38 @@ export async function getNextPageResults(
     
     clearTimeout(timeoutId);
     
+    console.log(`Google Places API next page response status: ${response.data.status}, found ${response.data.results?.length || 0} results`);
+    
+    // Log the first result for debugging if there's only one
+    if (response.data.results?.length === 1) {
+      console.log('Single result details:', JSON.stringify(response.data.results[0]));
+    }
+    
     if (response.data.status === 'OK' || response.data.status === 'ZERO_RESULTS') {
       // Get the existing document
+      console.log(`Finding existing document for ${citySlug}/${serviceSlug}`);
       const existingDoc = await database.findOneDocument('places', {
         citySlug,
         serviceSlug,
       });
       
       if (!existingDoc) {
+        console.error(`No existing document found for ${citySlug}/${serviceSlug}`);
         throw new Error('No existing document found for next page results');
       }
       
+      console.log(`Found existing document with ${existingDoc.results?.length || 0} results`);
+      
       // Get detailed information for each place
+      console.log(`Processing ${response.data.results?.length || 0} new results to get detailed information`);
       const enhancedResults = await Promise.all(
-        response.data.results.map(async (place) => {
+        response.data.results.map(async (place, index) => {
           try {
+            console.log(`Getting details for place ${index + 1}/${response.data.results.length}: ${place.name} (${place.place_id})`);
+            
             // Get place details with timeout
             const detailsController = new AbortController();
-            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 10000); // 10 second timeout
+            const detailsTimeoutId = setTimeout(() => detailsController.abort(), 15000); // Increased to 15 second timeout
             
             const detailsResponse = await googleMapsClient.placeDetails({
               params: {
@@ -224,7 +272,7 @@ export async function getNextPageResults(
                   'types',
                 ],
               },
-              timeout: 10000, // 10 second timeout
+              timeout: 15000, // Increased to 15 second timeout
             }).catch(error => {
               console.error(`Error fetching details for place ${place.place_id}:`, error);
               // Return a minimal response structure
@@ -238,14 +286,18 @@ export async function getNextPageResults(
             
             clearTimeout(detailsTimeoutId);
             
+            console.log(`Place details response status for ${place.name}: ${detailsResponse.data.status}`);
+            
             if (detailsResponse.data.status === 'OK') {
               // Merge the place details with the original place data
+              console.log(`Successfully got details for ${place.name}`);
               return {
                 ...place,
                 ...detailsResponse.data.result,
               };
             }
             
+            console.log(`Failed to get details for ${place.name}, using basic data only`);
             return place;
           } catch (error) {
             console.error(`Error fetching details for place ${place.place_id}:`, error);
@@ -254,10 +306,14 @@ export async function getNextPageResults(
         })
       );
       
+      console.log(`Enhanced ${enhancedResults.length} new results with details`);
+      
       // Append the new results to the existing results
       const updatedResults = [...existingDoc.results, ...enhancedResults];
+      console.log(`Combined results: ${updatedResults.length} (${existingDoc.results.length} existing + ${enhancedResults.length} new)`);
       
       // Update the document
+      console.log(`Updating document for ${citySlug}/${serviceSlug} with ${updatedResults.length} total results`);
       await database.updateDocument('places',
         { citySlug, serviceSlug },
         {
@@ -267,17 +323,18 @@ export async function getNextPageResults(
         }
       );
       
+      console.log(`Successfully updated document for ${citySlug}/${serviceSlug}`);
       return {
         ...existingDoc,
         results: updatedResults,
         nextPageToken: response.data.next_page_token,
       };
     } else {
-      console.error('Google Places API error:', response.data.status);
+      console.error(`Google Places API error with next page token: ${response.data.status}`);
       throw new Error(`Google Places API error: ${response.data.status}`);
     }
   } catch (error) {
-    console.error('Error getting next page results:', error);
+    console.error(`Error getting next page results for ${citySlug}/${serviceSlug}:`, error);
     throw error;
   }
 }

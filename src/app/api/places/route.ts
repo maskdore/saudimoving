@@ -5,12 +5,16 @@ import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, 
 
 // Add export config to make this route dynamic
 export const dynamic = 'force-dynamic';
+export const fetchCache = 'force-no-store'; // Disable caching
+export const revalidate = 0; // Revalidate on every request
 
 // Set a timeout for API requests
-const API_TIMEOUT = 20000; // 20 seconds
+const API_TIMEOUT = 30000; // Increased to 30 seconds
 
 export async function GET(request: NextRequest) {
   try {
+    console.log('Places API route called');
+    
     // Default values for static generation
     let citySlug = '';
     let serviceSlug = '';
@@ -30,6 +34,8 @@ export async function GET(request: NextRequest) {
       forceRefresh = searchParams.get('forceRefresh') === 'true';
       limit = parseInt(searchParams.get('limit') || '10', 10);
       useMockData = searchParams.get('useMockData') === 'true';
+      
+      console.log(`API Parameters: citySlug=${citySlug}, serviceSlug=${serviceSlug}, forceRefresh=${forceRefresh}, limit=${limit}, useMockData=${useMockData}`);
     } catch (paramError) {
       console.log('Using default parameters for static generation');
       // During static generation, we'll use mock data
@@ -37,6 +43,7 @@ export async function GET(request: NextRequest) {
     }
     
     if (!citySlug || !serviceSlug) {
+      console.error('Missing required parameters: citySlug or serviceSlug');
       return NextResponse.json(
         { error: 'City slug and service slug are required' },
         { status: 400 }
@@ -45,10 +52,15 @@ export async function GET(request: NextRequest) {
     
     // If mock data is explicitly requested, use it directly
     if (useMockData) {
-      return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
+      console.log(`Using mock data for ${citySlug}/${serviceSlug}`);
+      const mockResponse = getMockPlacesResponse(citySlug, serviceSlug, limit);
+      console.log(`Mock data returned ${mockResponse.results.length} results`);
+      return NextResponse.json(mockResponse);
     }
     
     try {
+      console.log(`Fetching real data for ${citySlug}/${serviceSlug}`);
+      
       // Create a promise that will reject after the timeout
       const timeoutPromise = new Promise((_, reject) => {
         setTimeout(() => reject(new Error('Database connection timeout')), API_TIMEOUT);
@@ -57,19 +69,25 @@ export async function GET(request: NextRequest) {
       // Try to connect to MongoDB and get data with a timeout
       const dbPromise = async () => {
         // Get city and service from database
+        console.log(`Finding city and service in database: ${citySlug}/${serviceSlug}`);
         const city = await database.findOneDocument('cities', { englishSlug: citySlug });
         const service = await database.findOneDocument('services', { englishSlug: serviceSlug });
         
         if (!city || !service) {
+          console.error(`City or service not found in database: ${citySlug}/${serviceSlug}`);
           throw new Error('City or service not found');
         }
+        
+        console.log(`Found city: ${city.arabicName} and service: ${service.arabicName}`);
         
         let result;
         
         if (nextPageToken) {
+          console.log(`Getting next page results with token: ${nextPageToken}`);
           // Get next page of results
           result = await getNextPageResults(citySlug, serviceSlug, nextPageToken);
         } else {
+          console.log(`Searching for places: ${service.arabicName} في ${city.arabicName}`);
           // Search for places
           result = await searchPlaces(
             city.arabicName,
@@ -80,9 +98,18 @@ export async function GET(request: NextRequest) {
           );
         }
         
+        // Log the result
+        console.log(`Search completed. Found ${result?.results?.length || 0} results. Status: ${result?.status || 'unknown'}`);
+        
+        // If only one result is returned, log it for debugging
+        if (result?.results?.length === 1) {
+          console.log('Only one result returned:', JSON.stringify(result.results[0]));
+        }
+        
         // Limit the results to the specified limit
         if (result && result.results) {
           result.results = result.results.slice(0, limit);
+          console.log(`Limited results to ${result.results.length}`);
         }
         
         return { result, city, service };
@@ -94,13 +121,16 @@ export async function GET(request: NextRequest) {
       // If no results were found, fall back to mock data
       if (!result || !result.results || result.results.length === 0) {
         console.log('No results found, falling back to mock data');
-        return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
+        const mockResponse = getMockPlacesResponse(citySlug, serviceSlug, limit);
+        return NextResponse.json(mockResponse);
       }
       
+      console.log(`Returning ${result.results.length} results from API`);
       return NextResponse.json(result);
     } catch (dbError) {
       console.error('MongoDB or Google Places API error, using mock data:', dbError);
-      return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
+      const mockResponse = getMockPlacesResponse(citySlug, serviceSlug, limit);
+      return NextResponse.json(mockResponse);
     }
   } catch (error) {
     console.error('Error in places API route:', error);
@@ -112,6 +142,7 @@ export async function GET(request: NextRequest) {
       const limit = parseInt(searchParams.get('limit') || '10', 10);
       
       if (citySlug && serviceSlug) {
+        console.log(`Falling back to mock data after error: ${citySlug}/${serviceSlug}`);
         return NextResponse.json(getMockPlacesResponse(citySlug, serviceSlug, limit));
       }
     } catch (mockError) {

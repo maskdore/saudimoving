@@ -208,35 +208,49 @@ async function getTopCitiesAndServices() {
 // Get Google Places API results for the city-service combination
 async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: boolean = false) {
   try {
-    // Add a longer timeout for the fetch request (15 seconds)
+    // Add a longer timeout for the fetch request (30 seconds)
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 15000);
+    const timeoutId = setTimeout(() => controller.abort(), 30000); // Increased timeout to 30 seconds
     
     // Add useMockData=false parameter to use real Google Maps API data
     const useMockData = false; // Set to false to use real Google Maps API data
     
+    console.log(`Fetching places for ${citySlug}/${serviceSlug} with forceRefresh=${forceRefresh}`);
+    
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
+    const apiUrl = `${siteUrl}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}&limit=10${useMockData ? '&useMockData=true' : ''}`;
+    
+    console.log(`API URL: ${apiUrl}`);
+    
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}&limit=10${useMockData ? '&useMockData=true' : ''}`,
+      apiUrl,
       { 
-        next: { revalidate: 60 * 60 * 24 }, // Revalidate every 24 hours
-        signal: controller.signal
+        next: { revalidate: 60 * 60 * 6 }, // Revalidate every 6 hours (reduced from 24)
+        signal: controller.signal,
+        cache: 'no-store' // Disable caching to ensure fresh data
       }
     );
     
     clearTimeout(timeoutId);
     
     if (!response.ok) {
-      console.error(`Failed to fetch places: ${response.status}`);
+      console.error(`Failed to fetch places: ${response.status} ${response.statusText}`);
       // Try again with mock data
       return getMockPlacesData(citySlug, serviceSlug);
     }
     
     const data = await response.json();
+    console.log(`Received data with ${data?.results?.length || 0} results. Source: ${data?.source || 'API'}`);
     
     // If no results were returned, try to get mock data
     if (!data || !data.results || data.results.length === 0) {
       console.log('No results returned from API, using mock data');
       return getMockPlacesData(citySlug, serviceSlug);
+    }
+    
+    // If only one result is returned, log it but still return the data
+    if (data.results && data.results.length === 1) {
+      console.log('Only one result returned from API:', data.results[0]);
     }
     
     return data;
