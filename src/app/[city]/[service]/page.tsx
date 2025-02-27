@@ -174,10 +174,9 @@ async function getTopCitiesAndServices() {
         .limit(20)
         .toArray();
       
-      // Get top 20 services
+      // Get all services
       const servicesResult = await db.collection('services')
         .find({})
-        .limit(20)
         .toArray();
       
       // If we have results from the database, use them
@@ -205,7 +204,7 @@ async function getTopCitiesAndServices() {
     const { getMockCities, getMockServices } = await import('@/lib/mock-data');
     
     const mockCities = getMockCities(20);
-    const mockServices = getMockServices(20);
+    const mockServices = getMockServices(100);
     
     const topCities = mockCities.map(city => ({
       englishSlug: city.englishSlug,

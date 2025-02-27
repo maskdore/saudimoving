@@ -114,7 +114,7 @@ async function getCityData(citySlug: string) {
 }
 
 // Get top services from the database
-async function getTopServices(limit = 23) {
+async function getTopServices(limit = 100) {
   try {
     try {
       // Try to get data from MongoDB
