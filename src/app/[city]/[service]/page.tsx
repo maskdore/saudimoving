@@ -226,8 +226,8 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
       apiUrl,
       { 
         next: { revalidate: 60 * 60 * 6 }, // Revalidate every 6 hours (reduced from 24)
-        signal: controller.signal,
-        cache: 'no-store' // Disable caching to ensure fresh data
+        signal: controller.signal
+        // Removed cache: 'no-store' as it conflicts with revalidate
       }
     );
     
@@ -268,7 +268,7 @@ async function getMockPlacesData(citySlug: string, serviceSlug: string) {
     // Make a direct request to the API with useMockData=true
     const response = await fetch(
       `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&useMockData=true&limit=10`,
-      { next: { revalidate: 0 } } // Don't cache this request
+      { next: { revalidate: 0 } } // Use revalidate: 0 to avoid caching
     );
     
     if (!response.ok) {
