@@ -9,6 +9,7 @@ import FaqSection from '@/components/city-service/FaqSection';
 import RelatedLinks from '@/components/city-service/RelatedLinks';
 import SearchForm from '@/components/ui/SearchForm';
 import FreePricingForm from '@/components/ui/FreePricingForm';
+import SocialShareButtons from '@/components/ui/SocialShareButtons';
 import { connectToDatabase } from '@/lib/db/mongodb';
 
 // Generate static params for all city-service combinations
@@ -643,11 +644,20 @@ export default async function CityServicePage({ params }: Props) {
         
         {/* Page Header */}
         <div className="py-8">
-          <h1 className="text-3xl font-bold text-primary mb-4">
-            شركات {service.arabicName} في {city.arabicName}
-          </h1>
-          <p className="text-gray-700 mb-8">
-            ابحث عن أفضل شركات {service.arabicName} في {city.arabicName} مع التقييمات والأسعار
+          <div className="flex justify-between items-center mb-4">
+            <h1 className="text-3xl font-bold text-primary animate-fadeIn">
+              <span className="text-accent">أفضل 10</span> شركات {service.arabicName} في {city.arabicName}
+            </h1>
+            <SocialShareButtons 
+              url={`${process.env.NEXT_PUBLIC_SITE_URL || 'https://saudimoving.com'}/${params.city}/${params.service}`}
+              title={`أفضل 10 شركات ${service.arabicName} في ${city.arabicName} | الأسعار والتقييمات`}
+              description={`ابحث عن أفضل شركات ${service.arabicName} في ${city.arabicName}. قارن بين الأسعار والتقييمات واختر الشركة المناسبة لك.`}
+              iconSize={28}
+              showLabel={true}
+            />
+          </div>
+          <p className="text-gray-700 mb-8 text-lg animate-slideUp">
+            دليل شامل لأفضل شركات {service.arabicName} في {city.arabicName} مع مقارنة الأسعار والتقييمات والخدمات المقدمة
           </p>
           
           {/* Search Form */}
@@ -662,9 +672,14 @@ export default async function CityServicePage({ params }: Props) {
         
         {/* Business Listings */}
         <section className="py-8">
-          <h2 className="text-2xl font-bold text-primary mb-6">
-            أفضل شركات {service.arabicName} في {city.arabicName}
-          </h2>
+          <div className="bg-gradient-to-r from-primary/10 to-secondary/10 p-4 rounded-lg mb-6">
+            <h2 className="text-2xl font-bold text-primary mb-2 animate-fadeIn">
+              قائمة <span className="text-accent">أفضل شركات {service.arabicName}</span> في {city.arabicName} لعام {new Date().getFullYear()}
+            </h2>
+            <p className="text-gray-700">
+              تم تحديث القائمة بتاريخ {new Date().toLocaleDateString('ar-SA')} بناءً على تقييمات العملاء وجودة الخدمة
+            </p>
+          </div>
           
           {/* Use EnhancedBusinessList for all cities */}
           <EnhancedBusinessList

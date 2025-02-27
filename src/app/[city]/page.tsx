@@ -9,6 +9,7 @@ import Breadcrumbs from '@/components/ui/Breadcrumbs';
 import SearchForm from '@/components/ui/SearchForm';
 import FreePricingForm from '@/components/ui/FreePricingForm';
 import TopCompanies from '@/components/city/TopCompanies';
+import SocialShareButtons from '@/components/ui/SocialShareButtons';
 
 // Generate static params for all cities
 export async function generateStaticParams() {
@@ -574,9 +575,18 @@ export default async function CityPage({ params }: Props) {
         <section className="mb-12">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="lg:col-span-2">
-              <h2 className="text-3xl font-bold text-primary mb-6 border-r-4 border-accent pr-4">
-                مدينة {city.arabicName}
-              </h2>
+              <div className="flex justify-between items-center mb-6">
+                <h2 className="text-3xl font-bold text-primary border-r-4 border-accent pr-4">
+                  مدينة {city.arabicName}
+                </h2>
+                <SocialShareButtons 
+                  url={`${process.env.NEXT_PUBLIC_SITE_URL || 'https://saudimoving.com'}/${params.city}`}
+                  title={`شركات نقل عفش ${city.arabicName} | أفضل شركات نقل الأثاث في ${city.arabicName}`}
+                  description={`دليل شامل لأفضل شركات نقل العفش في ${city.arabicName}. مقارنة بين الأسعار والخدمات والتقييمات لاختيار أفضل شركة نقل أثاث في ${city.arabicName}.`}
+                  iconSize={28}
+                  showLabel={true}
+                />
+              </div>
               
               <div className="prose max-w-none rtl" dangerouslySetInnerHTML={{ __html: cityDescription }}></div>
               
