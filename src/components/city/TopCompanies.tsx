@@ -162,10 +162,36 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
           <Tab.Panel>
             <div className="space-y-6">
               {companies.map((company, index) => {
-                // Generate placeholder image URL if no photo is available
-                const photoUrl = company.photos && company.photos.length > 0
-                  ? `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${company.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`
-                  : 'https://placehold.co/400x200?text=No+Image+Available';
+                // Generate image URL
+                const getPhotoUrl = () => {
+                  // If the photo is a direct URL (from mock data)
+                  if (company.photos && company.photos.length > 0 && typeof company.photos[0] === 'string') {
+                    return company.photos[0];
+                  }
+                  
+                  // If the photo is a Google Places photo reference
+                  if (company.photos && company.photos.length > 0 && company.photos[0].photo_reference) {
+                    // If the photo reference is already a full URL
+                    if (company.photos[0].photo_reference.startsWith('http')) {
+                      return company.photos[0].photo_reference;
+                    }
+                    
+                    // If it's a Google Places photo reference (and not a URL)
+                    if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY && !company.photos[0].photo_reference.includes('placehold.co')) {
+                      return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${company.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
+                    }
+                    
+                    // If it's a placeholder URL in the photo_reference field
+                    if (company.photos[0].photo_reference.includes('placehold.co')) {
+                      return company.photos[0].photo_reference;
+                    }
+                  }
+                  
+                  // Default placeholder
+                  return 'https://placehold.co/400x200?text=No+Image+Available';
+                };
+                
+                const photoUrl = getPhotoUrl();
                 
                 return (
                   <div 

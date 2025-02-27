@@ -34,9 +34,19 @@ export default function BusinessCard({ business }: BusinessCardProps) {
     
     // If the photo is a Google Places photo reference
     if (business.photos && business.photos.length > 0 && business.photos[0].photo_reference) {
-      // Check if we have an API key
-      if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY) {
+      // If the photo reference is already a full URL
+      if (business.photos[0].photo_reference.startsWith('http')) {
+        return business.photos[0].photo_reference;
+      }
+      
+      // If it's a Google Places photo reference (and not a URL)
+      if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY && !business.photos[0].photo_reference.includes('placehold.co')) {
         return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${business.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
+      }
+      
+      // If it's a placeholder URL in the photo_reference field
+      if (business.photos[0].photo_reference.includes('placehold.co')) {
+        return business.photos[0].photo_reference;
       }
     }
     
