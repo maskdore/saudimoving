@@ -3,19 +3,29 @@
  * @type {import('next').NextConfig}
  */
 const nextConfig = {
-  // Exclude client-side pages from static generation
+  // Set output to standalone for better Vercel compatibility
   output: 'standalone',
   
   // Exclude specific pages from static generation
   unstable_excludePages: [
     '/admin/reviews',
-    '/auth/error',
-    '/auth/signin',
     '/admin/reviews/[id]',
     '/admin/users',
     '/admin/replies',
-    '/admin/update-slugs'
+    '/admin/update-slugs',
+    '/auth/error',
+    '/auth/signin',
+    '/auth/signout'
   ],
+  
+  // Disable static generation for specific routes
+  experimental: {
+    serverComponentsExternalPackages: ['firebase-admin'],
+    disableOptimizedLoading: true,
+    serverActions: {
+      bodySizeLimit: '2mb',
+    },
+  },
   // Disable ESLint during build
   eslint: {
     // Warning: This allows production builds to successfully complete even if

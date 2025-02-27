@@ -4,6 +4,7 @@ import "./globals.css";
 import SessionProvider from "@/components/auth/SessionProvider";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.saudimoving.com'),
   title: "دليل شركات نقل العفش في المملكة العربية السعودية | سعودي موفينج",
   description: "دليل شامل لشركات نقل العفش في جميع مدن المملكة العربية السعودية مع التقييمات والأسعار",
   keywords: "نقل عفش, شركات نقل العفش, نقل اثاث, السعودية, الرياض, جدة, مكة",
@@ -13,6 +14,16 @@ export const metadata: Metadata = {
   formatDetection: {
     email: false,
     telephone: false,
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'ar_SA',
+    siteName: 'سعودي موفينج',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    creator: '@saudimoving',
+    site: '@saudimoving',
   },
 };
 
