@@ -3,20 +3,38 @@ import * as database from '@/lib/db/database';
 import { searchPlaces, getNextPageResults } from '@/lib/google-places';
 import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, getMockServices } from '@/lib/mock-data';
 
+// Add export config to make this route dynamic
+export const dynamic = 'force-dynamic';
+
 // Set a timeout for API requests
 const API_TIMEOUT = 20000; // 20 seconds
 
 export async function GET(request: NextRequest) {
   try {
-    const searchParams = request.nextUrl.searchParams;
+    // Default values for static generation
+    let citySlug = '';
+    let serviceSlug = '';
+    let nextPageToken = null;
+    let forceRefresh = false;
+    let limit = 10; // Default to 10 results
+    let useMockData = false; // Force using mock data
     
-    // Get query parameters
-    const citySlug = searchParams.get('citySlug');
-    const serviceSlug = searchParams.get('serviceSlug');
-    const nextPageToken = searchParams.get('nextPageToken');
-    const forceRefresh = searchParams.get('forceRefresh') === 'true';
-    const limit = parseInt(searchParams.get('limit') || '1', 10); // Default to 1 result
-    const useMockData = searchParams.get('useMockData') === 'true'; // Force using mock data
+    try {
+      // This will throw an error during static generation
+      const searchParams = request.nextUrl.searchParams;
+      
+      // Get query parameters
+      citySlug = searchParams.get('citySlug') || '';
+      serviceSlug = searchParams.get('serviceSlug') || '';
+      nextPageToken = searchParams.get('nextPageToken');
+      forceRefresh = searchParams.get('forceRefresh') === 'true';
+      limit = parseInt(searchParams.get('limit') || '10', 10);
+      useMockData = searchParams.get('useMockData') === 'true';
+    } catch (paramError) {
+      console.log('Using default parameters for static generation');
+      // During static generation, we'll use mock data
+      useMockData = true;
+    }
     
     if (!citySlug || !serviceSlug) {
       return NextResponse.json(

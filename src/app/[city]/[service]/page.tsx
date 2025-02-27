@@ -657,7 +657,7 @@ export default async function CityServicePage({ params }: Props) {
             citySlug={params.city}
             serviceSlug={params.service}
             businesses={businesses}
-            useMockCompanies={true}
+            useMockCompanies={false}
             loading={false}
             error={placesData?.error}
           />

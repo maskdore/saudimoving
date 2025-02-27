@@ -19,7 +19,7 @@ export default function EnhancedBusinessList({
   serviceSlug,
   loading = false, 
   error, 
-  useMockCompanies = true // Default to true to always show sheet companies
+  useMockCompanies = false // Default to false to prioritize Google Maps results
 }: EnhancedBusinessListProps) {
   // Get companies from the sheet data
   const displayBusinesses = React.useMemo(() => {
