@@ -3,6 +3,14 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import {
+  FaFacebook,
+  FaTwitter,
+  FaTiktok,
+  FaInstagram,
+  FaYoutube,
+  FaSnapchatGhost
+} from 'react-icons/fa';
 
 const footerNavigation = {
   main: [
@@ -93,8 +101,39 @@ export default function Footer() {
           </div>
         </div>
         
-        {/* Copyright */}
+        {/* Social Media */}
         <div className="mt-12 border-t border-gray-700 pt-8">
+          <h3 className="text-sm font-semibold text-accent tracking-wider uppercase text-center mb-6">تابعنا على وسائل التواصل الاجتماعي</h3>
+          <div className="flex justify-center space-x-6 space-x-reverse">
+            <a href="https://www.facebook.com/saudimoving" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">Facebook</span>
+              <FaFacebook className="h-6 w-6" />
+            </a>
+            <a href="https://x.com/i/flow/login?redirect_after_login=%2Fsaudimoving" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">Twitter</span>
+              <FaTwitter className="h-6 w-6" />
+            </a>
+            <a href="https://www.tiktok.com/@saudimoving" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">TikTok</span>
+              <FaTiktok className="h-6 w-6" />
+            </a>
+            <a href="https://www.instagram.com/saudimoving/" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">Instagram</span>
+              <FaInstagram className="h-6 w-6" />
+            </a>
+            <a href="https://www.youtube.com/@saudimoving" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">YouTube</span>
+              <FaYoutube className="h-6 w-6" />
+            </a>
+            <a href="https://www.snapchat.com/add/saudimoving" target="_blank" rel="noopener noreferrer" className="text-gray-200 hover:text-white">
+              <span className="sr-only">Snapchat</span>
+              <FaSnapchatGhost className="h-6 w-6" />
+            </a>
+          </div>
+        </div>
+        
+        {/* Copyright */}
+        <div className="mt-8 pt-4">
           <p className="text-base text-gray-300 text-center">
             &copy; {currentYear} سعودي موفينج. جميع الحقوق محفوظة.
           </p>
