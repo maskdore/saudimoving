@@ -6,6 +6,18 @@
 // Mock cities data
 export const mockCities = [
   {
+    _id: '12',
+    arabicName: 'جازان',
+    englishName: 'Jazan',
+    englishSlug: 'jazan',
+    region: 'الجنوبية',
+    population: 600000,
+    coordinates: {
+      lat: 16.8892,
+      lng: 42.5611
+    }
+  },
+  {
     _id: '11',
     arabicName: 'الباحة',
     englishName: 'Al-Baha',
@@ -524,6 +536,22 @@ export const mockServices = [
 // Function to generate mock places for all services in all cities
 function generateMockPlaces() {
   const cities = [
+    {
+      slug: 'jazan',
+      arabicName: 'جازان',
+      locations: [
+        { lat: 16.8892, lng: 42.5611 },
+        { lat: 16.8992, lng: 42.5711 },
+        { lat: 16.9092, lng: 42.5811 },
+        { lat: 16.9192, lng: 42.5911 }
+      ],
+      addresses: [
+        'شارع الملك فهد، جازان',
+        'حي الروضة، جازان',
+        'حي الشاطئ، جازان',
+        'حي النزهة، جازان'
+      ]
+    },
     {
       slug: 'al-baha',
       arabicName: 'الباحة',
