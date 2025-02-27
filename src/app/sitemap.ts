@@ -121,19 +121,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  // Generate city-service routes
-  const cityServiceRoutes = [];
-  
-  for (const city of cities) {
-    for (const service of services) {
-      cityServiceRoutes.push({
-        url: `${baseUrl}/${city.englishSlug}/${service.englishSlug}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly' as const,
-        priority: 0.7,
-      });
-    }
-  }
+  // City-service routes are now handled by separate sitemap files (sitemap-city-services-1.ts through sitemap-city-services-20.ts)
+  // This is to keep each sitemap file under the recommended 1,000 URL limit
+  // With 287 cities and 69 services, we have 19,803 combinations split across 20 files
 
   // Generate blog post routes
   const blogPostRoutes = posts.map((post) => ({
@@ -163,7 +153,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     ...staticRoutes, 
     ...cityRoutes, 
-    ...cityServiceRoutes,
     ...blogPostRoutes,
     ...blogCategoryRoutes,
     ...blogAuthorRoutes
