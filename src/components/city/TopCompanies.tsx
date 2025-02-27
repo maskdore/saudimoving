@@ -171,24 +171,21 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
                   
                   // If the photo is a Google Places photo reference
                   if (company.photos && company.photos.length > 0 && company.photos[0].photo_reference) {
-                    // If the photo reference is already a full URL
-                    if (company.photos[0].photo_reference.startsWith('http')) {
+                    // If the photo reference is already a full URL or a placeholder
+                    if (company.photos[0].photo_reference.startsWith('http') || 
+                        company.photos[0].photo_reference.startsWith('/images/') ||
+                        company.photos[0].photo_reference.includes('placehold.co')) {
                       return company.photos[0].photo_reference;
                     }
                     
                     // If it's a Google Places photo reference (and not a URL)
-                    if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY && !company.photos[0].photo_reference.includes('placehold.co')) {
+                    if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY) {
                       return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${company.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
-                    }
-                    
-                    // If it's a placeholder URL in the photo_reference field
-                    if (company.photos[0].photo_reference.includes('placehold.co')) {
-                      return company.photos[0].photo_reference;
                     }
                   }
                   
                   // Default placeholder
-                  return 'https://placehold.co/400x200?text=No+Image+Available';
+                  return '/images/placeholder-business.jpg';
                 };
                 
                 const photoUrl = getPhotoUrl();

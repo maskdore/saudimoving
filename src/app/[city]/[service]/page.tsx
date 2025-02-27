@@ -48,9 +48,10 @@ export async function generateStaticParams() {
   }
 }
 
-// Types
+// Types for Next.js App Router page component
 type Props = {
   params: { city: string; service: string };
+  searchParams?: Record<string, string | string[] | undefined>;
 };
 
 // Generate metadata for the page
@@ -211,8 +212,8 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 15000);
     
-    // Add useMockData=true parameter to force using mock data if needed for testing
-    const useMockData = true; // Uncomment this line to force using mock data
+    // Add useMockData=false parameter to use real Google Maps API data
+    const useMockData = false; // Set to false to use real Google Maps API data
     
     const response = await fetch(
       `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}${useMockData ? '&useMockData=true' : ''}`,
