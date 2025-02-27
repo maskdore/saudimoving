@@ -26,7 +26,7 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
     const fetchCompanies = async () => {
       try {
         setLoading(true);
-        // Fetch companies data from the API
+        // Fetch companies data from the API - ensure we get 10 results
         const response = await fetch(
           `/api/places?citySlug=${citySlug}&serviceSlug=furniture-moving-company&limit=10`
         );
@@ -267,20 +267,7 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
                             </div>
                           )}
                           
-                          {/* Website */}
-                          {company.website && (
-                            <div className="flex items-center text-gray-600">
-                              <GlobeAltIcon className="h-5 w-5 ml-1 text-secondary" />
-                              <a 
-                                href={company.website} 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                className="text-sm text-blue-600 hover:underline truncate max-w-[200px]"
-                              >
-                                {new URL(company.website).hostname}
-                              </a>
-                            </div>
-                          )}
+                          {/* Website section removed as per request */}
                           
                           {/* Open/Closed Status */}
                           {company.opening_hours && (

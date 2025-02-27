@@ -149,20 +149,7 @@ export default function BusinessCard({ business }: BusinessCardProps) {
           </div>
         )}
         
-        {/* Website */}
-        {business.website && (
-          <div className="flex items-center mb-2 text-gray-600">
-            <GlobeAltIcon className="h-5 w-5 ml-1 text-secondary" />
-            <a 
-              href={business.website} 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="text-sm text-blue-600 hover:underline truncate max-w-[200px]"
-            >
-              {new URL(business.website).hostname}
-            </a>
-          </div>
-        )}
+        {/* Website section removed as per request */}
         
         {/* Open/Closed Status */}
         {business.opening_hours && (

@@ -226,20 +226,7 @@ export default function EnhancedBusinessCard({ business, featured = false }: Enh
             </div>
           )}
           
-          {/* Website */}
-          {business.website && (
-            <div className="flex items-center text-gray-600">
-              <GlobeAltIcon className="h-5 w-5 ml-2 text-gray-500" />
-              <a 
-                href={business.website} 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="text-sm text-blue-600 hover:underline truncate max-w-[200px]"
-              >
-                {business.website.startsWith('http') ? new URL(business.website).hostname : business.website}
-              </a>
-            </div>
-          )}
+          {/* Website section removed as per request */}
         </div>
         
         {/* Open/Closed Status */}
