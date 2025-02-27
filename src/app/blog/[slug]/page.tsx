@@ -4,7 +4,6 @@ import Image from 'next/image';
 import Link from 'next/link';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-// Fix import paths
 import { getPostBySlug, getRelatedPosts } from '@/data/blog/utils';
 import { formatDate } from '@/lib/utils';
 import { getPostContent } from '@/lib/markdown';
