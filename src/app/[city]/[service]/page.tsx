@@ -86,9 +86,59 @@ export async function generateMetadata(
   };
 }
 
+// Check if a service is city-specific and if it matches the current city
+function isServiceValidForCity(serviceSlug: string, citySlug: string) {
+  // List of problematic services that need special handling
+  const problematicSlugs = [
+    'pakistani-labor-furniture-moving',
+    'furniture-moving-riyadh',
+    '24hour-furniture-moving',
+    'scratch-free-furniture-moving',
+    'licensed-furniture-moving-company',
+    'door-to-door-furniture-moving',
+    'ikea-furniture-technician',
+    'furniture-moving-inside-outside-kingdom',
+    'furniture-moving-free-storage',
+    'furniture-appliances-moving',
+    'buying-used-furniture',
+    'furniture-moving-boxes',
+    'clothing-packaging-bags',
+    'chinese-bedroom-assembly',
+    'moving-tents-marquees',
+    'luxury-furniture-moving',
+    'furniture-moving-long-term-storage',
+    'protecting-furniture-scratches',
+    'moving-delicate-sensitive-devices',
+    'palaces-luxury-villas-moving',
+    'weekend-furniture-moving',
+    'prepare-furniture-for-moving',
+    'best-military-furniture-moving',
+    'vip-furniture-moving-company',
+    'furniture-moving-consultations',
+    'special-needs-furniture-moving',
+    'furniture-arranging-ideas',
+    'furniture-moving-prices',
+    'furniture-moving-offers-discounts'
+  ];
+  
+  // Handle city-specific services
+  if (serviceSlug === 'furniture-moving-riyadh' && citySlug !== 'riyadh') {
+    return false;
+  }
+  
+  // For now, all other services (including the problematic ones) are valid for all cities
+  return true;
+}
+
 // Get city and service data from the database or mock data
 async function getCityAndService(citySlug: string, serviceSlug: string) {
   try {
+    // Check if the service is valid for this city
+    if (!isServiceValidForCity(serviceSlug, citySlug)) {
+      console.log(`Service ${serviceSlug} is not valid for city ${citySlug}`);
+      return { city: null, service: null };
+    }
+    
     // Try to get from database first
     try {
       // Cities and services are in the primary database
