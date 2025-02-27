@@ -3,6 +3,19 @@
  * @type {import('next').NextConfig}
  */
 const nextConfig = {
+  // Exclude client-side pages from static generation
+  output: 'standalone',
+  
+  // Exclude specific pages from static generation
+  unstable_excludePages: [
+    '/admin/reviews',
+    '/auth/error',
+    '/auth/signin',
+    '/admin/reviews/[id]',
+    '/admin/users',
+    '/admin/replies',
+    '/admin/update-slugs'
+  ],
   // Disable ESLint during build
   eslint: {
     // Warning: This allows production builds to successfully complete even if
