@@ -34,10 +34,10 @@ for file in src/app/auth/signin/page.tsx src/app/auth/error/page.tsx src/app/adm
       # Add 'use client' directive at the top of the file if it doesn't exist
       if [[ "$OSTYPE" == "darwin"* ]]; then
         # macOS
-        sed -i '' '1s/^/\'use client\';\n\n/' "$file"
+        sed -i '' '1s/^/"use client";\n\n/' "$file"
       else
         # Linux (Vercel)
-        sed -i '1s/^/\'use client\';\n\n/' "$file"
+        sed -i '1s/^/"use client";\n\n/' "$file"
       fi
       
       echo "Added 'use client' directive to $file"
