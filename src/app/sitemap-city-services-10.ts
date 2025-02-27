@@ -38,8 +38,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const cityServiceRoutes = [];
   const totalCombinations = cities.length * services.length;
   const combinationsPerFile = Math.ceil(totalCombinations / 20);
-  const startIndex = combinationsPerFile * 10;
-  const endIndex = combinationsPerFile * 10;
+  const startIndex = 9 * combinationsPerFile;
+  const endIndex = 10 * combinationsPerFile;
   let count = 0;
   let included = 0;
   
