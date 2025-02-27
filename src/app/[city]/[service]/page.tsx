@@ -27,13 +27,13 @@ export async function generateStaticParams() {
     // Generate all combinations
     const params = [];
     
-    // To reduce the load, we'll only generate params for the most important combinations
-    // Top 5 cities with top 5 services
-    const topCities = cities.slice(0, 5);
-    const topServices = services.slice(0, 5);
+    // Generate params for all cities with all services
+    // To reduce the load, we'll focus on the top cities with all services
+    const topCities = cities.slice(0, 10); // Top 10 cities
+    const allServices = services; // All services
     
     for (const city of topCities) {
-      for (const service of topServices) {
+      for (const service of allServices) {
         params.push({
           city: city.englishSlug,
           service: service.englishSlug,
