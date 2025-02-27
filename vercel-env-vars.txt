@@ -1,0 +1,9 @@
+PRIMARY_MONGODB_URI=mongodb+srv://saudimovingcom:1ezofjxwnUO2QnEb@cluster0.vfvo3.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+SECONDARY_MONGODB_URI=mongodb+srv://althaqelco:NNxjVquQf9WqXxe4@cluster0.0z967.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+NEXT_PUBLIC_SITE_URL=https://saudimoving.com
+MONGODB_DB=saudimoving
+USE_FIRESTORE=false
+GOOGLE_PLACES_API_KEY=AIzaSyATvZ4XzErB6VgEL1TbIThyiN7xCAAn_5I
+NEXT_PUBLIC_GOOGLE_PLACES_API_KEY=AIzaSyATvZ4XzErB6VgEL1TbIThyiN7xCAAn_5I
+ADMIN_API_KEY=admin-key
+NODE_ENV=production

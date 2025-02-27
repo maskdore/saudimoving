@@ -36,8 +36,9 @@ const options = {
   socketTimeoutMS: 45000, // 45 seconds
   retryWrites: true,
   w: 'majority',
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
+  // Removed deprecated options:
+  // useNewUrlParser: true,
+  // useUnifiedTopology: true,
 };
 
 // Simplified options for local connections
