@@ -2,16 +2,32 @@ import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { getMockServices } from '@/lib/mock-data';
 
+// Add export config to make this route dynamic
+export const dynamic = 'force-dynamic';
+
 export async function GET(request: NextRequest) {
   try {
-    const searchParams = request.nextUrl.searchParams;
+    // Default values for static generation
+    let limit = 100;
+    let page = 1;
+    let skip = 0;
+    let search = '';
+    let category = '';
     
-    // Get query parameters
-    const limit = parseInt(searchParams.get('limit') || '100');
-    const page = parseInt(searchParams.get('page') || '1');
-    const skip = (page - 1) * limit;
-    const search = searchParams.get('search') || '';
-    const category = searchParams.get('category') || '';
+    try {
+      // This will throw an error during static generation
+      const searchParams = request.nextUrl.searchParams;
+      
+      // Get query parameters
+      limit = parseInt(searchParams.get('limit') || '100');
+      page = parseInt(searchParams.get('page') || '1');
+      skip = (page - 1) * limit;
+      search = searchParams.get('search') || '';
+      category = searchParams.get('category') || '';
+    } catch (paramError) {
+      console.log('Using default parameters for static generation');
+      // Continue with default values during static generation
+    }
     
     try {
       // Try to connect to MongoDB

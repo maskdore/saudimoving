@@ -46,9 +46,19 @@ A comprehensive directory website for Saudi Arabian moving services, featuring 3
 
 3. Create a `.env.local` file in the root directory with the following variables:
    ```
-   # MongoDB
-   MONGODB_URI=your_mongodb_connection_string
+   # MongoDB Credentials
+   PRIMARY_MONGODB_PASSWORD=your_primary_mongodb_password
+   SECONDARY_MONGODB_PASSWORD=your_secondary_mongodb_password
+   
+   # MongoDB Connection Strings (optional, will be constructed from username and password if not provided)
+   # PRIMARY_MONGODB_URI=your_primary_mongodb_connection_string
+   # SECONDARY_MONGODB_URI=your_secondary_mongodb_connection_string
+   
+   # MongoDB Database Name
    MONGODB_DB=saudimoving
+   
+   # Use Local MongoDB (set to 'true' to use local MongoDB)
+   # USE_LOCAL_MONGODB=true
 
    # Google Places API
    GOOGLE_PLACES_API_KEY=your_google_places_api_key
@@ -96,13 +106,49 @@ A comprehensive directory website for Saudi Arabian moving services, featuring 3
 
 ## Deployment
 
+### Vercel Deployment
+
 The project is optimized for deployment on Vercel:
 
-```bash
-npm run build
-```
+1. Connect your GitHub repository to Vercel
+2. Add the following environment variables in the Vercel project settings:
+   ```
+   # MongoDB Credentials
+   PRIMARY_MONGODB_PASSWORD=your_primary_mongodb_password
+   SECONDARY_MONGODB_PASSWORD=your_secondary_mongodb_password
+   
+   # MongoDB Database Name
+   MONGODB_DB=saudimoving
+   
+   # Google Places API
+   GOOGLE_PLACES_API_KEY=your_google_places_api_key
+   NEXT_PUBLIC_GOOGLE_PLACES_API_KEY=your_google_places_api_key
+   
+   # Site URL
+   NEXT_PUBLIC_SITE_URL=https://your-domain.com
+   ```
 
-For other hosting providers, build the project and deploy the `.next` directory.
+3. Deploy the project
+
+### Manual Deployment
+
+For other hosting providers:
+
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+
+2. Set up the environment variables as described above
+3. Deploy the `.next` directory according to your hosting provider's instructions
+
+### MongoDB Connection Issues
+
+If you encounter MongoDB connection issues during deployment, check the following:
+
+1. Ensure your MongoDB Atlas IP access list includes your deployment server's IP address
+2. Verify that the MongoDB credentials are correct
+3. Check that the TLS/SSL options in `src/lib/db/mongodb.ts` are appropriate for your environment
 
 ## License
 

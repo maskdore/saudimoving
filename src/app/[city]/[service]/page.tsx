@@ -216,7 +216,7 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
     const useMockData = false; // Set to false to use real Google Maps API data
     
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}${useMockData ? '&useMockData=true' : ''}`,
+      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}&limit=10${useMockData ? '&useMockData=true' : ''}`,
       { 
         next: { revalidate: 60 * 60 * 24 }, // Revalidate every 24 hours
         signal: controller.signal
@@ -253,7 +253,7 @@ async function getMockPlacesData(citySlug: string, serviceSlug: string) {
   try {
     // Make a direct request to the API with useMockData=true
     const response = await fetch(
-      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&useMockData=true`,
+      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&useMockData=true&limit=10`,
       { next: { revalidate: 0 } } // Don't cache this request
     );
     
@@ -276,7 +276,7 @@ async function getMockPlacesData(citySlug: string, serviceSlug: string) {
 }
 
 // Define useMockData variable
-const useMockData = true; // Set to true to force using mock data
+const useMockData = false; // Set to false to use real Google Maps API data
 
 // City characteristics for generating unique content
 const cityCharacteristics: Record<string, any> = {
