@@ -20,7 +20,9 @@ const nextConfig = {
     '/admin/update-slugs',
     '/auth/error',
     '/auth/signin',
-    '/auth/signout'
+    '/auth/signout',
+    '/api/admin/reviews',
+    '/api/admin/stats'
   ],
   
   // Disable static generation for specific routes
