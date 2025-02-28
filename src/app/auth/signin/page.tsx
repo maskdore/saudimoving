@@ -5,11 +5,6 @@ import { signIn } from 'next-auth/react';
 import Image from 'next/image';
 import { useRouter, useSearchParams } from 'next/navigation';
 
-// This helps Next.js understand how to statically generate this page
-export function generateStaticParams() {
-  return [];
-}
-
 export default function SignIn() {
   const router = useRouter();
   const searchParams = useSearchParams();

@@ -74,5 +74,48 @@ if [ ! -f "out/index.html" ]; then
   cp src/app/static-fallback.html out/index.html
 fi
 
+# Create a minimal routes-manifest.json file
+echo "Creating routes-manifest.json..."
+cat > out/routes-manifest.json << EOF
+{
+  "version": 3,
+  "pages404": false,
+  "basePath": "",
+  "redirects": [],
+  "rewrites": [],
+  "headers": [],
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/auth/signin",
+      "regex": "^/auth/signin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/signin(?:/)?$"
+    },
+    {
+      "page": "/auth/error",
+      "regex": "^/auth/error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/auth/error(?:/)?$"
+    },
+    {
+      "page": "/admin/reviews",
+      "regex": "^/admin/reviews(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin/reviews(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "i18n": false
+}
+EOF
+echo "Created routes-manifest.json"
+
 # Clean up
 rm -rf .tmp-build

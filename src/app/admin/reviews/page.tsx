@@ -5,11 +5,6 @@ import { useSession } from 'next-auth/react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
-
-// This helps Next.js understand how to statically generate this page
-export function generateStaticParams() {
-  return [];
-}
 import {
   CheckCircleIcon,
   XCircleIcon,

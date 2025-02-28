@@ -5,7 +5,7 @@
 const nextConfig = {
   // Specify a custom build directory
   distDir: '.next',
-  // Set output to export for static site generation with serverless functions
+  // Set output to export for static site generation
   output: 'export',
   
   // Add trailingSlash for consistent URL handling
@@ -25,12 +25,6 @@ const nextConfig = {
     },
   },
   
-  // Exclude problematic pages from static generation
-  unstable_excludeFiles: [
-    '**/app/auth/signin/page.tsx',
-    '**/app/auth/error/page.tsx',
-    '**/app/admin/reviews/page.tsx',
-  ],
   // Disable ESLint during build
   eslint: {
     // Warning: This allows production builds to successfully complete even if
@@ -45,8 +39,9 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   
-  // Configure image options
+  // Configure image options for static export
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
