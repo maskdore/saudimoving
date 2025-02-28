@@ -4,6 +4,9 @@ import { authOptions } from '@/app/api/auth/[...nextauth]/route';
 import { connectToDatabase } from '@/lib/db/database';
 import { validateAndFilterContent } from '../../../lib/content-filter';
 
+// Route segment config
+export const dynamic = 'force-dynamic';
+
 // GET handler for fetching reviews
 export async function GET(req: NextRequest) {
   try {

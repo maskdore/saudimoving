@@ -4,6 +4,9 @@ import { authOptions } from '@/app/api/auth/[...nextauth]/route';
 import { connectToDatabase } from '@/lib/db/database';
 import { validateAndFilterContent } from '@/lib/content-filter';
 
+// Route segment config
+export const dynamic = 'force-dynamic';
+
 // Generate static params for all review IDs
 export async function generateStaticParams() {
   try {
