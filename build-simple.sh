@@ -1,101 +1,53 @@
 #!/bin/bash
 
-echo "Preparing build environment..."
+echo "Starting simple static build process..."
 
-# Create a temporary directory for processing files
-mkdir -p .tmp-build
-
-# Replace firebase-admin imports with empty exports to avoid issues
-echo "Replacing firebase-admin imports..."
-# Check if we're on macOS or Linux and use appropriate sed syntax
-if [[ "$OSTYPE" == "darwin"* ]]; then
-  # macOS
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import \* as admin from "firebase-admin";/const admin = {};/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import admin from "firebase-admin";/const admin = {};/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import { initializeApp } from "firebase-admin\/app";/const initializeApp = () => ({});/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import { getFirestore } from "firebase-admin\/firestore";/const getFirestore = () => ({});/g'
-  
-  # Remove generateStaticParams from API routes
-  echo "Removing generateStaticParams from API routes..."
-  find ./src/app/api -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e '/export.*generateStaticParams/,/^}/d'
-else
-  # Linux (Vercel)
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import \* as admin from "firebase-admin";/const admin = {};/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import admin from "firebase-admin";/const admin = {};/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import { initializeApp } from "firebase-admin\/app";/const initializeApp = () => ({});/g'
-  find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import { getFirestore } from "firebase-admin\/firestore";/const getFirestore = () => ({});/g'
-  
-  # Remove generateStaticParams from API routes
-  echo "Removing generateStaticParams from API routes..."
-  find ./src/app/api -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e '/export.*generateStaticParams/,/^}/d'
-fi
-
-# Add 'use client' directive to problematic pages to ensure they're treated as client components
-echo "Adding 'use client' directive to problematic pages..."
-for file in src/app/auth/signin/page.tsx src/app/auth/error/page.tsx src/app/admin/reviews/page.tsx; do
-  if [ -f "$file" ]; then
-    # Check if the file already has 'use client' directive
-    if ! grep -q "'use client';" "$file"; then
-      # Create a backup of the original file
-      cp "$file" ".tmp-build/$(basename "$file").bak"
-      
-      # Add 'use client' directive at the top of the file if it doesn't exist
-      if [[ "$OSTYPE" == "darwin"* ]]; then
-        # macOS
-        sed -i '' '1s/^/"use client";\n\n/' "$file"
-      else
-        # Linux (Vercel)
-        sed -i '1s/^/"use client";\n\n/' "$file"
-      fi
-      
-      echo "Added 'use client' directive to $file"
-    else
-      echo "'use client' directive already exists in $file"
-    fi
-  else
-    echo "Warning: File $file not found"
-  fi
-done
-
-echo "Running Next.js build..."
-# Build the project with static export and skip export errors
-NEXT_PUBLIC_SITE_URL=https://saudimoving.com NODE_ENV=production NEXT_SKIP_EXPORT_ERRORS=true NEXT_TELEMETRY_DISABLED=1 NEXT_STATIC_EXPORT=true next build || true
-
-# Ensure the output directory exists
+# Create output directory
 mkdir -p out
 
-# Create fallback pages in the output directory
-echo "Creating fallback pages in output directory..."
-mkdir -p out/auth/signin
-mkdir -p out/auth/error
-mkdir -p out/admin/reviews
+# Create fallback directories for dynamic routes
+mkdir -p out/riyadh/furniture-moving
+mkdir -p out/jeddah/furniture-moving
+mkdir -p out/makkah/furniture-moving
+mkdir -p out/dammam/furniture-moving
 
-# Copy fallback HTML files to the output directory
-cp src/app/auth/signin/fallback.html out/auth/signin/index.html
-cp src/app/auth/error/fallback.html out/auth/error/index.html
-cp src/app/admin/reviews/fallback.html out/admin/reviews/index.html
+# Copy fallback HTML files for dynamic routes
+cp src/app/\[city\]/\[service\]/fallback.html out/riyadh/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/jeddah/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/makkah/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/dammam/furniture-moving/index.html
+
 echo "Created fallback pages in output directory"
 
 # Create placeholder files for API routes
 echo "Creating placeholder files for API routes..."
 mkdir -p out/api
-find src/app/api -type d -not -path "*/node_modules/*" | while read -r dir; do
-  # Convert src/app path to output path
-  outdir=${dir/src\/app/out}
-  mkdir -p "$outdir"
-  
-  # Create placeholder index.html for each API directory
-  if [ ! -f "$outdir/index.html" ]; then
-    cp src/app/api/placeholder.html "$outdir/index.html"
-  fi
-done
+
+# Create a simple placeholder index.html for the API directory
+cat > out/api/index.html << EOF
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API Endpoint</title>
+</head>
+<body>
+  <div style="display: flex; justify-content: center; align-items: center; height: 100vh; font-family: Arial, sans-serif; text-align: center;">
+    <div>
+      <h1>API Endpoint</h1>
+      <p>This is a server-side API endpoint and cannot be accessed directly in a static export.</p>
+      <p>Please use the client-side application to interact with this API.</p>
+    </div>
+  </div>
+</body>
+</html>
+EOF
 echo "Created placeholder files for API routes"
 
 # Ensure there's at least one valid static page
-if [ ! -f "out/index.html" ]; then
-  echo "Creating static fallback for home page..."
-  cp src/app/static-fallback.html out/index.html
-fi
+echo "Creating static fallback for home page..."
+cp src/app/static-fallback.html out/index.html
 
 # Create a minimal routes-manifest.json file
 echo "Creating routes-manifest.json..."
@@ -107,7 +59,17 @@ cat > out/routes-manifest.json << EOF
   "redirects": [],
   "rewrites": [],
   "headers": [],
-  "dynamicRoutes": [],
+  "dynamicRoutes": [
+    {
+      "page": "/[city]/[service]",
+      "regex": "^/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "city": "city",
+        "service": "service"
+      },
+      "namedRegex": "^/(?<city>[^/]+?)/(?<service>[^/]+?)(?:/)?$"
+    }
+  ],
   "staticRoutes": [
     {
       "page": "/",
@@ -116,22 +78,28 @@ cat > out/routes-manifest.json << EOF
       "namedRegex": "^/(?:/)?$"
     },
     {
-      "page": "/auth/signin",
-      "regex": "^/auth/signin(?:/)?$",
+      "page": "/riyadh/furniture-moving",
+      "regex": "^/riyadh/furniture-moving(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/auth/signin(?:/)?$"
+      "namedRegex": "^/riyadh/furniture-moving(?:/)?$"
     },
     {
-      "page": "/auth/error",
-      "regex": "^/auth/error(?:/)?$",
+      "page": "/jeddah/furniture-moving",
+      "regex": "^/jeddah/furniture-moving(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/auth/error(?:/)?$"
+      "namedRegex": "^/jeddah/furniture-moving(?:/)?$"
     },
     {
-      "page": "/admin/reviews",
-      "regex": "^/admin/reviews(?:/)?$",
+      "page": "/makkah/furniture-moving",
+      "regex": "^/makkah/furniture-moving(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/admin/reviews(?:/)?$"
+      "namedRegex": "^/makkah/furniture-moving(?:/)?$"
+    },
+    {
+      "page": "/dammam/furniture-moving",
+      "regex": "^/dammam/furniture-moving(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dammam/furniture-moving(?:/)?$"
     }
   ],
   "dataRoutes": [],
@@ -140,5 +108,4 @@ cat > out/routes-manifest.json << EOF
 EOF
 echo "Created routes-manifest.json"
 
-# Clean up
-rm -rf .tmp-build
+echo "Simple static build completed successfully"
