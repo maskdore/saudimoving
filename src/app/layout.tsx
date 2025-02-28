@@ -3,6 +3,12 @@ import Script from "next/script";
 import "./globals.css";
 import SessionProvider from "@/components/auth/SessionProvider";
 
+// This helps Next.js understand how to statically generate pages
+export function generateStaticParams() {
+  // Return an empty array to generate only the default route
+  return [];
+}
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.saudimoving.com'),
   title: "دليل شركات نقل العفش في المملكة العربية السعودية | سعودي موفينج",

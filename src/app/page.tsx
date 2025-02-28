@@ -3,6 +3,11 @@ import Link from 'next/link';
 import MainLayout from '@/components/layout/MainLayout';
 import SearchForm from '@/components/ui/SearchForm';
 
+// This helps Next.js understand how to statically generate this page
+export function generateStaticParams() {
+  return [];
+}
+
 export default function Home() {
   return (
     <MainLayout>
