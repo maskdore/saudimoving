@@ -18,31 +18,6 @@ const nextConfig = {
     '/auth/signout'
   ],
   
-  // Disable static export for dynamic routes
-  exportPathMap: async function (defaultPathMap) {
-    // Filter out the paths we want to exclude
-    const excludePaths = [
-      '/admin/reviews',
-      '/admin/reviews/[id]',
-      '/admin/users',
-      '/admin/replies',
-      '/admin/update-slugs',
-      '/auth/error',
-      '/auth/signin',
-      '/auth/signout'
-    ];
-    
-    // Create a new pathMap without the excluded paths
-    const filteredPathMap = {};
-    for (const [path, config] of Object.entries(defaultPathMap)) {
-      if (!excludePaths.includes(path)) {
-        filteredPathMap[path] = config;
-      }
-    }
-    
-    return filteredPathMap;
-  },
-  
   // Disable static generation for specific routes
   experimental: {
     serverComponentsExternalPackages: ['firebase-admin'],
