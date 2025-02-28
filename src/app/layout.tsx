@@ -36,9 +36,7 @@ export default function RootLayout({
     <html lang="ar" dir="rtl">
       <body className="min-h-screen font-body antialiased">
         <SessionProvider>
-          <main className="flex flex-col min-h-screen">
-            {children}
-          </main>
+          {children}
         </SessionProvider>
         
         {/* StatCounter Tracking Code */}
