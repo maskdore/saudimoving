@@ -16,20 +16,88 @@ import { mockCities, mockServices } from '@/lib/mock-data';
 
 // Define generateStaticParams directly in the page component
 export async function generateStaticParams() {
-  // Return all supported city-service combinations
-  return [
-    // Furniture moving
-    { city: 'riyadh', service: 'furniture-moving' },
-    { city: 'jeddah', service: 'furniture-moving' },
-    { city: 'makkah', service: 'furniture-moving' },
-    { city: 'dammam', service: 'furniture-moving' },
+  try {
+    // Try to get cities and services from the database
+    const { db } = await connectToDatabase('cities');
     
-    // Furniture moving company
-    { city: 'riyadh', service: 'furniture-moving-company' },
-    { city: 'jeddah', service: 'furniture-moving-company' },
-    { city: 'makkah', service: 'furniture-moving-company' },
-    { city: 'dammam', service: 'furniture-moving-company' }
-  ];
+    // Get all cities
+    const cities = await db
+      .collection('cities')
+      .find({})
+      .sort({ population: -1 })
+      .limit(50) // Limit to top 50 cities for static generation
+      .toArray();
+    
+    // Get all services
+    const services = await db
+      .collection('services')
+      .find({})
+      .sort({ popularity: -1 })
+      .limit(20) // Limit to top 20 services for static generation
+      .toArray();
+    
+    // Generate combinations for the most popular cities and services
+    const params = [];
+    
+    // Add the most important combinations first
+    for (const city of cities.slice(0, 10)) { // Top 10 cities
+      for (const service of services.slice(0, 5)) { // Top 5 services
+        params.push({
+          city: city.englishSlug,
+          service: service.englishSlug
+        });
+      }
+    }
+    
+    // Add some additional combinations for coverage
+    for (const city of cities.slice(10, 20)) { // Next 10 cities
+      for (const service of services.slice(0, 3)) { // Top 3 services
+        params.push({
+          city: city.englishSlug,
+          service: service.englishSlug
+        });
+      }
+    }
+    
+    console.log(`Generated ${params.length} static params for city-service pages`);
+    return params;
+  } catch (error) {
+    console.error('Error generating static params:', error);
+    
+    // Fallback to hardcoded combinations for the most important cities and services
+    return [
+      // Furniture moving - Major cities
+      { city: 'riyadh', service: 'furniture-moving' },
+      { city: 'jeddah', service: 'furniture-moving' },
+      { city: 'makkah', service: 'furniture-moving' },
+      { city: 'dammam', service: 'furniture-moving' },
+      { city: 'khobar', service: 'furniture-moving' },
+      { city: 'taif', service: 'furniture-moving' },
+      { city: 'madinah', service: 'furniture-moving' },
+      { city: 'tabuk', service: 'furniture-moving' },
+      { city: 'buraidah', service: 'furniture-moving' },
+      { city: 'hofuf', service: 'furniture-moving' },
+      
+      // Furniture moving company - Major cities
+      { city: 'riyadh', service: 'furniture-moving-company' },
+      { city: 'jeddah', service: 'furniture-moving-company' },
+      { city: 'makkah', service: 'furniture-moving-company' },
+      { city: 'dammam', service: 'furniture-moving-company' },
+      { city: 'khobar', service: 'furniture-moving-company' },
+      
+      // Other popular services for major cities
+      { city: 'riyadh', service: 'furniture-storage' },
+      { city: 'jeddah', service: 'furniture-storage' },
+      { city: 'riyadh', service: 'furniture-packaging' },
+      { city: 'jeddah', service: 'furniture-packaging' },
+      { city: 'riyadh', service: 'house-moving' },
+      { city: 'jeddah', service: 'house-moving' },
+      { city: 'riyadh', service: 'office-moving' },
+      { city: 'jeddah', service: 'office-moving' },
+      
+      // Add more combinations as needed
+    ];
+  }
 }
 
 // Types for Next.js App Router page component
