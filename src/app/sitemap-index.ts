@@ -7,6 +7,10 @@ export default function sitemapIndex(): MetadataRoute.Sitemap {
   // Create an array to hold all sitemap URLs
   const sitemapUrls = [
     {
+      url: `${baseUrl}/sitemap-main.xml`,
+      lastModified: currentDate,
+    },
+    {
       url: `${baseUrl}/sitemap-static.xml`,
       lastModified: currentDate,
     },
