@@ -15,7 +15,8 @@ export function generateStaticParams() {
     { nextauth: ['signout'] },
     { nextauth: ['csrf'] },
     { nextauth: ['providers'] },
-    { nextauth: ['error'] }
+    { nextauth: ['error'] },
+    { nextauth: ['_log'] }
   ];
 }
 
