@@ -11,11 +11,23 @@ mkdir -p out/jeddah/furniture-moving
 mkdir -p out/makkah/furniture-moving
 mkdir -p out/dammam/furniture-moving
 
+# Create furniture-moving-company directories
+mkdir -p out/riyadh/furniture-moving-company
+mkdir -p out/jeddah/furniture-moving-company
+mkdir -p out/makkah/furniture-moving-company
+mkdir -p out/dammam/furniture-moving-company
+
 # Copy fallback HTML files for dynamic routes
 cp src/app/\[city\]/\[service\]/fallback.html out/riyadh/furniture-moving/index.html
 cp src/app/\[city\]/\[service\]/fallback.html out/jeddah/furniture-moving/index.html
 cp src/app/\[city\]/\[service\]/fallback.html out/makkah/furniture-moving/index.html
 cp src/app/\[city\]/\[service\]/fallback.html out/dammam/furniture-moving/index.html
+
+# Copy fallback HTML files for furniture-moving-company
+cp src/app/\[city\]/\[service\]/fallback.html out/riyadh/furniture-moving-company/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/jeddah/furniture-moving-company/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/makkah/furniture-moving-company/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/dammam/furniture-moving-company/index.html
 
 echo "Created fallback pages in output directory"
 
@@ -100,6 +112,30 @@ cat > out/routes-manifest.json << EOF
       "regex": "^/dammam/furniture-moving(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/dammam/furniture-moving(?:/)?$"
+    },
+    {
+      "page": "/riyadh/furniture-moving-company",
+      "regex": "^/riyadh/furniture-moving-company(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/riyadh/furniture-moving-company(?:/)?$"
+    },
+    {
+      "page": "/jeddah/furniture-moving-company",
+      "regex": "^/jeddah/furniture-moving-company(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/jeddah/furniture-moving-company(?:/)?$"
+    },
+    {
+      "page": "/makkah/furniture-moving-company",
+      "regex": "^/makkah/furniture-moving-company(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/makkah/furniture-moving-company(?:/)?$"
+    },
+    {
+      "page": "/dammam/furniture-moving-company",
+      "regex": "^/dammam/furniture-moving-company(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dammam/furniture-moving-company(?:/)?$"
     }
   ],
   "dataRoutes": [],
