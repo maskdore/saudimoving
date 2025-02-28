@@ -19,38 +19,84 @@ const __dirname = path.dirname(__filename);
 // Base URL for the site
 const baseUrl = 'https://saudimoving.com';
 
-// Mock data for testing
-const mockCities = [
-  { englishSlug: 'riyadh', arabicName: 'الرياض' },
-  { englishSlug: 'jeddah', arabicName: 'جدة' },
-  { englishSlug: 'makkah', arabicName: 'مكة المكرمة' },
-  { englishSlug: 'dammam', arabicName: 'الدمام' },
-  { englishSlug: 'khobar', arabicName: 'الخبر' },
-];
+// Generate mock data for testing with the actual scale of the site
+// 287 cities and 69 services = 19,803 URLs
 
-const mockServices = [
-  { englishSlug: 'furniture-moving', arabicName: 'نقل أثاث' },
-  { englishSlug: 'furniture-moving-company', arabicName: 'شركة نقل أثاث' },
-  { englishSlug: 'furniture-storage', arabicName: 'تخزين أثاث' },
-  { englishSlug: 'furniture-packaging', arabicName: 'تغليف أثاث' },
-];
+// Generate 287 cities
+const mockCities = Array.from({ length: 287 }, (_, i) => {
+  const cityNumber = i + 1;
+  return {
+    englishSlug: `city-${cityNumber}`,
+    arabicName: `مدينة ${cityNumber}`
+  };
+});
 
-const mockPosts = [
-  { slug: 'moving-tips', date: '2023-01-01', featured: true },
-  { slug: 'furniture-care', date: '2023-02-01', featured: false },
-  { slug: 'packing-guide', date: '2023-03-01', featured: true },
-];
+// Add major cities at the beginning for better visibility in samples
+mockCities[0] = { englishSlug: 'riyadh', arabicName: 'الرياض' };
+mockCities[1] = { englishSlug: 'jeddah', arabicName: 'جدة' };
+mockCities[2] = { englishSlug: 'makkah', arabicName: 'مكة المكرمة' };
+mockCities[3] = { englishSlug: 'dammam', arabicName: 'الدمام' };
+mockCities[4] = { englishSlug: 'khobar', arabicName: 'الخبر' };
 
-const mockCategories = [
-  { slug: 'moving', name: 'Moving' },
-  { slug: 'packing', name: 'Packing' },
-  { slug: 'storage', name: 'Storage' },
-];
+// Generate 69 services
+const mockServices = Array.from({ length: 69 }, (_, i) => {
+  const serviceNumber = i + 1;
+  return {
+    englishSlug: `service-${serviceNumber}`,
+    arabicName: `خدمة ${serviceNumber}`
+  };
+});
 
-const mockAuthors = [
-  { id: 'john-doe', name: 'John Doe' },
-  { id: 'jane-smith', name: 'Jane Smith' },
-];
+// Add major services at the beginning for better visibility in samples
+mockServices[0] = { englishSlug: 'furniture-moving', arabicName: 'نقل أثاث' };
+mockServices[1] = { englishSlug: 'furniture-moving-company', arabicName: 'شركة نقل أثاث' };
+mockServices[2] = { englishSlug: 'furniture-storage', arabicName: 'تخزين أثاث' };
+mockServices[3] = { englishSlug: 'furniture-packaging', arabicName: 'تغليف أثاث' };
+
+// Generate 50 blog posts
+const mockPosts = Array.from({ length: 50 }, (_, i) => {
+  const postNumber = i + 1;
+  const year = 2023 + Math.floor(i / 12);
+  const month = (i % 12) + 1;
+  const date = `${year}-${month.toString().padStart(2, '0')}-01`;
+  return {
+    slug: `blog-post-${postNumber}`,
+    date,
+    featured: i % 5 === 0 // Every 5th post is featured
+  };
+});
+
+// Add sample posts at the beginning for better visibility in samples
+mockPosts[0] = { slug: 'moving-tips', date: '2023-01-01', featured: true };
+mockPosts[1] = { slug: 'furniture-care', date: '2023-02-01', featured: false };
+mockPosts[2] = { slug: 'packing-guide', date: '2023-03-01', featured: true };
+
+// Generate 10 categories
+const mockCategories = Array.from({ length: 10 }, (_, i) => {
+  const categoryNumber = i + 1;
+  return {
+    slug: `category-${categoryNumber}`,
+    name: `Category ${categoryNumber}`
+  };
+});
+
+// Add sample categories at the beginning for better visibility in samples
+mockCategories[0] = { slug: 'moving', name: 'Moving' };
+mockCategories[1] = { slug: 'packing', name: 'Packing' };
+mockCategories[2] = { slug: 'storage', name: 'Storage' };
+
+// Generate 15 authors
+const mockAuthors = Array.from({ length: 15 }, (_, i) => {
+  const authorNumber = i + 1;
+  return {
+    id: `author-${authorNumber}`,
+    name: `Author ${authorNumber}`
+  };
+});
+
+// Add sample authors at the beginning for better visibility in samples
+mockAuthors[0] = { id: 'john-doe', name: 'John Doe' };
+mockAuthors[1] = { id: 'jane-smith', name: 'Jane Smith' };
 
 /**
  * Generate static pages for the report
