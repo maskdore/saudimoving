@@ -5,8 +5,8 @@
 const nextConfig = {
   // Specify a custom build directory
   distDir: '.next',
-  // Set output to export for static site generation
-  output: 'export',
+  // Set output to export for static site generation only in production
+  output: process.env.NODE_ENV === 'production' ? 'export' : undefined,
   
   // Add trailingSlash for consistent URL handling
   trailingSlash: true,
