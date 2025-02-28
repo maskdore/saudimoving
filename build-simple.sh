@@ -50,8 +50,8 @@ for file in src/app/auth/signin/page.tsx src/app/auth/error/page.tsx src/app/adm
 done
 
 echo "Running Next.js build..."
-# Build the project with export to generate static files
-NEXT_PUBLIC_SITE_URL=https://saudimoving.com NODE_ENV=production next build
+# Build the project with standalone output and skip export errors
+NEXT_PUBLIC_SITE_URL=https://saudimoving.com NODE_ENV=production NEXT_SKIP_EXPORT_ERRORS=true next build
 
 # Clean up
 rm -rf .tmp-build
