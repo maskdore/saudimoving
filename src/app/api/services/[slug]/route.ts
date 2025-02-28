@@ -1,5 +1,32 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
+import { getMockServices } from '@/lib/mock-data';
+
+export async function generateStaticParams() {
+  try {
+    // Try to get data from MongoDB
+    const { db } = await connectToDatabase();
+    
+    // Get all services
+    const services = await db
+      .collection('services')
+      .find({})
+      .sort({ arabicName: 1 })
+      .toArray();
+    
+    return services.map((service) => ({
+      slug: service.englishSlug,
+    }));
+  } catch (error) {
+    console.error('Error fetching services for static params:', error);
+    
+    // Use mock data as fallback
+    const mockServices = getMockServices();
+    return mockServices.map((service) => ({
+      slug: service.englishSlug,
+    }));
+  }
+}
 
 export async function GET(
   request: NextRequest,

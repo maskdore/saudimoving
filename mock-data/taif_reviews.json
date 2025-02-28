@@ -1,0 +1,257 @@
+[
+  {
+    "user_id": "user_10",
+    "city_id": "6",
+    "rating": 1,
+    "content": "قمت بالاستعانة بـ شركة الشرق للنقل لنقل عفش شقتي في الطائف، وكان مستوى الخدمة دون المستوى. أسعارهم مرتفعة مقارنة بمستوى الخدمة. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 96,
+    "createdAt": "2024-10-29T08:16:52.472Z",
+    "updatedAt": "2024-10-29T08:16:52.472Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_taif_1"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "6",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الطائف مع شركة النقل السريع، وكانت التجربة احترافية. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-06-09T02:56:28.004Z",
+    "updatedAt": "2024-06-09T02:56:28.004Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_taif_2"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "6",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة النقل السريع، وكانت التجربة فوق التوقعات. التزموا بالموعد المحدد تماماً. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 13,
+    "createdAt": "2024-09-19T06:41:17.137Z",
+    "updatedAt": "2024-09-19T06:41:17.137Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_taif_3"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "6",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الطائف مع شركة المدينة لنقل العفش، وكانت التجربة ممتازة بكل المقاييس. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 44,
+    "createdAt": "2025-02-01T11:16:09.374Z",
+    "updatedAt": "2025-02-01T11:16:09.374Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_taif_4"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "6",
+    "rating": 4,
+    "content": "اخترت شركة المملكة لنقل العفش لنقل عفش منزلي في الطائف بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-11-10T15:39:20.305Z",
+    "updatedAt": "2024-11-10T15:39:20.305Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_taif_5"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "6",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الخبراء لنقل الأثاث في الطائف، وكانت التجربة مميزة جداً. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-06-27T19:29:38.822Z",
+    "updatedAt": "2024-06-27T19:29:38.822Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_taif_6"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "6",
+    "rating": 4,
+    "content": "استعنت بـ شركة الشرق للنقل لنقل عفش منزلي داخل الطائف، وكان مستوى الخدمة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 45,
+    "createdAt": "2024-06-23T03:30:49.094Z",
+    "updatedAt": "2024-06-23T03:30:49.094Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_taif_7"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "6",
+    "rating": 3,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة المدينة لنقل العفش، وكانت التجربة مقبولة إلى حد ما. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 65,
+    "createdAt": "2024-02-29T11:07:09.890Z",
+    "updatedAt": "2024-02-29T11:07:09.890Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_taif_8"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "6",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل الطائف، وكان مستوى الخدمة احترافية. كانوا منظمين جداً في عملية النقل. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-07-21T08:09:23.462Z",
+    "updatedAt": "2024-07-21T08:09:23.462Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_taif_9"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "6",
+    "rating": 1,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الطائف فتواصلت مع شركة النسر لنقل الأثاث، وكانت الخدمة غير احترافية. العمال لم يكونوا متعاونين بالشكل المطلوب. تجربة سيئة لا أنصح بها.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-04-08T04:40:28.610Z",
+    "updatedAt": "2024-04-08T04:40:28.610Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_taif_10"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "6",
+    "rating": 5,
+    "content": "تعاملت مع شركة الفرسان لنقل العفش بناءً على تقييمات إيجابية في الطائف، وكانت التجربة ممتازة. التزموا بالموعد المحدد تماماً. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 75,
+    "createdAt": "2024-11-05T23:14:30.456Z",
+    "updatedAt": "2024-11-05T23:14:30.456Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg"
+    },
+    "_id": "review_taif_11"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "6",
+    "rating": 5,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الطائف، وكانت الخدمة مميزة جداً. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2025-02-02T06:51:35.676Z",
+    "updatedAt": "2025-02-02T06:51:35.676Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_taif_12"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "6",
+    "rating": 4,
+    "content": "استأجرت شركة الدمام للنقل لنقل أثاث فيلتي في الطائف، وكانت الخدمة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 63,
+    "createdAt": "2024-09-05T08:08:36.868Z",
+    "updatedAt": "2024-09-05T08:08:36.868Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_taif_13"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "6",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة النسر لنقل الأثاث، وكانت التجربة معقولة. لم يكن لديهم كل المعدات اللازمة لكنهم حاولوا إيجاد حلول بديلة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 59,
+    "createdAt": "2024-03-26T05:11:34.903Z",
+    "updatedAt": "2024-03-26T05:11:34.903Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_taif_14"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "6",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الطائف فتواصلت مع شركة الصقر لنقل الأثاث، وكانت الخدمة رائعة. العمال كانوا محترفين ومتعاونين. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 73,
+    "createdAt": "2025-02-17T19:36:33.440Z",
+    "updatedAt": "2025-02-17T19:36:33.440Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_taif_15"
+  }
+]

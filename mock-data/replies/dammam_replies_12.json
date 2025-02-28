@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_dammam_12",
+    "user_id": "user_20",
+    "content": "شكراً لتقييمك دانة العنزي. نشكرك على الإيجابيات التي ذكرتها وسنعمل على معالجة السلبيات.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-18T06:11:49.203Z",
+    "updated_at": "2024-08-18T06:11:49.203Z",
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_dammam_12",
+    "user_id": "user_22",
+    "content": "نشكرك فيصل الجهني على تقييمك. شكراً لتقييمك، سنأخذ ملاحظاتك بعين الاعتبار لتحسين تجربة العملاء.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-17T17:12:38.057Z",
+    "updated_at": "2025-02-17T17:12:38.057Z",
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg",
+      "role": "user"
+    }
+  }
+]

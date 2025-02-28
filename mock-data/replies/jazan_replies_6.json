@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_jazan_6",
+    "user_id": "user_18",
+    "content": "نقدر لك أمل الدوسري مشاركة تجربتك. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-05T07:40:37.191Z",
+    "updated_at": "2024-09-05T07:40:37.191Z",
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jazan_6",
+    "user_id": "user_7",
+    "content": "نشكرك عمر الغامدي على تقييمك. نشكرك على ملاحظاتك وسنعمل على تحسين الجوانب التي ذكرتها.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-01T14:12:18.050Z",
+    "updated_at": "2024-11-01T14:12:18.050Z",
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg",
+      "role": "user"
+    }
+  }
+]

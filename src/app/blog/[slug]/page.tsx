@@ -2,10 +2,19 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import { getPostBySlug, getRelatedPosts } from '@/data/blog/utils';
+import { getPostBySlug, getRelatedPosts, getAllPosts } from '@/data/blog/utils';
 import { formatDate } from '@/lib/utils';
 import { getEnhancedPostContent } from '@/lib/enhanced-markdown';
 import EnhancedBlogPost from './EnhancedBlogPost';
+
+// Generate static params for all blog posts
+export async function generateStaticParams() {
+  const posts = getAllPosts();
+  
+  return posts.map((post) => ({
+    slug: post.slug,
+  }));
+}
 
 // Generate metadata for the page
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {

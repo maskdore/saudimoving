@@ -2,8 +2,16 @@ import { NextRequest, NextResponse } from 'next/server';
 import { importAllData, importCities, importServices } from '@/lib/data-import';
 import { setupTTLIndex } from '@/lib/db/mongodb';
 
-// Add export config to make this route dynamic
-export const dynamic = 'force-dynamic';
+// Instead of using dynamic = 'force-dynamic', we'll use generateStaticParams
+// to make this route compatible with output: 'export'
+export async function generateStaticParams() {
+  // Generate static params for the possible types
+  return [
+    { type: 'cities' },
+    { type: 'services' },
+    { type: null } // Default case
+  ];
+}
 
 export async function GET(request: NextRequest) {
   try {

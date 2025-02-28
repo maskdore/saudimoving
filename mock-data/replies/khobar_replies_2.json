@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_khobar_2",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-06-04T23:13:10.666Z",
+    "updated_at": "2024-06-04T23:13:10.666Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_khobar_2",
+    "user_id": "user_23",
+    "content": "نقدر لك عبدالرحمن الزهراني مشاركة تجربتك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-03-19T12:18:41.260Z",
+    "updated_at": "2024-03-19T12:18:41.260Z",
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_khobar_2",
+    "user_id": "user_1",
+    "content": "نشكرك أحمد الشمري على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-04T11:42:59.683Z",
+    "updated_at": "2024-05-04T11:42:59.683Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg",
+      "role": "user"
+    }
+  }
+]

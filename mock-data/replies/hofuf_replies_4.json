@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_hofuf_4",
+    "user_id": "user_8",
+    "content": "شكراً جزيلاً سلطان الشهراني لتقييمك. شكراً لملاحظاتك، سنعمل على معالجة النقاط التي ذكرتها لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-07-24T08:12:41.086Z",
+    "updated_at": "2024-07-24T08:12:41.086Z",
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_hofuf_4",
+    "user_id": "user_2",
+    "content": "نشكرك محمد العتيبي على تقييمك. نقدر صراحتك ونعدك بأخذ ملاحظاتك بعين الاعتبار لتطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-24T10:32:30.741Z",
+    "updated_at": "2024-12-24T10:32:30.741Z",
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "role": "user"
+    }
+  }
+]

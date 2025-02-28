@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_jeddah_11",
+    "user_id": "user_1",
+    "content": "شكراً لتقييمك أحمد الشمري. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-06-06T16:31:28.162Z",
+    "updated_at": "2024-06-06T16:31:28.162Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jeddah_11",
+    "user_id": "user_21",
+    "content": "شكراً جزيلاً ماجد السلمي لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-11T05:10:26.842Z",
+    "updated_at": "2024-05-11T05:10:26.842Z",
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jeddah_11",
+    "user_id": "user_3",
+    "content": "شكراً لتقييمك عبدالله القحطاني. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-13T05:51:05.465Z",
+    "updated_at": "2024-10-13T05:51:05.465Z",
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "role": "user"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_jeddah_5",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. شكراً لملاحظاتك، سنعمل على معالجة النقاط التي ذكرتها لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-11-28T08:11:17.148Z",
+    "updated_at": "2024-11-28T08:11:17.148Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_jeddah_5",
+    "user_id": "user_15",
+    "content": "نقدر لك ريم القحطاني مشاركة تجربتك. نعتذر عن أي إزعاج قد سببناه لك ونقدر ملاحظاتك التي ستساعدنا في التطوير.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-19T02:20:58.839Z",
+    "updated_at": "2025-02-19T02:20:58.839Z",
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg",
+      "role": "user"
+    }
+  }
+]

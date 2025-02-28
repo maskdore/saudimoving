@@ -2,8 +2,13 @@ import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { getMockServices } from '@/lib/mock-data';
 
-// Add export config to make this route dynamic
-export const dynamic = 'force-dynamic';
+// Instead of using dynamic = 'force-dynamic', we'll use generateStaticParams
+// to make this route compatible with output: 'export'
+export async function generateStaticParams() {
+  // Generate static params for the possible combinations
+  // Since this is a GET route without path parameters, we just return an empty array
+  return [{}];
+}
 
 export async function GET(request: NextRequest) {
   try {

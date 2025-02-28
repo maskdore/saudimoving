@@ -3,6 +3,28 @@ import { connectToDatabase } from '@/lib/db/database';
 import { getCurrentUser, requireAuth, moderateContent, hasPermission } from '@/lib/auth-utils';
 import { ObjectId } from 'mongodb';
 
+// Generate static params for all review IDs
+export async function generateStaticParams() {
+  try {
+    // Connect to database
+    const { db } = await connectToDatabase('reviews');
+    
+    // Get all review IDs
+    const reviews = await db.collection('reviews')
+      .find({})
+      .project({ _id: 1 })
+      .limit(1000) // Limit to 1000 reviews to avoid too many static pages
+      .toArray();
+    
+    return reviews.map((review) => ({
+      reviewId: review._id.toString(),
+    }));
+  } catch (error) {
+    console.error('Error generating static params for reviews:', error);
+    return [];
+  }
+}
+
 // GET /api/reviews/[reviewId] - Get a specific review
 export async function GET(
   req: NextRequest,

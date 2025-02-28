@@ -1,0 +1,155 @@
+[
+  {
+    "user_id": "user_3",
+    "city_id": "4",
+    "rating": 4,
+    "content": "اخترت شركة الخليج لنقل الأثاث لنقل عفش منزلي في المدينة المنورة بعد توصية من صديق، وكانت الخدمة احترافية. قدموا خدمات إضافية دون تكلفة زائدة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 83,
+    "createdAt": "2024-09-06T07:24:46.426Z",
+    "updatedAt": "2024-09-06T07:24:46.426Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_madinah_1"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "4",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل المدينة المنورة، وكان مستوى الخدمة أكثر من رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-08-21T22:08:10.924Z",
+    "updatedAt": "2024-08-21T22:08:10.924Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_madinah_2"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "4",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في المدينة المنورة فتواصلت مع شركة الدمام للنقل، وكانت الخدمة مخيبة للآمال. تأخروا كثيراً عن الموعد المحدد. خدمة لا ترقى للمستوى المطلوب.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2025-01-16T01:55:10.638Z",
+    "updatedAt": "2025-01-16T01:55:10.638Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_madinah_3"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "4",
+    "rating": 2,
+    "content": "قمت بالاستعانة بـ شركة الخبراء لنقل الأثاث لنقل عفش شقتي في المدينة المنورة، وكان مستوى الخدمة سيئة للغاية. كان هناك نقص في عدد العمال. خدمة لا ترقى للمستوى المطلوب.",
+    "status": "approved",
+    "engagement_score": 19,
+    "createdAt": "2024-10-16T15:46:34.324Z",
+    "updatedAt": "2024-10-16T15:46:34.324Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_madinah_4"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "4",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة النقل السريع لنقل عفش شقتي في المدينة المنورة، وكان مستوى الخدمة مقبولة. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 53,
+    "createdAt": "2024-12-28T15:11:43.742Z",
+    "updatedAt": "2024-12-28T15:11:43.742Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_madinah_5"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "4",
+    "rating": 4,
+    "content": "استعنت بـ شركة الرياض لنقل العفش لنقل عفش منزلي داخل المدينة المنورة، وكان مستوى الخدمة متوسطة. لم يكن لديهم كل المعدات اللازمة لكنهم حاولوا إيجاد حلول بديلة. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 67,
+    "createdAt": "2024-06-08T14:39:17.890Z",
+    "updatedAt": "2024-06-08T14:39:17.890Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_madinah_6"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "4",
+    "rating": 4,
+    "content": "تعاملت مع شركة الدمام للنقل لنقل أثاث منزلي في المدينة المنورة، وكانت التجربة احترافية. العمال كانوا محترفين ومتعاونين. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-08-20T10:56:28.021Z",
+    "updatedAt": "2024-08-20T10:56:28.021Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_madinah_7"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "4",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى المدينة المنورة مع شركة المدينة لنقل العفش، وكانت التجربة أكثر من رائعة. تواصلهم كان ممتاز طوال فترة النقل. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 16,
+    "createdAt": "2024-09-25T23:38:26.404Z",
+    "updatedAt": "2024-09-25T23:38:26.404Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_madinah_8"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "4",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في المدينة المنورة واخترت شركة الإتقان للنقل، وكانت التجربة رائعة. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-07-24T00:28:47.121Z",
+    "updatedAt": "2024-07-24T00:28:47.121Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_madinah_9"
+  }
+]

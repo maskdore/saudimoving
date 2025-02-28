@@ -3,6 +3,28 @@ import { connectToDatabase } from '@/lib/db/database';
 import { getCurrentUser, requireAuth, moderateContent, hasPermission } from '@/lib/auth-utils';
 import { ObjectId } from 'mongodb';
 
+// Generate static params for all reply IDs
+export async function generateStaticParams() {
+  try {
+    // Connect to database
+    const { db } = await connectToDatabase('replies');
+    
+    // Get all reply IDs
+    const replies = await db.collection('replies')
+      .find({})
+      .project({ _id: 1 })
+      .limit(1000) // Limit to 1000 replies to avoid too many static pages
+      .toArray();
+    
+    return replies.map((reply) => ({
+      id: reply._id.toString(),
+    }));
+  } catch (error) {
+    console.error('Error generating static params for replies:', error);
+    return [];
+  }
+}
+
 // GET /api/replies/[id] - Get a specific reply
 export async function GET(
   req: NextRequest,

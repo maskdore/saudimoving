@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_dammam_4",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-16T17:16:53.590Z",
+    "updated_at": "2024-04-16T17:16:53.590Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_dammam_4",
+    "user_id": "user_16",
+    "content": "نقدر لك لمياء الحربي مشاركة تجربتك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-29T17:17:49.314Z",
+    "updated_at": "2024-12-29T17:17:49.314Z",
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_dammam_4",
+    "user_id": "user_23",
+    "content": "شكراً لتقييمك عبدالرحمن الزهراني. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-11T15:27:13.921Z",
+    "updated_at": "2024-05-11T15:27:13.921Z",
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "user"
+    }
+  }
+]

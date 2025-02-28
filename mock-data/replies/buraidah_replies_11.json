@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_buraidah_11",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-13T18:00:59.005Z",
+    "updated_at": "2024-05-13T18:00:59.005Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_buraidah_11",
+    "user_id": "user_28",
+    "content": "نشكرك مشعل الرويلي على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-10T03:33:00.276Z",
+    "updated_at": "2024-11-10T03:33:00.276Z",
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_buraidah_11",
+    "user_id": "user_22",
+    "content": "نشكرك فيصل الجهني على تقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-06T19:20:00.904Z",
+    "updated_at": "2024-11-06T19:20:00.904Z",
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg",
+      "role": "user"
+    }
+  }
+]

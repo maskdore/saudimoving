@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_jazan_15",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-09-10T09:47:47.467Z",
+    "updated_at": "2024-09-10T09:47:47.467Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_jazan_15",
+    "user_id": "user_12",
+    "content": "شكراً جزيلاً نورة السبيعي لتقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-13T08:32:26.147Z",
+    "updated_at": "2024-08-13T08:32:26.147Z",
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jazan_15",
+    "user_id": "user_29",
+    "content": "نشكرك نايف الحازمي على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-10T08:47:50.419Z",
+    "updated_at": "2024-09-10T08:47:50.419Z",
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_madinah_2",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-06-07T06:58:38.938Z",
+    "updated_at": "2024-06-07T06:58:38.938Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_madinah_2",
+    "user_id": "user_10",
+    "content": "نشكرك بندر العنزي على تقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-27T04:02:20.338Z",
+    "updated_at": "2024-12-27T04:02:20.338Z",
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg",
+      "role": "user"
+    }
+  }
+]

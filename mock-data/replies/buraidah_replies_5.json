@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_buraidah_5",
+    "user_id": "user_23",
+    "content": "شكراً جزيلاً عبدالرحمن الزهراني لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-11T17:36:09.946Z",
+    "updated_at": "2024-09-11T17:36:09.946Z",
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  }
+]

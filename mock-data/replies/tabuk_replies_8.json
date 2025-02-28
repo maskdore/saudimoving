@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_tabuk_8",
+    "user_id": "user_3",
+    "content": "نقدر لك عبدالله القحطاني مشاركة تجربتك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-06T08:36:15.561Z",
+    "updated_at": "2024-09-06T08:36:15.561Z",
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_8",
+    "user_id": "user_6",
+    "content": "شكراً جزيلاً سعود المطيري لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-04-20T13:45:48.353Z",
+    "updated_at": "2024-04-20T13:45:48.353Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_8",
+    "user_id": "user_27",
+    "content": "شكراً جزيلاً طلال العمري لتقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-01T15:19:12.898Z",
+    "updated_at": "2025-02-01T15:19:12.898Z",
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg",
+      "role": "user"
+    }
+  }
+]

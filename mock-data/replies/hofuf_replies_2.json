@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_hofuf_2",
+    "user_id": "user_19",
+    "content": "شكراً جزيلاً جواهر المالكي لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-12T15:17:28.006Z",
+    "updated_at": "2025-01-12T15:17:28.006Z",
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg",
+      "role": "user"
+    }
+  }
+]

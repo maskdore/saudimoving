@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_khobar_13",
+    "user_id": "user_14",
+    "content": "نشكرك منى العتيبي على تقييمك. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-13T20:50:07.146Z",
+    "updated_at": "2025-01-13T20:50:07.146Z",
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg",
+      "role": "user"
+    }
+  }
+]

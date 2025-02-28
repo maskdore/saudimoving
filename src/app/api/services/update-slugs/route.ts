@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
 import * as database from '@/lib/db/database';
 
-// Add export config to make this route dynamic
-export const dynamic = 'force-dynamic';
+// Instead of using dynamic = 'force-dynamic', we'll use generateStaticParams
+// to make this route compatible with output: 'export'
+export async function generateStaticParams() {
+  // Generate static params for the possible combinations
+  // Since this is a GET route without path parameters, we just return an empty array
+  return [{}];
+}
 
 // القائمة الصحيحة للـ slugs
 const correctSlugs = [

@@ -1,0 +1,2807 @@
+[
+  {
+    "user_id": "user_15",
+    "city_id": "1",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الرياض واخترت شركة المحترفون للنقل، وكانت التجربة غير احترافية. أسعارهم مرتفعة مقارنة بمستوى الخدمة. تجربة مخيبة للآمال.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-04-28T06:09:13.355Z",
+    "updatedAt": "2024-04-28T06:09:13.355Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_riyadh_1"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "1",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الرياض مع شركة الخليج لنقل الأثاث، وكانت التجربة رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 46,
+    "createdAt": "2024-09-06T21:28:20.672Z",
+    "updatedAt": "2024-09-06T21:28:20.672Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_riyadh_2"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استعنت بـ شركة النسر لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة رائعة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-08-16T14:51:16.758Z",
+    "updatedAt": "2024-08-16T14:51:16.758Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_riyadh_3"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "1",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الرياض لنقل العفش في الرياض، وكانت التجربة فوق التوقعات. قدموا خدمات إضافية دون تكلفة زائدة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 49,
+    "createdAt": "2024-11-07T00:01:17.485Z",
+    "updatedAt": "2024-11-07T00:01:17.485Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_riyadh_4"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "1",
+    "rating": 1,
+    "content": "اخترت شركة النقل السريع لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة أقل من المتوقع. أسعارهم مرتفعة مقارنة بمستوى الخدمة. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 66,
+    "createdAt": "2024-11-05T18:36:35.397Z",
+    "updatedAt": "2024-11-05T18:36:35.397Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_riyadh_5"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "1",
+    "rating": 3,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة عادية. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 70,
+    "createdAt": "2024-07-28T07:25:17.943Z",
+    "updatedAt": "2024-07-28T07:25:17.943Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_riyadh_6"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "1",
+    "rating": 5,
+    "content": "تعاملت مع شركة الخليج لنقل الأثاث لنقل أثاث منزلي في الرياض، وكانت التجربة ممتازة. العمال كانوا محترفين ومتعاونين. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 65,
+    "createdAt": "2024-05-29T00:21:06.363Z",
+    "updatedAt": "2024-05-29T00:21:06.363Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_riyadh_7"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "1",
+    "rating": 3,
+    "content": "اخترت شركة الأمانة للنقل لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة معقولة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-03-04T10:41:37.477Z",
+    "updatedAt": "2024-03-04T10:41:37.477Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_riyadh_8"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "1",
+    "rating": 4,
+    "content": "اخترت شركة الجزيرة للنقل لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة فوق التوقعات. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-12-16T23:39:33.015Z",
+    "updatedAt": "2024-12-16T23:39:33.015Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_riyadh_9"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استعنت بـ شركة مكة للنقل لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-08-28T18:13:21.134Z",
+    "updatedAt": "2024-08-28T18:13:21.134Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_riyadh_10"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة الشرق للنقل لنقل أثاث فيلتي في الرياض، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 72,
+    "createdAt": "2024-10-10T15:31:13.245Z",
+    "updatedAt": "2024-10-10T15:31:13.245Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_riyadh_11"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "1",
+    "rating": 5,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في الرياض، وكان مستوى الخدمة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-09-22T00:59:49.171Z",
+    "updatedAt": "2024-09-22T00:59:49.171Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_riyadh_12"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في الرياض، وكانت الخدمة معقولة. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2025-01-19T18:18:47.353Z",
+    "updatedAt": "2025-01-19T18:18:47.353Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg"
+    },
+    "_id": "review_riyadh_13"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة جدة لنقل الأثاث لنقل أثاث فيلتي في الرياض، وكانت الخدمة عادية. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 72,
+    "createdAt": "2024-12-03T03:15:38.336Z",
+    "updatedAt": "2024-12-03T03:15:38.336Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_riyadh_14"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "1",
+    "rating": 2,
+    "content": "استعنت بـ شركة الخليج لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة مخيبة للآمال. استغرقوا وقتاً طويلاً في عملية النقل. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-10-30T05:27:36.142Z",
+    "updatedAt": "2024-10-30T05:27:36.142Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/9.jpg"
+    },
+    "_id": "review_riyadh_15"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "2",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الدمام للنقل لنقل عفش شقتي في جدة، وكان مستوى الخدمة ممتازة بكل المقاييس. تواصلهم كان ممتاز طوال فترة النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-12-01T22:39:34.434Z",
+    "updatedAt": "2024-12-01T22:39:34.434Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_jeddah_1"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة أكثر من رائعة. التزموا بالموعد المحدد تماماً. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 84,
+    "createdAt": "2024-10-28T03:24:18.274Z",
+    "updatedAt": "2024-10-28T03:24:18.274Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_jeddah_2"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة المحترفون للنقل لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة ممتازة. تواصلهم كان ممتاز طوال فترة النقل. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-10-12T18:18:48.417Z",
+    "updatedAt": "2024-10-12T18:18:48.417Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_jeddah_3"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-08-17T17:28:27.631Z",
+    "updatedAt": "2024-08-17T17:28:27.631Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jeddah_4"
+  },
+  {
+    "user_id": "user_17",
+    "city_id": "2",
+    "rating": 1,
+    "content": "استأجرت شركة المدينة لنقل العفش لنقل أثاث فيلتي في جدة، وكانت الخدمة دون المستوى. استغرقوا وقتاً طويلاً في عملية النقل. تجربة سيئة لا أنصح بها.",
+    "status": "approved",
+    "engagement_score": 11,
+    "createdAt": "2024-03-12T15:38:36.241Z",
+    "updatedAt": "2024-03-12T15:38:36.241Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبير الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_jeddah_5"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "2",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة النسر لنقل الأثاث، وكانت التجربة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 73,
+    "createdAt": "2024-05-19T17:21:39.275Z",
+    "updatedAt": "2024-05-19T17:21:39.275Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_jeddah_6"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "2",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة المدينة لنقل العفش، وكانت التجربة فوق التوقعات. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 44,
+    "createdAt": "2024-09-22T01:51:40.866Z",
+    "updatedAt": "2024-09-22T01:51:40.866Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_jeddah_7"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تعاملت مع شركة المملكة لنقل العفش لنقل أثاث منزلي في جدة، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 55,
+    "createdAt": "2024-12-06T09:09:59.435Z",
+    "updatedAt": "2024-12-06T09:09:59.435Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jeddah_8"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تعاملت مع شركة المدينة لنقل العفش لنقل أثاث منزلي في جدة، وكانت التجربة ممتازة بكل المقاييس. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-12-03T21:17:18.531Z",
+    "updatedAt": "2024-12-03T21:17:18.531Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_jeddah_9"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "2",
+    "rating": 4,
+    "content": "اخترت شركة الإتقان للنقل لنقل عفش منزلي في جدة بعد توصية من صديق، وكانت الخدمة فوق التوقعات. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-03-20T23:56:04.000Z",
+    "updatedAt": "2024-03-20T23:56:04.000Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_jeddah_10"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "2",
+    "rating": 4,
+    "content": "اخترت شركة مكة للنقل لنقل عفش منزلي في جدة بعد توصية من صديق، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 48,
+    "createdAt": "2024-08-06T19:08:33.770Z",
+    "updatedAt": "2024-08-06T19:08:33.770Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_jeddah_11"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "2",
+    "rating": 3,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة المحترفون للنقل، وكانت التجربة مقبولة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 64,
+    "createdAt": "2024-04-15T21:13:18.690Z",
+    "updatedAt": "2024-04-15T21:13:18.690Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_jeddah_12"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة جدة لنقل الأثاث في جدة، وكانت التجربة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 78,
+    "createdAt": "2024-08-11T08:09:27.452Z",
+    "updatedAt": "2024-08-11T08:09:27.452Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_jeddah_13"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة أكثر من رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 56,
+    "createdAt": "2024-06-28T08:25:28.631Z",
+    "updatedAt": "2024-06-28T08:25:28.631Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_makkah_1"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "3",
+    "rating": 5,
+    "content": "تعاملت مع شركة الخبراء لنقل الأثاث بناءً على تقييمات إيجابية في مكة المكرمة، وكانت التجربة ممتازة بكل المقاييس. تواصلهم كان ممتاز طوال فترة النقل. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-07-06T18:25:27.338Z",
+    "updatedAt": "2024-07-06T18:25:27.338Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_makkah_2"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة المحترفون للنقل، وكانت الخدمة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-08-20T03:59:38.748Z",
+    "updatedAt": "2024-08-20T03:59:38.748Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_makkah_3"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "3",
+    "rating": 3,
+    "content": "تعاملت مع شركة النقل السريع لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة جيدة نوعاً ما. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-07-18T09:09:37.647Z",
+    "updatedAt": "2024-07-18T09:09:37.647Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_makkah_4"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "3",
+    "rating": 5,
+    "content": "تعاملت مع شركة الفهد للنقل لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 15,
+    "createdAt": "2024-10-14T14:35:53.144Z",
+    "updatedAt": "2024-10-14T14:35:53.144Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_makkah_5"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الفرسان لنقل العفش، وكانت الخدمة ممتازة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 36,
+    "createdAt": "2024-08-02T21:33:41.958Z",
+    "updatedAt": "2024-08-02T21:33:41.958Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_makkah_6"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "3",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى مكة المكرمة مع شركة الشرق للنقل، وكانت التجربة ممتازة بكل المقاييس. كانوا منظمين جداً في عملية النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-10-19T16:59:15.600Z",
+    "updatedAt": "2024-10-19T16:59:15.600Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_makkah_7"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الفرسان لنقل العفش، وكانت الخدمة رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 75,
+    "createdAt": "2024-04-06T19:12:56.810Z",
+    "updatedAt": "2024-04-06T19:12:56.810Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_makkah_8"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "3",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في مكة المكرمة واخترت شركة الصقر لنقل الأثاث، وكانت التجربة سيئة. تأخروا كثيراً عن الموعد المحدد. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2025-02-10T17:28:37.898Z",
+    "updatedAt": "2025-02-10T17:28:37.898Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_makkah_9"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "3",
+    "rating": 4,
+    "content": "تعاملت مع شركة الفهد للنقل لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة مميزة جداً. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 22,
+    "createdAt": "2024-09-12T20:50:16.978Z",
+    "updatedAt": "2024-09-12T20:50:16.978Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_makkah_10"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "3",
+    "rating": 4,
+    "content": "استأجرت شركة الشرق للنقل لنقل أثاث فيلتي في مكة المكرمة، وكانت الخدمة ممتازة بكل المقاييس. أسعارهم مناسبة مقارنة بالخدمة الممتازة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-12-09T17:56:51.381Z",
+    "updatedAt": "2024-12-09T17:56:51.381Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_makkah_11"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "3",
+    "rating": 4,
+    "content": "تعاملت مع شركة الدمام للنقل بناءً على تقييمات إيجابية في مكة المكرمة، وكانت التجربة متوسطة. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. تجربة مقبولة بشكل عام.",
+    "status": "approved",
+    "engagement_score": 47,
+    "createdAt": "2024-03-12T17:48:53.147Z",
+    "updatedAt": "2024-03-12T17:48:53.147Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_makkah_12"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "3",
+    "rating": 2,
+    "content": "اخترت شركة الشرق للنقل لنقل عفش منزلي في مكة المكرمة بعد توصية من صديق، وكانت الخدمة سيئة للغاية. العمال لم يكونوا متعاونين بالشكل المطلوب. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-11-17T09:19:14.596Z",
+    "updatedAt": "2024-11-17T09:19:14.596Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_makkah_13"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "4",
+    "rating": 4,
+    "content": "اخترت شركة الخليج لنقل الأثاث لنقل عفش منزلي في المدينة المنورة بعد توصية من صديق، وكانت الخدمة احترافية. قدموا خدمات إضافية دون تكلفة زائدة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 83,
+    "createdAt": "2024-09-06T07:24:46.426Z",
+    "updatedAt": "2024-09-06T07:24:46.426Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_madinah_1"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "4",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل المدينة المنورة، وكان مستوى الخدمة أكثر من رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-08-21T22:08:10.924Z",
+    "updatedAt": "2024-08-21T22:08:10.924Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_madinah_2"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "4",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في المدينة المنورة فتواصلت مع شركة الدمام للنقل، وكانت الخدمة مخيبة للآمال. تأخروا كثيراً عن الموعد المحدد. خدمة لا ترقى للمستوى المطلوب.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2025-01-16T01:55:10.638Z",
+    "updatedAt": "2025-01-16T01:55:10.638Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_madinah_3"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "4",
+    "rating": 2,
+    "content": "قمت بالاستعانة بـ شركة الخبراء لنقل الأثاث لنقل عفش شقتي في المدينة المنورة، وكان مستوى الخدمة سيئة للغاية. كان هناك نقص في عدد العمال. خدمة لا ترقى للمستوى المطلوب.",
+    "status": "approved",
+    "engagement_score": 19,
+    "createdAt": "2024-10-16T15:46:34.324Z",
+    "updatedAt": "2024-10-16T15:46:34.324Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_madinah_4"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "4",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة النقل السريع لنقل عفش شقتي في المدينة المنورة، وكان مستوى الخدمة مقبولة. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 53,
+    "createdAt": "2024-12-28T15:11:43.742Z",
+    "updatedAt": "2024-12-28T15:11:43.742Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_madinah_5"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "4",
+    "rating": 4,
+    "content": "استعنت بـ شركة الرياض لنقل العفش لنقل عفش منزلي داخل المدينة المنورة، وكان مستوى الخدمة متوسطة. لم يكن لديهم كل المعدات اللازمة لكنهم حاولوا إيجاد حلول بديلة. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 67,
+    "createdAt": "2024-06-08T14:39:17.890Z",
+    "updatedAt": "2024-06-08T14:39:17.890Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_madinah_6"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "4",
+    "rating": 4,
+    "content": "تعاملت مع شركة الدمام للنقل لنقل أثاث منزلي في المدينة المنورة، وكانت التجربة احترافية. العمال كانوا محترفين ومتعاونين. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-08-20T10:56:28.021Z",
+    "updatedAt": "2024-08-20T10:56:28.021Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_madinah_7"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "4",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى المدينة المنورة مع شركة المدينة لنقل العفش، وكانت التجربة أكثر من رائعة. تواصلهم كان ممتاز طوال فترة النقل. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 16,
+    "createdAt": "2024-09-25T23:38:26.404Z",
+    "updatedAt": "2024-09-25T23:38:26.404Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_madinah_8"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "4",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في المدينة المنورة واخترت شركة الإتقان للنقل، وكانت التجربة رائعة. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-07-24T00:28:47.121Z",
+    "updatedAt": "2024-07-24T00:28:47.121Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_madinah_9"
+  },
+  {
+    "user_id": "user_17",
+    "city_id": "5",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الشرق للنقل في الدمام، وكانت التجربة أكثر من رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 45,
+    "createdAt": "2025-02-01T18:17:08.885Z",
+    "updatedAt": "2025-02-01T18:17:08.885Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبير الشمري",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_dammam_1"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "5",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الدمام فتواصلت مع شركة الفرسان لنقل العفش، وكانت الخدمة ممتازة بكل المقاييس. قدموا خدمات إضافية دون تكلفة زائدة. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-08-13T08:45:19.951Z",
+    "updatedAt": "2024-08-13T08:45:19.951Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_dammam_2"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "5",
+    "rating": 5,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل الدمام، وكان مستوى الخدمة ممتازة. تم نقل الأثاث بعناية فائقة دون أي خدوش. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 57,
+    "createdAt": "2024-05-14T07:43:29.822Z",
+    "updatedAt": "2024-05-14T07:43:29.822Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_dammam_3"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "5",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الدمام مع شركة الفهد للنقل، وكانت التجربة ممتازة. قدموا خدمات إضافية دون تكلفة زائدة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 36,
+    "createdAt": "2024-06-04T05:19:30.815Z",
+    "updatedAt": "2024-06-04T05:19:30.815Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_dammam_4"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "5",
+    "rating": 4,
+    "content": "استعنت بـ شركة الشرق للنقل لنقل عفش منزلي داخل الدمام، وكان مستوى الخدمة فوق التوقعات. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 78,
+    "createdAt": "2024-08-13T16:56:40.873Z",
+    "updatedAt": "2024-08-13T16:56:40.873Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_dammam_5"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "5",
+    "rating": 2,
+    "content": "تعاملت مع شركة المدينة لنقل العفش بناءً على تقييمات إيجابية في الدمام، وكانت التجربة مخيبة للآمال. العمال لم يكونوا متعاونين بالشكل المطلوب. لن أتعامل معهم مرة أخرى.",
+    "status": "approved",
+    "engagement_score": 51,
+    "createdAt": "2024-05-20T11:52:20.518Z",
+    "updatedAt": "2024-05-20T11:52:20.518Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_dammam_6"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "5",
+    "rating": 4,
+    "content": "استعنت بـ شركة الإتقان للنقل لنقل عفش منزلي داخل الدمام، وكان مستوى الخدمة أكثر من رائعة. التزموا بالموعد المحدد تماماً. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 16,
+    "createdAt": "2024-06-02T02:22:12.293Z",
+    "updatedAt": "2024-06-02T02:22:12.293Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_dammam_7"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "5",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الدمام فتواصلت مع شركة الخبراء لنقل الأثاث، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 68,
+    "createdAt": "2024-03-31T06:33:41.658Z",
+    "updatedAt": "2024-03-31T06:33:41.658Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_dammam_8"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "5",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة الخليج لنقل الأثاث لنقل عفش شقتي في الدمام، وكان مستوى الخدمة ليست سيئة. لم يكن لديهم كل المعدات اللازمة لكنهم حاولوا إيجاد حلول بديلة. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 30,
+    "createdAt": "2025-01-21T09:54:56.141Z",
+    "updatedAt": "2025-01-21T09:54:56.141Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_dammam_9"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "5",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في الدمام، وكان مستوى الخدمة مقبولة. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 75,
+    "createdAt": "2024-09-02T23:24:28.249Z",
+    "updatedAt": "2024-09-02T23:24:28.249Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_dammam_10"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "5",
+    "rating": 5,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث بناءً على تقييمات إيجابية في الدمام، وكانت التجربة احترافية. أسعارهم مناسبة مقارنة بالخدمة الممتازة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-06-23T03:06:19.563Z",
+    "updatedAt": "2024-06-23T03:06:19.563Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_dammam_11"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "5",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة النسر لنقل الأثاث لنقل عفش شقتي في الدمام، وكان مستوى الخدمة مقبولة إلى حد ما. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. خدمة معقولة مقارنة بالسعر.",
+    "status": "approved",
+    "engagement_score": 21,
+    "createdAt": "2025-01-19T19:43:15.961Z",
+    "updatedAt": "2025-01-19T19:43:15.961Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_dammam_12"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "6",
+    "rating": 1,
+    "content": "قمت بالاستعانة بـ شركة الشرق للنقل لنقل عفش شقتي في الطائف، وكان مستوى الخدمة دون المستوى. أسعارهم مرتفعة مقارنة بمستوى الخدمة. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 96,
+    "createdAt": "2024-10-29T08:16:52.472Z",
+    "updatedAt": "2024-10-29T08:16:52.472Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_taif_1"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "6",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الطائف مع شركة النقل السريع، وكانت التجربة احترافية. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-06-09T02:56:28.004Z",
+    "updatedAt": "2024-06-09T02:56:28.004Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_taif_2"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "6",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة النقل السريع، وكانت التجربة فوق التوقعات. التزموا بالموعد المحدد تماماً. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 13,
+    "createdAt": "2024-09-19T06:41:17.137Z",
+    "updatedAt": "2024-09-19T06:41:17.137Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_taif_3"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "6",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الطائف مع شركة المدينة لنقل العفش، وكانت التجربة ممتازة بكل المقاييس. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 44,
+    "createdAt": "2025-02-01T11:16:09.374Z",
+    "updatedAt": "2025-02-01T11:16:09.374Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_taif_4"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "6",
+    "rating": 4,
+    "content": "اخترت شركة المملكة لنقل العفش لنقل عفش منزلي في الطائف بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-11-10T15:39:20.305Z",
+    "updatedAt": "2024-11-10T15:39:20.305Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_taif_5"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "6",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الخبراء لنقل الأثاث في الطائف، وكانت التجربة مميزة جداً. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-06-27T19:29:38.822Z",
+    "updatedAt": "2024-06-27T19:29:38.822Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_taif_6"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "6",
+    "rating": 4,
+    "content": "استعنت بـ شركة الشرق للنقل لنقل عفش منزلي داخل الطائف، وكان مستوى الخدمة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 45,
+    "createdAt": "2024-06-23T03:30:49.094Z",
+    "updatedAt": "2024-06-23T03:30:49.094Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_taif_7"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "6",
+    "rating": 3,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة المدينة لنقل العفش، وكانت التجربة مقبولة إلى حد ما. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 65,
+    "createdAt": "2024-02-29T11:07:09.890Z",
+    "updatedAt": "2024-02-29T11:07:09.890Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_taif_8"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "6",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل الطائف، وكان مستوى الخدمة احترافية. كانوا منظمين جداً في عملية النقل. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-07-21T08:09:23.462Z",
+    "updatedAt": "2024-07-21T08:09:23.462Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_taif_9"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "6",
+    "rating": 1,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الطائف فتواصلت مع شركة النسر لنقل الأثاث، وكانت الخدمة غير احترافية. العمال لم يكونوا متعاونين بالشكل المطلوب. تجربة سيئة لا أنصح بها.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-04-08T04:40:28.610Z",
+    "updatedAt": "2024-04-08T04:40:28.610Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_taif_10"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "6",
+    "rating": 5,
+    "content": "تعاملت مع شركة الفرسان لنقل العفش بناءً على تقييمات إيجابية في الطائف، وكانت التجربة ممتازة. التزموا بالموعد المحدد تماماً. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 75,
+    "createdAt": "2024-11-05T23:14:30.456Z",
+    "updatedAt": "2024-11-05T23:14:30.456Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg"
+    },
+    "_id": "review_taif_11"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "6",
+    "rating": 5,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الطائف، وكانت الخدمة مميزة جداً. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2025-02-02T06:51:35.676Z",
+    "updatedAt": "2025-02-02T06:51:35.676Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_taif_12"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "6",
+    "rating": 4,
+    "content": "استأجرت شركة الدمام للنقل لنقل أثاث فيلتي في الطائف، وكانت الخدمة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 63,
+    "createdAt": "2024-09-05T08:08:36.868Z",
+    "updatedAt": "2024-09-05T08:08:36.868Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_taif_13"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "6",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الطائف واخترت شركة النسر لنقل الأثاث، وكانت التجربة معقولة. لم يكن لديهم كل المعدات اللازمة لكنهم حاولوا إيجاد حلول بديلة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 59,
+    "createdAt": "2024-03-26T05:11:34.903Z",
+    "updatedAt": "2024-03-26T05:11:34.903Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_taif_14"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "6",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الطائف فتواصلت مع شركة الصقر لنقل الأثاث، وكانت الخدمة رائعة. العمال كانوا محترفين ومتعاونين. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 73,
+    "createdAt": "2025-02-17T19:36:33.440Z",
+    "updatedAt": "2025-02-17T19:36:33.440Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_taif_15"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "7",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الإتقان للنقل في الخبر، وكانت التجربة احترافية. قاموا بفك وتركيب الأثاث باحترافية عالية. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 87,
+    "createdAt": "2024-11-25T18:56:11.438Z",
+    "updatedAt": "2024-11-25T18:56:11.438Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_khobar_1"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "7",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الفرسان لنقل العفش في الخبر، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-03-23T04:05:36.452Z",
+    "updatedAt": "2024-03-23T04:05:36.452Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_khobar_2"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "7",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الخبر مع شركة النقل السريع، وكانت التجربة احترافية. كانوا منظمين جداً في عملية النقل. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 97,
+    "createdAt": "2024-04-02T11:58:24.693Z",
+    "updatedAt": "2024-04-02T11:58:24.693Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_khobar_3"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "7",
+    "rating": 5,
+    "content": "استأجرت شركة مكة للنقل لنقل أثاث فيلتي في الخبر، وكانت الخدمة مميزة جداً. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-11-13T01:35:44.173Z",
+    "updatedAt": "2024-11-13T01:35:44.173Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_4"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "7",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة مكة للنقل، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-11-14T06:35:18.183Z",
+    "updatedAt": "2024-11-14T06:35:18.183Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_khobar_5"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "7",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الخبر مع شركة الخبراء لنقل الأثاث، وكانت التجربة فوق التوقعات. تواصلهم كان ممتاز طوال فترة النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2024-07-14T05:40:17.862Z",
+    "updatedAt": "2024-07-14T05:40:17.862Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_khobar_6"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "7",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الخبراء لنقل الأثاث لنقل عفش شقتي في الخبر، وكان مستوى الخدمة متوسطة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-11-15T09:35:34.595Z",
+    "updatedAt": "2024-11-15T09:35:34.595Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_khobar_7"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "7",
+    "rating": 4,
+    "content": "استعنت بـ شركة الفرسان لنقل العفش لنقل عفش منزلي داخل الخبر، وكان مستوى الخدمة ممتازة بكل المقاييس. تم نقل الأثاث بعناية فائقة دون أي خدوش. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 48,
+    "createdAt": "2024-07-24T00:26:31.347Z",
+    "updatedAt": "2024-07-24T00:26:31.347Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_khobar_8"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "7",
+    "rating": 1,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة المملكة لنقل العفش، وكانت التجربة غير مرضية. استغرقوا وقتاً طويلاً في عملية النقل. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-03-22T22:53:51.267Z",
+    "updatedAt": "2024-03-22T22:53:51.267Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_khobar_9"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "7",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الخبر فتواصلت مع شركة الجزيرة للنقل، وكانت الخدمة سيئة. تأخروا كثيراً عن الموعد المحدد. لن أتعامل معهم مرة أخرى.",
+    "status": "approved",
+    "engagement_score": 51,
+    "createdAt": "2025-02-09T15:11:43.385Z",
+    "updatedAt": "2025-02-09T15:11:43.385Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_khobar_10"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "7",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة جدة لنقل الأثاث لنقل عفش شقتي في الخبر، وكان مستوى الخدمة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-04-03T17:31:42.771Z",
+    "updatedAt": "2024-04-03T17:31:42.771Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_khobar_11"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "7",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة مكة للنقل، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 83,
+    "createdAt": "2024-06-18T03:45:47.694Z",
+    "updatedAt": "2024-06-18T03:45:47.694Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_khobar_12"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "7",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الوطن للنقل في الخبر، وكانت التجربة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-10-29T20:00:10.912Z",
+    "updatedAt": "2024-10-29T20:00:10.912Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_khobar_13"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "7",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة الجزيرة للنقل، وكانت التجربة ممتازة. تم نقل الأثاث بعناية فائقة دون أي خدوش. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 23,
+    "createdAt": "2025-02-06T06:31:34.178Z",
+    "updatedAt": "2025-02-06T06:31:34.178Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_khobar_14"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "7",
+    "rating": 5,
+    "content": "تعاملت مع شركة الجزيرة للنقل بناءً على تقييمات إيجابية في الخبر، وكانت التجربة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 27,
+    "createdAt": "2024-04-18T04:30:36.166Z",
+    "updatedAt": "2024-04-18T04:30:36.166Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_15"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "7",
+    "rating": 4,
+    "content": "اخترت شركة الوطن للنقل لنقل عفش منزلي في الخبر بعد توصية من صديق، وكانت الخدمة احترافية. العمال كانوا محترفين ومتعاونين. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-05-26T11:37:55.325Z",
+    "updatedAt": "2024-05-26T11:37:55.325Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_16"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "8",
+    "rating": 3,
+    "content": "اخترت شركة الخبراء لنقل الأثاث لنقل عفش منزلي في تبوك بعد توصية من صديق، وكانت الخدمة معقولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2025-01-08T11:26:11.948Z",
+    "updatedAt": "2025-01-08T11:26:11.948Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_tabuk_1"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "8",
+    "rating": 5,
+    "content": "قمت بالاستعانة بـ شركة الجزيرة للنقل لنقل عفش شقتي في تبوك، وكان مستوى الخدمة ممتازة. العمال كانوا محترفين ومتعاونين. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 61,
+    "createdAt": "2024-10-13T23:16:38.597Z",
+    "updatedAt": "2024-10-13T23:16:38.597Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_tabuk_2"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "8",
+    "rating": 5,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في تبوك، وكانت الخدمة أكثر من رائعة. قدموا خدمات إضافية دون تكلفة زائدة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 60,
+    "createdAt": "2024-11-10T06:42:04.403Z",
+    "updatedAt": "2024-11-10T06:42:04.403Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_tabuk_3"
+  },
+  {
+    "user_id": "user_17",
+    "city_id": "8",
+    "rating": 5,
+    "content": "تعاملت مع شركة الجزيرة للنقل بناءً على تقييمات إيجابية في تبوك، وكانت التجربة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 71,
+    "createdAt": "2024-05-05T00:12:15.910Z",
+    "updatedAt": "2024-05-05T00:12:15.910Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبير الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_tabuk_4"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "8",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في تبوك فتواصلت مع شركة النسر لنقل الأثاث، وكانت الخدمة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-04-28T06:31:34.015Z",
+    "updatedAt": "2024-04-28T06:31:34.015Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_tabuk_5"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "8",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة مكة للنقل في تبوك، وكانت التجربة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-07-25T11:45:35.389Z",
+    "updatedAt": "2024-07-25T11:45:35.389Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_tabuk_6"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "8",
+    "rating": 5,
+    "content": "استأجرت شركة الجزيرة للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة أكثر من رائعة. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-10-08T21:11:49.536Z",
+    "updatedAt": "2024-10-08T21:11:49.536Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_tabuk_7"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "8",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى تبوك مع شركة المملكة لنقل العفش، وكانت التجربة ممتازة بكل المقاييس. تعاملهم كان راقي جداً وخدمتهم سريعة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 17,
+    "createdAt": "2025-01-09T19:36:49.566Z",
+    "updatedAt": "2025-01-09T19:36:49.566Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_tabuk_8"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "8",
+    "rating": 3,
+    "content": "استأجرت شركة الأمانة للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة معقولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 64,
+    "createdAt": "2024-07-11T16:01:15.204Z",
+    "updatedAt": "2024-07-11T16:01:15.204Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_tabuk_9"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "8",
+    "rating": 4,
+    "content": "استأجرت شركة الدمام للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 55,
+    "createdAt": "2024-04-29T04:47:17.622Z",
+    "updatedAt": "2024-04-29T04:47:17.622Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_tabuk_10"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "8",
+    "rating": 4,
+    "content": "استعنت بـ شركة الفهد للنقل لنقل عفش منزلي داخل تبوك، وكان مستوى الخدمة ليست سيئة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أتعامل معهم مرة أخرى إذا تحسنت بعض الجوانب.",
+    "status": "approved",
+    "engagement_score": 99,
+    "createdAt": "2024-07-07T07:00:59.593Z",
+    "updatedAt": "2024-07-07T07:00:59.593Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_tabuk_11"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "8",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة النقل السريع لنقل عفش شقتي في تبوك، وكان مستوى الخدمة مميزة جداً. العمال كانوا محترفين ومتعاونين. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-12-15T11:16:15.176Z",
+    "updatedAt": "2024-12-15T11:16:15.176Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_tabuk_12"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "8",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في تبوك فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة ممتازة بكل المقاييس. التزموا بالموعد المحدد تماماً. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-06-10T00:58:40.593Z",
+    "updatedAt": "2024-06-10T00:58:40.593Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_tabuk_13"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "8",
+    "rating": 5,
+    "content": "اخترت شركة النقل السريع لنقل عفش منزلي في تبوك بعد توصية من صديق، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 92,
+    "createdAt": "2024-06-10T10:03:55.238Z",
+    "updatedAt": "2024-06-10T10:03:55.238Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_tabuk_14"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "8",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الصقر لنقل الأثاث في تبوك، وكانت التجربة ممتازة بكل المقاييس. قاموا بفك وتركيب الأثاث باحترافية عالية. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2024-07-19T14:48:12.404Z",
+    "updatedAt": "2024-07-19T14:48:12.404Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_tabuk_15"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "9",
+    "rating": 5,
+    "content": "تعاملت مع شركة جدة لنقل الأثاث بناءً على تقييمات إيجابية في بريدة، وكانت التجربة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-12-07T13:09:56.736Z",
+    "updatedAt": "2024-12-07T13:09:56.736Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_1"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "9",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة الخليج لنقل الأثاث، وكانت التجربة فوق التوقعات. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 30,
+    "createdAt": "2024-04-09T00:14:58.337Z",
+    "updatedAt": "2024-04-09T00:14:58.337Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_buraidah_2"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "9",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الرياض لنقل العفش في بريدة، وكانت التجربة أكثر من رائعة. قدموا خدمات إضافية دون تكلفة زائدة. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-09-18T01:26:27.687Z",
+    "updatedAt": "2024-09-18T01:26:27.687Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_buraidah_3"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "9",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في بريدة فتواصلت مع شركة النقل السريع، وكانت الخدمة دون المستوى. طلبوا تكاليف إضافية غير متفق عليها مسبقاً. لا أنصح بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-08-06T19:42:15.680Z",
+    "updatedAt": "2024-08-06T19:42:15.680Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_buraidah_4"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "9",
+    "rating": 5,
+    "content": "استعنت بـ شركة الأمانة للنقل لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 10,
+    "createdAt": "2024-08-08T04:49:37.535Z",
+    "updatedAt": "2024-08-08T04:49:37.535Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg"
+    },
+    "_id": "review_buraidah_5"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "9",
+    "rating": 3,
+    "content": "استعنت بـ شركة الوطن للنقل لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة ليست سيئة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-10-06T02:07:24.590Z",
+    "updatedAt": "2024-10-06T02:07:24.590Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_buraidah_6"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "9",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة المدينة لنقل العفش، وكانت التجربة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-10-09T16:20:54.553Z",
+    "updatedAt": "2024-10-09T16:20:54.553Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_7"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "9",
+    "rating": 5,
+    "content": "اخترت شركة مكة للنقل لنقل عفش منزلي في بريدة بعد توصية من صديق، وكانت الخدمة ممتازة بكل المقاييس. قدموا خدمات إضافية دون تكلفة زائدة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 71,
+    "createdAt": "2024-07-15T10:48:13.185Z",
+    "updatedAt": "2024-07-15T10:48:13.185Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_buraidah_8"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "9",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث بناءً على تقييمات إيجابية في بريدة، وكانت التجربة معقولة. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-12-01T11:17:00.155Z",
+    "updatedAt": "2024-12-01T11:17:00.155Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_buraidah_9"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "9",
+    "rating": 4,
+    "content": "اخترت شركة الصقر لنقل الأثاث لنقل عفش منزلي في بريدة بعد توصية من صديق، وكانت الخدمة ممتازة. تم نقل الأثاث بعناية فائقة دون أي خدوش. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-11-18T09:16:36.399Z",
+    "updatedAt": "2024-11-18T09:16:36.399Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_buraidah_10"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "9",
+    "rating": 4,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة ممتازة. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 13,
+    "createdAt": "2025-02-09T08:52:18.166Z",
+    "updatedAt": "2025-02-09T08:52:18.166Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_11"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "9",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة مكة للنقل، وكانت التجربة ممتازة بكل المقاييس. كانوا منظمين جداً في عملية النقل. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 31,
+    "createdAt": "2024-05-27T03:30:24.398Z",
+    "updatedAt": "2024-05-27T03:30:24.398Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_buraidah_12"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "9",
+    "rating": 5,
+    "content": "استأجرت شركة الأمانة للنقل لنقل أثاث فيلتي في بريدة، وكانت الخدمة مميزة جداً. قدموا خدمات إضافية دون تكلفة زائدة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-06-19T16:24:34.632Z",
+    "updatedAt": "2024-06-19T16:24:34.632Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_buraidah_13"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "9",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في بريدة، وكانت الخدمة مقبولة إلى حد ما. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-06-14T12:44:31.417Z",
+    "updatedAt": "2024-06-14T12:44:31.417Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_buraidah_14"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "10",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة الفهد للنقل، وكانت التجربة ممتازة. قدموا خدمات إضافية دون تكلفة زائدة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 21,
+    "createdAt": "2024-08-25T14:23:02.125Z",
+    "updatedAt": "2024-08-25T14:23:02.125Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_hofuf_1"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "10",
+    "rating": 4,
+    "content": "استعنت بـ شركة الشرق للنقل لنقل عفش منزلي داخل الهفوف، وكان مستوى الخدمة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 38,
+    "createdAt": "2024-12-03T12:57:21.552Z",
+    "updatedAt": "2024-12-03T12:57:21.552Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_hofuf_2"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استأجرت شركة جدة لنقل الأثاث لنقل أثاث فيلتي في الهفوف، وكانت الخدمة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2024-05-06T08:17:37.424Z",
+    "updatedAt": "2024-05-06T08:17:37.424Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_hofuf_3"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "10",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة جدة لنقل الأثاث، وكانت التجربة سيئة للغاية. العمال لم يكونوا متعاونين بالشكل المطلوب. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 31,
+    "createdAt": "2024-05-19T11:12:31.141Z",
+    "updatedAt": "2024-05-19T11:12:31.141Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_hofuf_4"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "10",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في الهفوف، وكان مستوى الخدمة عادية. كان التواصل صعباً في البداية لكن تحسن لاحقاً. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-03-23T02:12:40.122Z",
+    "updatedAt": "2024-03-23T02:12:40.122Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_hofuf_5"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "10",
+    "rating": 4,
+    "content": "تعاملت مع شركة النخبة لنقل العفش بناءً على تقييمات إيجابية في الهفوف، وكانت التجربة احترافية. قدموا خدمات إضافية دون تكلفة زائدة. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-12-02T07:37:29.363Z",
+    "updatedAt": "2024-12-02T07:37:29.363Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_hofuf_6"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "10",
+    "rating": 5,
+    "content": "استأجرت شركة المملكة لنقل العفش لنقل أثاث فيلتي في الهفوف، وكانت الخدمة احترافية. التزموا بالموعد المحدد تماماً. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2024-05-10T06:58:23.458Z",
+    "updatedAt": "2024-05-10T06:58:23.458Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_hofuf_7"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "10",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث بناءً على تقييمات إيجابية في الهفوف، وكانت التجربة رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 56,
+    "createdAt": "2025-02-06T07:47:29.649Z",
+    "updatedAt": "2025-02-06T07:47:29.649Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_hofuf_8"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "10",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الهفوف فتواصلت مع شركة مكة للنقل، وكانت الخدمة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-07-14T21:38:50.341Z",
+    "updatedAt": "2024-07-14T21:38:50.341Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_hofuf_9"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "10",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الهفوف فتواصلت مع شركة النخبة لنقل العفش، وكانت الخدمة معقولة. كانت هناك بعض المشاكل البسيطة لكنهم تعاملوا معها بشكل جيد. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 98,
+    "createdAt": "2025-01-30T21:31:37.366Z",
+    "updatedAt": "2025-01-30T21:31:37.366Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_hofuf_10"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استعنت بـ شركة الفهد للنقل لنقل عفش منزلي داخل الهفوف، وكان مستوى الخدمة عادية. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 80,
+    "createdAt": "2024-05-07T18:43:47.704Z",
+    "updatedAt": "2024-05-07T18:43:47.704Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_hofuf_11"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "10",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة النخبة لنقل العفش، وكانت التجربة ممتازة. التزموا بالموعد المحدد تماماً. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 97,
+    "createdAt": "2024-05-26T00:04:23.863Z",
+    "updatedAt": "2024-05-26T00:04:23.863Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_hofuf_12"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "10",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة الرياض لنقل العفش لنقل عفش شقتي في الهفوف، وكان مستوى الخدمة متوسطة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 62,
+    "createdAt": "2025-01-17T10:07:58.820Z",
+    "updatedAt": "2025-01-17T10:07:58.820Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_hofuf_13"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الهفوف، وكانت الخدمة جيدة نوعاً ما. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 77,
+    "createdAt": "2025-02-09T00:36:32.792Z",
+    "updatedAt": "2025-02-09T00:36:32.792Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_hofuf_14"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "11",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الباحة مع شركة الأمانة للنقل، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-06-08T13:06:36.835Z",
+    "updatedAt": "2024-06-08T13:06:36.835Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_al-baha_1"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "11",
+    "rating": 4,
+    "content": "اخترت شركة الرياض لنقل العفش لنقل عفش منزلي في الباحة بعد توصية من صديق، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 100,
+    "createdAt": "2024-11-29T08:42:30.743Z",
+    "updatedAt": "2024-11-29T08:42:30.743Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_al-baha_2"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "11",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الباحة فتواصلت مع شركة الإتقان للنقل، وكانت الخدمة مميزة جداً. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 43,
+    "createdAt": "2024-07-16T18:51:38.097Z",
+    "updatedAt": "2024-07-16T18:51:38.097Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_al-baha_3"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "11",
+    "rating": 3,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الباحة فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة مقبولة إلى حد ما. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-10-15T20:45:19.446Z",
+    "updatedAt": "2024-10-15T20:45:19.446Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_al-baha_4"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في الباحة، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 16,
+    "createdAt": "2024-04-08T20:26:57.403Z",
+    "updatedAt": "2024-04-08T20:26:57.403Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_al-baha_5"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "11",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الباحة مع شركة النخبة لنقل العفش، وكانت التجربة مميزة جداً. العمال كانوا محترفين ومتعاونين. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-04-15T16:04:35.062Z",
+    "updatedAt": "2024-04-15T16:04:35.062Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_6"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "11",
+    "rating": 4,
+    "content": "اخترت شركة المملكة لنقل العفش لنقل عفش منزلي في الباحة بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 34,
+    "createdAt": "2024-03-16T17:56:19.890Z",
+    "updatedAt": "2024-03-16T17:56:19.890Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_7"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "11",
+    "rating": 4,
+    "content": "تعاملت مع شركة الرياض لنقل العفش لنقل أثاث منزلي في الباحة، وكانت التجربة متوسطة. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 67,
+    "createdAt": "2025-01-10T08:45:15.204Z",
+    "updatedAt": "2025-01-10T08:45:15.204Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_al-baha_8"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "11",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الباحة واخترت شركة الفهد للنقل، وكانت التجربة احترافية. العمال كانوا محترفين ومتعاونين. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-07-22T09:36:31.023Z",
+    "updatedAt": "2024-07-22T09:36:31.023Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_al-baha_9"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "11",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الأمانة للنقل في الباحة، وكانت التجربة عادية. كانت هناك بعض المشاكل البسيطة لكنهم تعاملوا معها بشكل جيد. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2025-02-13T11:49:36.910Z",
+    "updatedAt": "2025-02-13T11:49:36.910Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_al-baha_10"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الباحة، وكانت الخدمة فوق التوقعات. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 82,
+    "createdAt": "2025-01-15T18:14:11.582Z",
+    "updatedAt": "2025-01-15T18:14:11.582Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_al-baha_11"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة الجزيرة للنقل لنقل أثاث فيلتي في الباحة، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 51,
+    "createdAt": "2024-07-29T15:00:37.886Z",
+    "updatedAt": "2024-07-29T15:00:37.886Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_12"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "12",
+    "rating": 3,
+    "content": "اخترت شركة الدمام للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 89,
+    "createdAt": "2024-05-05T06:29:27.842Z",
+    "updatedAt": "2024-05-05T06:29:27.842Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jazan_1"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "12",
+    "rating": 4,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة ليست سيئة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 53,
+    "createdAt": "2024-12-23T20:28:08.390Z",
+    "updatedAt": "2024-12-23T20:28:08.390Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_jazan_2"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "12",
+    "rating": 4,
+    "content": "اخترت شركة الأمانة للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 100,
+    "createdAt": "2024-05-30T05:02:56.209Z",
+    "updatedAt": "2024-05-30T05:02:56.209Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_jazan_3"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "12",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في جازان واخترت شركة الفهد للنقل، وكانت التجربة احترافية. أسعارهم مناسبة مقارنة بالخدمة الممتازة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 60,
+    "createdAt": "2024-11-29T15:57:34.744Z",
+    "updatedAt": "2024-11-29T15:57:34.744Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_jazan_4"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "12",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في جازان فتواصلت مع شركة الخليج لنقل الأثاث، وكانت الخدمة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2024-12-07T07:23:18.630Z",
+    "updatedAt": "2024-12-07T07:23:18.630Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_jazan_5"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "12",
+    "rating": 3,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة المملكة لنقل العفش في جازان، وكانت التجربة معقولة. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. خدمة معقولة مقارنة بالسعر.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-09-21T20:28:00.910Z",
+    "updatedAt": "2024-09-21T20:28:00.910Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_jazan_6"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "12",
+    "rating": 5,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث لنقل أثاث منزلي في جازان، وكانت التجربة فوق التوقعات. أسعارهم مناسبة مقارنة بالخدمة الممتازة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-05-14T07:11:15.160Z",
+    "updatedAt": "2024-05-14T07:11:15.160Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jazan_7"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استأجرت شركة المملكة لنقل العفش لنقل أثاث فيلتي في جازان، وكانت الخدمة ممتازة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-08-04T14:33:21.625Z",
+    "updatedAt": "2024-08-04T14:33:21.625Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_jazan_8"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "12",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث لنقل أثاث منزلي في جازان، وكانت التجربة ليست سيئة. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-10-26T09:08:10.446Z",
+    "updatedAt": "2024-10-26T09:08:10.446Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jazan_9"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "12",
+    "rating": 4,
+    "content": "اخترت شركة الجزيرة للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2024-03-20T10:58:58.379Z",
+    "updatedAt": "2024-03-20T10:58:58.379Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_jazan_10"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "12",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في جازان، وكان مستوى الخدمة احترافية. قاموا بفك وتركيب الأثاث باحترافية عالية. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 82,
+    "createdAt": "2024-06-28T15:56:48.348Z",
+    "updatedAt": "2024-06-28T15:56:48.348Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg"
+    },
+    "_id": "review_jazan_11"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "12",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى جازان مع شركة الإتقان للنقل، وكانت التجربة ممتازة. العمال كانوا محترفين ومتعاونين. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-12-16T14:37:58.263Z",
+    "updatedAt": "2024-12-16T14:37:58.263Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_jazan_12"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استعنت بـ شركة الرياض لنقل العفش لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 43,
+    "createdAt": "2024-07-25T22:48:03.777Z",
+    "updatedAt": "2024-07-25T22:48:03.777Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_jazan_13"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "12",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في جازان واخترت شركة الوطن للنقل، وكانت التجربة مميزة جداً. قاموا بفك وتركيب الأثاث باحترافية عالية. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 62,
+    "createdAt": "2024-02-28T03:53:53.260Z",
+    "updatedAt": "2024-02-28T03:53:53.260Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_jazan_14"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "12",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة النخبة لنقل العفش في جازان، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 32,
+    "createdAt": "2024-03-08T18:23:44.693Z",
+    "updatedAt": "2024-03-08T18:23:44.693Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_jazan_15"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "12",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة المدينة لنقل العفش لنقل عفش شقتي في جازان، وكان مستوى الخدمة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2025-02-27T07:27:14.512Z",
+    "updatedAt": "2025-02-27T07:27:14.512Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_jazan_16"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استعنت بـ شركة المحترفون للنقل لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 15,
+    "createdAt": "2024-12-12T06:17:21.091Z",
+    "updatedAt": "2024-12-12T06:17:21.091Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jazan_17"
+  }
+]

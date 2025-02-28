@@ -4,6 +4,21 @@ import { connectToDatabase } from '@/lib/db/database';
 import { User } from '@/models/User';
 import { ObjectId } from 'mongodb';
 
+// Generate static params for NextAuth route
+export async function generateStaticParams() {
+  // For catch-all routes like [...nextauth], we need to specify the possible values
+  // NextAuth typically handles these paths: callback, signin, signout, session, etc.
+  return [
+    { nextauth: ['session'] },
+    { nextauth: ['callback', 'google'] },
+    { nextauth: ['signin'] },
+    { nextauth: ['signout'] },
+    { nextauth: ['csrf'] },
+    { nextauth: ['providers'] },
+    { nextauth: ['error'] }
+  ];
+}
+
 // Extend the built-in session types
 declare module "next-auth" {
   interface Session {

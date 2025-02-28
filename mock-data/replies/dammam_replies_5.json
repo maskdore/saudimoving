@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_dammam_5",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-08-12T17:43:05.640Z",
+    "updated_at": "2024-08-12T17:43:05.640Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_dammam_5",
+    "user_id": "user_24",
+    "content": "نشكرك يوسف البلوي على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-24T05:51:14.770Z",
+    "updated_at": "2025-02-24T05:51:14.770Z",
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_dammam_5",
+    "user_id": "user_30",
+    "content": "نشكرك حسام الثبيتي على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-21T18:14:22.243Z",
+    "updated_at": "2025-01-21T18:14:22.243Z",
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "role": "user"
+    }
+  }
+]

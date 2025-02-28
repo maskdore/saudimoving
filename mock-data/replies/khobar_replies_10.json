@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_khobar_10",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. نأسف لتجربتك غير المرضية ونعدك بالتحقيق في الأمر لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-01T17:43:03.904Z",
+    "updated_at": "2024-04-01T17:43:03.904Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_khobar_10",
+    "user_id": "user_7",
+    "content": "نقدر لك عمر الغامدي مشاركة تجربتك. نأسف لتجربتك غير المرضية ونعدك بالتحقيق في الأمر لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-06T13:30:44.059Z",
+    "updated_at": "2024-09-06T13:30:44.059Z",
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_khobar_10",
+    "user_id": "user_9",
+    "content": "شكراً لتقييمك ناصر البقمي. شكراً لملاحظاتك، سنعمل على معالجة النقاط التي ذكرتها لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-15T00:40:14.300Z",
+    "updated_at": "2024-11-15T00:40:14.300Z",
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "role": "user"
+    }
+  }
+]

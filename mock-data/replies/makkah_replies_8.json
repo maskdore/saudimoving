@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_makkah_8",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-18T13:32:27.859Z",
+    "updated_at": "2024-04-18T13:32:27.859Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_makkah_8",
+    "user_id": "user_3",
+    "content": "شكراً جزيلاً عبدالله القحطاني لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-26T12:06:04.448Z",
+    "updated_at": "2025-02-26T12:06:04.448Z",
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_makkah_8",
+    "user_id": "user_18",
+    "content": "نقدر لك أمل الدوسري مشاركة تجربتك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-04-11T20:14:45.789Z",
+    "updated_at": "2024-04-11T20:14:45.789Z",
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg",
+      "role": "user"
+    }
+  }
+]

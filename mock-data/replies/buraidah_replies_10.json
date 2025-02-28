@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_buraidah_10",
+    "user_id": "user_1",
+    "content": "نقدر لك أحمد الشمري مشاركة تجربتك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-31T02:43:31.225Z",
+    "updated_at": "2025-01-31T02:43:31.225Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_buraidah_10",
+    "user_id": "user_12",
+    "content": "شكراً لتقييمك نورة السبيعي. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-17T17:06:24.541Z",
+    "updated_at": "2025-02-17T17:06:24.541Z",
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_buraidah_10",
+    "user_id": "user_24",
+    "content": "نشكرك يوسف البلوي على ملاحظاتك القيمة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-04T15:38:50.729Z",
+    "updated_at": "2025-01-04T15:38:50.729Z",
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "role": "user"
+    }
+  }
+]

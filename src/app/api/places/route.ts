@@ -3,10 +3,40 @@ import * as database from '@/lib/db/database';
 import { searchPlaces, getNextPageResults } from '@/lib/google-places';
 import { getMockCityBySlug, getMockServiceBySlug, getMockPlaces, getMockCities, getMockServices } from '@/lib/mock-data';
 
-// Add export config to make this route dynamic
-export const dynamic = 'force-dynamic';
-export const fetchCache = 'force-no-store'; // Disable caching
-export const revalidate = 0; // Revalidate on every request
+// Instead of using dynamic = 'force-dynamic', we'll use generateStaticParams
+// to make this route compatible with output: 'export'
+export async function generateStaticParams() {
+  try {
+    // Get all cities and services
+    const mockCities = getMockCities();
+    const mockServices = getMockServices();
+    
+    // Generate combinations for the most popular cities and services
+    const params = [];
+    
+    // Limit to top 5 cities and top 10 services to avoid too many combinations
+    const topCities = mockCities.slice(0, 5);
+    const topServices = mockServices.slice(0, 10);
+    
+    for (const city of topCities) {
+      for (const service of topServices) {
+        params.push({
+          citySlug: city.englishSlug,
+          serviceSlug: service.englishSlug
+        });
+      }
+    }
+    
+    return params;
+  } catch (error) {
+    console.error('Error generating static params for places:', error);
+    return [];
+  }
+}
+
+// Remove these directives as they're not compatible with static export
+// export const fetchCache = 'force-no-store'; // Disable caching
+// export const revalidate = 0; // Revalidate on every request
 
 // Set a timeout for API requests
 const API_TIMEOUT = 30000; // Increased to 30 seconds

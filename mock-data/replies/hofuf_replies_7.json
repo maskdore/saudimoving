@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_hofuf_7",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-06-09T13:00:09.622Z",
+    "updated_at": "2024-06-09T13:00:09.622Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_hofuf_7",
+    "user_id": "user_6",
+    "content": "نقدر لك سعود المطيري مشاركة تجربتك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-25T08:55:28.443Z",
+    "updated_at": "2024-08-25T08:55:28.443Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_hofuf_7",
+    "user_id": "user_15",
+    "content": "نشكرك ريم القحطاني على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-18T09:41:17.891Z",
+    "updated_at": "2024-10-18T09:41:17.891Z",
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg",
+      "role": "user"
+    }
+  }
+]

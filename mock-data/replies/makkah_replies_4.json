@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_makkah_4",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. نشكرك على ملاحظاتك وسنعمل على تحسين الجوانب التي ذكرتها.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2025-02-24T06:38:09.382Z",
+    "updated_at": "2025-02-24T06:38:09.382Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

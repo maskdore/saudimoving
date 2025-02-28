@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_taif_2",
+    "user_id": "user_24",
+    "content": "شكراً لتقييمك يوسف البلوي. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-25T02:15:34.578Z",
+    "updated_at": "2024-09-25T02:15:34.578Z",
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg",
+      "role": "user"
+    }
+  }
+]

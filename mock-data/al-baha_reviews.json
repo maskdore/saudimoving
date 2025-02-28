@@ -1,0 +1,206 @@
+[
+  {
+    "user_id": "user_20",
+    "city_id": "11",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الباحة مع شركة الأمانة للنقل، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-06-08T13:06:36.835Z",
+    "updatedAt": "2024-06-08T13:06:36.835Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_al-baha_1"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "11",
+    "rating": 4,
+    "content": "اخترت شركة الرياض لنقل العفش لنقل عفش منزلي في الباحة بعد توصية من صديق، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 100,
+    "createdAt": "2024-11-29T08:42:30.743Z",
+    "updatedAt": "2024-11-29T08:42:30.743Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_al-baha_2"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "11",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الباحة فتواصلت مع شركة الإتقان للنقل، وكانت الخدمة مميزة جداً. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 43,
+    "createdAt": "2024-07-16T18:51:38.097Z",
+    "updatedAt": "2024-07-16T18:51:38.097Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_al-baha_3"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "11",
+    "rating": 3,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الباحة فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة مقبولة إلى حد ما. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-10-15T20:45:19.446Z",
+    "updatedAt": "2024-10-15T20:45:19.446Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_al-baha_4"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في الباحة، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 16,
+    "createdAt": "2024-04-08T20:26:57.403Z",
+    "updatedAt": "2024-04-08T20:26:57.403Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_al-baha_5"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "11",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى الباحة مع شركة النخبة لنقل العفش، وكانت التجربة مميزة جداً. العمال كانوا محترفين ومتعاونين. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-04-15T16:04:35.062Z",
+    "updatedAt": "2024-04-15T16:04:35.062Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_6"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "11",
+    "rating": 4,
+    "content": "اخترت شركة المملكة لنقل العفش لنقل عفش منزلي في الباحة بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 34,
+    "createdAt": "2024-03-16T17:56:19.890Z",
+    "updatedAt": "2024-03-16T17:56:19.890Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_7"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "11",
+    "rating": 4,
+    "content": "تعاملت مع شركة الرياض لنقل العفش لنقل أثاث منزلي في الباحة، وكانت التجربة متوسطة. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 67,
+    "createdAt": "2025-01-10T08:45:15.204Z",
+    "updatedAt": "2025-01-10T08:45:15.204Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_al-baha_8"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "11",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الباحة واخترت شركة الفهد للنقل، وكانت التجربة احترافية. العمال كانوا محترفين ومتعاونين. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-07-22T09:36:31.023Z",
+    "updatedAt": "2024-07-22T09:36:31.023Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_al-baha_9"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "11",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الأمانة للنقل في الباحة، وكانت التجربة عادية. كانت هناك بعض المشاكل البسيطة لكنهم تعاملوا معها بشكل جيد. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2025-02-13T11:49:36.910Z",
+    "updatedAt": "2025-02-13T11:49:36.910Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_al-baha_10"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الباحة، وكانت الخدمة فوق التوقعات. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 82,
+    "createdAt": "2025-01-15T18:14:11.582Z",
+    "updatedAt": "2025-01-15T18:14:11.582Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_al-baha_11"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "11",
+    "rating": 4,
+    "content": "استأجرت شركة الجزيرة للنقل لنقل أثاث فيلتي في الباحة، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 51,
+    "createdAt": "2024-07-29T15:00:37.886Z",
+    "updatedAt": "2024-07-29T15:00:37.886Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_al-baha_12"
+  }
+]

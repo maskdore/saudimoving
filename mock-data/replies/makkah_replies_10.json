@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_makkah_10",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-11-30T10:51:06.289Z",
+    "updated_at": "2024-11-30T10:51:06.289Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

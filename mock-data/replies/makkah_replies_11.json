@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_makkah_11",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-12-21T14:21:23.459Z",
+    "updated_at": "2024-12-21T14:21:23.459Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_makkah_11",
+    "user_id": "user_10",
+    "content": "نشكرك بندر العنزي على ملاحظاتك القيمة. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-20T21:47:39.692Z",
+    "updated_at": "2024-11-20T21:47:39.692Z",
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_makkah_11",
+    "user_id": "user_2",
+    "content": "شكراً جزيلاً محمد العتيبي لتقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-26T21:05:49.740Z",
+    "updated_at": "2024-09-26T21:05:49.740Z",
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg",
+      "role": "user"
+    }
+  }
+]

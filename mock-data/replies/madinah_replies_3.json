@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_madinah_3",
+    "user_id": "company_user_id",
+    "content": "نقدر لك ممثل الشركة مشاركة تجربتك. نأسف لتجربتك غير المرضية ونعدك بالتحقيق في الأمر لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-08-23T14:32:02.008Z",
+    "updated_at": "2024-08-23T14:32:02.008Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

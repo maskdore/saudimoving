@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_tabuk_4",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-09-15T23:46:50.273Z",
+    "updated_at": "2024-09-15T23:46:50.273Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

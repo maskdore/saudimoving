@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_makkah_7",
+    "user_id": "user_9",
+    "content": "نشكرك ناصر البقمي على تقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-19T16:08:29.370Z",
+    "updated_at": "2024-09-19T16:08:29.370Z",
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg",
+      "role": "user"
+    }
+  }
+]

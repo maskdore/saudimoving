@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_taif_8",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. نشكرك على الإيجابيات التي ذكرتها وسنعمل على معالجة السلبيات.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-12-31T14:03:26.786Z",
+    "updated_at": "2024-12-31T14:03:26.786Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_taif_8",
+    "user_id": "user_29",
+    "content": "نشكرك نايف الحازمي على تقييمك. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-16T11:09:33.742Z",
+    "updated_at": "2024-09-16T11:09:33.742Z",
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_taif_8",
+    "user_id": "user_1",
+    "content": "شكراً لتقييمك أحمد الشمري. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-29T08:56:49.418Z",
+    "updated_at": "2024-09-29T08:56:49.418Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg",
+      "role": "user"
+    }
+  }
+]

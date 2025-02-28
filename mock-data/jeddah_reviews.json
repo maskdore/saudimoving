@@ -1,0 +1,223 @@
+[
+  {
+    "user_id": "user_30",
+    "city_id": "2",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الدمام للنقل لنقل عفش شقتي في جدة، وكان مستوى الخدمة ممتازة بكل المقاييس. تواصلهم كان ممتاز طوال فترة النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-12-01T22:39:34.434Z",
+    "updatedAt": "2024-12-01T22:39:34.434Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_jeddah_1"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة أكثر من رائعة. التزموا بالموعد المحدد تماماً. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 84,
+    "createdAt": "2024-10-28T03:24:18.274Z",
+    "updatedAt": "2024-10-28T03:24:18.274Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_jeddah_2"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة المحترفون للنقل لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة ممتازة. تواصلهم كان ممتاز طوال فترة النقل. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-10-12T18:18:48.417Z",
+    "updatedAt": "2024-10-12T18:18:48.417Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_jeddah_3"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "2",
+    "rating": 5,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل جدة، وكان مستوى الخدمة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-08-17T17:28:27.631Z",
+    "updatedAt": "2024-08-17T17:28:27.631Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jeddah_4"
+  },
+  {
+    "user_id": "user_17",
+    "city_id": "2",
+    "rating": 1,
+    "content": "استأجرت شركة المدينة لنقل العفش لنقل أثاث فيلتي في جدة، وكانت الخدمة دون المستوى. استغرقوا وقتاً طويلاً في عملية النقل. تجربة سيئة لا أنصح بها.",
+    "status": "approved",
+    "engagement_score": 11,
+    "createdAt": "2024-03-12T15:38:36.241Z",
+    "updatedAt": "2024-03-12T15:38:36.241Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبير الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_jeddah_5"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "2",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة النسر لنقل الأثاث، وكانت التجربة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 73,
+    "createdAt": "2024-05-19T17:21:39.275Z",
+    "updatedAt": "2024-05-19T17:21:39.275Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_jeddah_6"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "2",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة المدينة لنقل العفش، وكانت التجربة فوق التوقعات. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 44,
+    "createdAt": "2024-09-22T01:51:40.866Z",
+    "updatedAt": "2024-09-22T01:51:40.866Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_jeddah_7"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تعاملت مع شركة المملكة لنقل العفش لنقل أثاث منزلي في جدة، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 55,
+    "createdAt": "2024-12-06T09:09:59.435Z",
+    "updatedAt": "2024-12-06T09:09:59.435Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jeddah_8"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تعاملت مع شركة المدينة لنقل العفش لنقل أثاث منزلي في جدة، وكانت التجربة ممتازة بكل المقاييس. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-12-03T21:17:18.531Z",
+    "updatedAt": "2024-12-03T21:17:18.531Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_jeddah_9"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "2",
+    "rating": 4,
+    "content": "اخترت شركة الإتقان للنقل لنقل عفش منزلي في جدة بعد توصية من صديق، وكانت الخدمة فوق التوقعات. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-03-20T23:56:04.000Z",
+    "updatedAt": "2024-03-20T23:56:04.000Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_jeddah_10"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "2",
+    "rating": 4,
+    "content": "اخترت شركة مكة للنقل لنقل عفش منزلي في جدة بعد توصية من صديق، وكانت الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 48,
+    "createdAt": "2024-08-06T19:08:33.770Z",
+    "updatedAt": "2024-08-06T19:08:33.770Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_jeddah_11"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "2",
+    "rating": 3,
+    "content": "نقلت أثاث منزلي من وإلى جدة مع شركة المحترفون للنقل، وكانت التجربة مقبولة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 64,
+    "createdAt": "2024-04-15T21:13:18.690Z",
+    "updatedAt": "2024-04-15T21:13:18.690Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_jeddah_12"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "2",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة جدة لنقل الأثاث في جدة، وكانت التجربة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 78,
+    "createdAt": "2024-08-11T08:09:27.452Z",
+    "updatedAt": "2024-08-11T08:09:27.452Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_jeddah_13"
+  }
+]

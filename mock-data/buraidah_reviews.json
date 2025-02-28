@@ -1,0 +1,240 @@
+[
+  {
+    "user_id": "user_29",
+    "city_id": "9",
+    "rating": 5,
+    "content": "تعاملت مع شركة جدة لنقل الأثاث بناءً على تقييمات إيجابية في بريدة، وكانت التجربة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-12-07T13:09:56.736Z",
+    "updatedAt": "2024-12-07T13:09:56.736Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_1"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "9",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة الخليج لنقل الأثاث، وكانت التجربة فوق التوقعات. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 30,
+    "createdAt": "2024-04-09T00:14:58.337Z",
+    "updatedAt": "2024-04-09T00:14:58.337Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_buraidah_2"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "9",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الرياض لنقل العفش في بريدة، وكانت التجربة أكثر من رائعة. قدموا خدمات إضافية دون تكلفة زائدة. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-09-18T01:26:27.687Z",
+    "updatedAt": "2024-09-18T01:26:27.687Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_buraidah_3"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "9",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في بريدة فتواصلت مع شركة النقل السريع، وكانت الخدمة دون المستوى. طلبوا تكاليف إضافية غير متفق عليها مسبقاً. لا أنصح بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-08-06T19:42:15.680Z",
+    "updatedAt": "2024-08-06T19:42:15.680Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_buraidah_4"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "9",
+    "rating": 5,
+    "content": "استعنت بـ شركة الأمانة للنقل لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة احترافية. تواصلهم كان ممتاز طوال فترة النقل. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 10,
+    "createdAt": "2024-08-08T04:49:37.535Z",
+    "updatedAt": "2024-08-08T04:49:37.535Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg"
+    },
+    "_id": "review_buraidah_5"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "9",
+    "rating": 3,
+    "content": "استعنت بـ شركة الوطن للنقل لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة ليست سيئة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-10-06T02:07:24.590Z",
+    "updatedAt": "2024-10-06T02:07:24.590Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_buraidah_6"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "9",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة المدينة لنقل العفش، وكانت التجربة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 91,
+    "createdAt": "2024-10-09T16:20:54.553Z",
+    "updatedAt": "2024-10-09T16:20:54.553Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_7"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "9",
+    "rating": 5,
+    "content": "اخترت شركة مكة للنقل لنقل عفش منزلي في بريدة بعد توصية من صديق، وكانت الخدمة ممتازة بكل المقاييس. قدموا خدمات إضافية دون تكلفة زائدة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 71,
+    "createdAt": "2024-07-15T10:48:13.185Z",
+    "updatedAt": "2024-07-15T10:48:13.185Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_buraidah_8"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "9",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث بناءً على تقييمات إيجابية في بريدة، وكانت التجربة معقولة. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-12-01T11:17:00.155Z",
+    "updatedAt": "2024-12-01T11:17:00.155Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_buraidah_9"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "9",
+    "rating": 4,
+    "content": "اخترت شركة الصقر لنقل الأثاث لنقل عفش منزلي في بريدة بعد توصية من صديق، وكانت الخدمة ممتازة. تم نقل الأثاث بعناية فائقة دون أي خدوش. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-11-18T09:16:36.399Z",
+    "updatedAt": "2024-11-18T09:16:36.399Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_buraidah_10"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "9",
+    "rating": 4,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل بريدة، وكان مستوى الخدمة ممتازة. تعاملهم كان راقي جداً وخدمتهم سريعة. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 13,
+    "createdAt": "2025-02-09T08:52:18.166Z",
+    "updatedAt": "2025-02-09T08:52:18.166Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_buraidah_11"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "9",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في بريدة واخترت شركة مكة للنقل، وكانت التجربة ممتازة بكل المقاييس. كانوا منظمين جداً في عملية النقل. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 31,
+    "createdAt": "2024-05-27T03:30:24.398Z",
+    "updatedAt": "2024-05-27T03:30:24.398Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_buraidah_12"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "9",
+    "rating": 5,
+    "content": "استأجرت شركة الأمانة للنقل لنقل أثاث فيلتي في بريدة، وكانت الخدمة مميزة جداً. قدموا خدمات إضافية دون تكلفة زائدة. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-06-19T16:24:34.632Z",
+    "updatedAt": "2024-06-19T16:24:34.632Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_buraidah_13"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "9",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في بريدة، وكانت الخدمة مقبولة إلى حد ما. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-06-14T12:44:31.417Z",
+    "updatedAt": "2024-06-14T12:44:31.417Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_buraidah_14"
+  }
+]

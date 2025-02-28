@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_tabuk_15",
+    "user_id": "user_6",
+    "content": "نشكرك سعود المطيري على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-21T02:31:58.775Z",
+    "updated_at": "2025-01-21T02:31:58.775Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_15",
+    "user_id": "user_3",
+    "content": "شكراً جزيلاً عبدالله القحطاني لتقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-04-15T17:16:54.036Z",
+    "updated_at": "2024-04-15T17:16:54.036Z",
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_15",
+    "user_id": "user_26",
+    "content": "نقدر لك سلمان الشهري مشاركة تجربتك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-29T00:57:16.083Z",
+    "updated_at": "2024-10-29T00:57:16.083Z",
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg",
+      "role": "user"
+    }
+  }
+]

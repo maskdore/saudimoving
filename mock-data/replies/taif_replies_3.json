@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_taif_3",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-06-21T18:50:10.591Z",
+    "updated_at": "2024-06-21T18:50:10.591Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

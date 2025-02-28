@@ -1,0 +1,291 @@
+[
+  {
+    "user_id": "user_20",
+    "city_id": "12",
+    "rating": 3,
+    "content": "اخترت شركة الدمام للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة مقبولة إلى حد ما. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 89,
+    "createdAt": "2024-05-05T06:29:27.842Z",
+    "updatedAt": "2024-05-05T06:29:27.842Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jazan_1"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "12",
+    "rating": 4,
+    "content": "استعنت بـ شركة المدينة لنقل العفش لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة ليست سيئة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 53,
+    "createdAt": "2024-12-23T20:28:08.390Z",
+    "updatedAt": "2024-12-23T20:28:08.390Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_jazan_2"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "12",
+    "rating": 4,
+    "content": "اخترت شركة الأمانة للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 100,
+    "createdAt": "2024-05-30T05:02:56.209Z",
+    "updatedAt": "2024-05-30T05:02:56.209Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_jazan_3"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "12",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في جازان واخترت شركة الفهد للنقل، وكانت التجربة احترافية. أسعارهم مناسبة مقارنة بالخدمة الممتازة. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 60,
+    "createdAt": "2024-11-29T15:57:34.744Z",
+    "updatedAt": "2024-11-29T15:57:34.744Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_jazan_4"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "12",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في جازان فتواصلت مع شركة الخليج لنقل الأثاث، وكانت الخدمة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2024-12-07T07:23:18.630Z",
+    "updatedAt": "2024-12-07T07:23:18.630Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_jazan_5"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "12",
+    "rating": 3,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة المملكة لنقل العفش في جازان، وكانت التجربة معقولة. كان هناك بعض التأخير لكن الخدمة كانت جيدة بشكل عام. خدمة معقولة مقارنة بالسعر.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-09-21T20:28:00.910Z",
+    "updatedAt": "2024-09-21T20:28:00.910Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_jazan_6"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "12",
+    "rating": 5,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث لنقل أثاث منزلي في جازان، وكانت التجربة فوق التوقعات. أسعارهم مناسبة مقارنة بالخدمة الممتازة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-05-14T07:11:15.160Z",
+    "updatedAt": "2024-05-14T07:11:15.160Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jazan_7"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استأجرت شركة المملكة لنقل العفش لنقل أثاث فيلتي في جازان، وكانت الخدمة ممتازة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-08-04T14:33:21.625Z",
+    "updatedAt": "2024-08-04T14:33:21.625Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    "_id": "review_jazan_8"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "12",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث لنقل أثاث منزلي في جازان، وكانت التجربة ليست سيئة. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. يمكن التعامل معهم مع الحذر.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-10-26T09:08:10.446Z",
+    "updatedAt": "2024-10-26T09:08:10.446Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_jazan_9"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "12",
+    "rating": 4,
+    "content": "اخترت شركة الجزيرة للنقل لنقل عفش منزلي في جازان بعد توصية من صديق، وكانت الخدمة رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2024-03-20T10:58:58.379Z",
+    "updatedAt": "2024-03-20T10:58:58.379Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_jazan_10"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "12",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في جازان، وكان مستوى الخدمة احترافية. قاموا بفك وتركيب الأثاث باحترافية عالية. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 82,
+    "createdAt": "2024-06-28T15:56:48.348Z",
+    "updatedAt": "2024-06-28T15:56:48.348Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg"
+    },
+    "_id": "review_jazan_11"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "12",
+    "rating": 4,
+    "content": "نقلت أثاث منزلي من وإلى جازان مع شركة الإتقان للنقل، وكانت التجربة ممتازة. العمال كانوا محترفين ومتعاونين. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-12-16T14:37:58.263Z",
+    "updatedAt": "2024-12-16T14:37:58.263Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_jazan_12"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استعنت بـ شركة الرياض لنقل العفش لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 43,
+    "createdAt": "2024-07-25T22:48:03.777Z",
+    "updatedAt": "2024-07-25T22:48:03.777Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_jazan_13"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "12",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في جازان واخترت شركة الوطن للنقل، وكانت التجربة مميزة جداً. قاموا بفك وتركيب الأثاث باحترافية عالية. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 62,
+    "createdAt": "2024-02-28T03:53:53.260Z",
+    "updatedAt": "2024-02-28T03:53:53.260Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_jazan_14"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "12",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة النخبة لنقل العفش في جازان، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 32,
+    "createdAt": "2024-03-08T18:23:44.693Z",
+    "updatedAt": "2024-03-08T18:23:44.693Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_jazan_15"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "12",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة المدينة لنقل العفش لنقل عفش شقتي في جازان، وكان مستوى الخدمة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2025-02-27T07:27:14.512Z",
+    "updatedAt": "2025-02-27T07:27:14.512Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_jazan_16"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "12",
+    "rating": 5,
+    "content": "استعنت بـ شركة المحترفون للنقل لنقل عفش منزلي داخل جازان، وكان مستوى الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 15,
+    "createdAt": "2024-12-12T06:17:21.091Z",
+    "updatedAt": "2024-12-12T06:17:21.091Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_jazan_17"
+  }
+]

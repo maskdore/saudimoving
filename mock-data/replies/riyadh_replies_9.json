@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_riyadh_9",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2025-02-26T01:17:21.547Z",
+    "updated_at": "2025-02-26T01:17:21.547Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_riyadh_9",
+    "user_id": "user_22",
+    "content": "نقدر لك فيصل الجهني مشاركة تجربتك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-07-10T03:04:29.578Z",
+    "updated_at": "2024-07-10T03:04:29.578Z",
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg",
+      "role": "user"
+    }
+  }
+]

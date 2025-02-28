@@ -1,0 +1,274 @@
+[
+  {
+    "user_id": "user_30",
+    "city_id": "7",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الإتقان للنقل في الخبر، وكانت التجربة احترافية. قاموا بفك وتركيب الأثاث باحترافية عالية. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 87,
+    "createdAt": "2024-11-25T18:56:11.438Z",
+    "updatedAt": "2024-11-25T18:56:11.438Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_khobar_1"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "7",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الفرسان لنقل العفش في الخبر، وكانت التجربة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-03-23T04:05:36.452Z",
+    "updatedAt": "2024-03-23T04:05:36.452Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_khobar_2"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "7",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الخبر مع شركة النقل السريع، وكانت التجربة احترافية. كانوا منظمين جداً في عملية النقل. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 97,
+    "createdAt": "2024-04-02T11:58:24.693Z",
+    "updatedAt": "2024-04-02T11:58:24.693Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_khobar_3"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "7",
+    "rating": 5,
+    "content": "استأجرت شركة مكة للنقل لنقل أثاث فيلتي في الخبر، وكانت الخدمة مميزة جداً. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 14,
+    "createdAt": "2024-11-13T01:35:44.173Z",
+    "updatedAt": "2024-11-13T01:35:44.173Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_4"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "7",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة مكة للنقل، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-11-14T06:35:18.183Z",
+    "updatedAt": "2024-11-14T06:35:18.183Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_khobar_5"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "7",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الخبر مع شركة الخبراء لنقل الأثاث، وكانت التجربة فوق التوقعات. تواصلهم كان ممتاز طوال فترة النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2024-07-14T05:40:17.862Z",
+    "updatedAt": "2024-07-14T05:40:17.862Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_khobar_6"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "7",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الخبراء لنقل الأثاث لنقل عفش شقتي في الخبر، وكان مستوى الخدمة متوسطة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-11-15T09:35:34.595Z",
+    "updatedAt": "2024-11-15T09:35:34.595Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_khobar_7"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "7",
+    "rating": 4,
+    "content": "استعنت بـ شركة الفرسان لنقل العفش لنقل عفش منزلي داخل الخبر، وكان مستوى الخدمة ممتازة بكل المقاييس. تم نقل الأثاث بعناية فائقة دون أي خدوش. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 48,
+    "createdAt": "2024-07-24T00:26:31.347Z",
+    "updatedAt": "2024-07-24T00:26:31.347Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_khobar_8"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "7",
+    "rating": 1,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة المملكة لنقل العفش، وكانت التجربة غير مرضية. استغرقوا وقتاً طويلاً في عملية النقل. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 39,
+    "createdAt": "2024-03-22T22:53:51.267Z",
+    "updatedAt": "2024-03-22T22:53:51.267Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_khobar_9"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "7",
+    "rating": 2,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الخبر فتواصلت مع شركة الجزيرة للنقل، وكانت الخدمة سيئة. تأخروا كثيراً عن الموعد المحدد. لن أتعامل معهم مرة أخرى.",
+    "status": "approved",
+    "engagement_score": 51,
+    "createdAt": "2025-02-09T15:11:43.385Z",
+    "updatedAt": "2025-02-09T15:11:43.385Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_khobar_10"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "7",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة جدة لنقل الأثاث لنقل عفش شقتي في الخبر، وكان مستوى الخدمة ممتازة بكل المقاييس. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-04-03T17:31:42.771Z",
+    "updatedAt": "2024-04-03T17:31:42.771Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg"
+    },
+    "_id": "review_khobar_11"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "7",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة مكة للنقل، وكانت التجربة احترافية. التزموا بالموعد المحدد تماماً. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 83,
+    "createdAt": "2024-06-18T03:45:47.694Z",
+    "updatedAt": "2024-06-18T03:45:47.694Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_khobar_12"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "7",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الوطن للنقل في الخبر، وكانت التجربة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 52,
+    "createdAt": "2024-10-29T20:00:10.912Z",
+    "updatedAt": "2024-10-29T20:00:10.912Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_khobar_13"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "7",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الخبر واخترت شركة الجزيرة للنقل، وكانت التجربة ممتازة. تم نقل الأثاث بعناية فائقة دون أي خدوش. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 23,
+    "createdAt": "2025-02-06T06:31:34.178Z",
+    "updatedAt": "2025-02-06T06:31:34.178Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_khobar_14"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "7",
+    "rating": 5,
+    "content": "تعاملت مع شركة الجزيرة للنقل بناءً على تقييمات إيجابية في الخبر، وكانت التجربة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 27,
+    "createdAt": "2024-04-18T04:30:36.166Z",
+    "updatedAt": "2024-04-18T04:30:36.166Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_15"
+  },
+  {
+    "user_id": "user_28",
+    "city_id": "7",
+    "rating": 4,
+    "content": "اخترت شركة الوطن للنقل لنقل عفش منزلي في الخبر بعد توصية من صديق، وكانت الخدمة احترافية. العمال كانوا محترفين ومتعاونين. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-05-26T11:37:55.325Z",
+    "updatedAt": "2024-05-26T11:37:55.325Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_khobar_16"
+  }
+]

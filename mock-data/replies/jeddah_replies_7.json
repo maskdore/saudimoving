@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_jeddah_7",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-08-11T01:07:55.327Z",
+    "updated_at": "2024-08-11T01:07:55.327Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_jeddah_7",
+    "user_id": "user_20",
+    "content": "شكراً لتقييمك دانة العنزي. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-31T19:59:35.268Z",
+    "updated_at": "2024-12-31T19:59:35.268Z",
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  }
+]

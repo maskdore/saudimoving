@@ -1,0 +1,257 @@
+[
+  {
+    "user_id": "user_30",
+    "city_id": "8",
+    "rating": 3,
+    "content": "اخترت شركة الخبراء لنقل الأثاث لنقل عفش منزلي في تبوك بعد توصية من صديق، وكانت الخدمة معقولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2025-01-08T11:26:11.948Z",
+    "updatedAt": "2025-01-08T11:26:11.948Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg"
+    },
+    "_id": "review_tabuk_1"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "8",
+    "rating": 5,
+    "content": "قمت بالاستعانة بـ شركة الجزيرة للنقل لنقل عفش شقتي في تبوك، وكان مستوى الخدمة ممتازة. العمال كانوا محترفين ومتعاونين. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 61,
+    "createdAt": "2024-10-13T23:16:38.597Z",
+    "updatedAt": "2024-10-13T23:16:38.597Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_tabuk_2"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "8",
+    "rating": 5,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في تبوك، وكانت الخدمة أكثر من رائعة. قدموا خدمات إضافية دون تكلفة زائدة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 60,
+    "createdAt": "2024-11-10T06:42:04.403Z",
+    "updatedAt": "2024-11-10T06:42:04.403Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_tabuk_3"
+  },
+  {
+    "user_id": "user_17",
+    "city_id": "8",
+    "rating": 5,
+    "content": "تعاملت مع شركة الجزيرة للنقل بناءً على تقييمات إيجابية في تبوك، وكانت التجربة ممتازة بكل المقاييس. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 71,
+    "createdAt": "2024-05-05T00:12:15.910Z",
+    "updatedAt": "2024-05-05T00:12:15.910Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبير الشمري",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_tabuk_4"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "8",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في تبوك فتواصلت مع شركة النسر لنقل الأثاث، وكانت الخدمة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 26,
+    "createdAt": "2024-04-28T06:31:34.015Z",
+    "updatedAt": "2024-04-28T06:31:34.015Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_tabuk_5"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "8",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة مكة للنقل في تبوك، وكانت التجربة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-07-25T11:45:35.389Z",
+    "updatedAt": "2024-07-25T11:45:35.389Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_tabuk_6"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "8",
+    "rating": 5,
+    "content": "استأجرت شركة الجزيرة للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة أكثر من رائعة. تواصلهم كان ممتاز طوال فترة النقل. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-10-08T21:11:49.536Z",
+    "updatedAt": "2024-10-08T21:11:49.536Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_tabuk_7"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "8",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى تبوك مع شركة المملكة لنقل العفش، وكانت التجربة ممتازة بكل المقاييس. تعاملهم كان راقي جداً وخدمتهم سريعة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 17,
+    "createdAt": "2025-01-09T19:36:49.566Z",
+    "updatedAt": "2025-01-09T19:36:49.566Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_tabuk_8"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "8",
+    "rating": 3,
+    "content": "استأجرت شركة الأمانة للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة معقولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 64,
+    "createdAt": "2024-07-11T16:01:15.204Z",
+    "updatedAt": "2024-07-11T16:01:15.204Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_tabuk_9"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "8",
+    "rating": 4,
+    "content": "استأجرت شركة الدمام للنقل لنقل أثاث فيلتي في تبوك، وكانت الخدمة مميزة جداً. كانوا منظمين جداً في عملية النقل. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 55,
+    "createdAt": "2024-04-29T04:47:17.622Z",
+    "updatedAt": "2024-04-29T04:47:17.622Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_tabuk_10"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "8",
+    "rating": 4,
+    "content": "استعنت بـ شركة الفهد للنقل لنقل عفش منزلي داخل تبوك، وكان مستوى الخدمة ليست سيئة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. قد أتعامل معهم مرة أخرى إذا تحسنت بعض الجوانب.",
+    "status": "approved",
+    "engagement_score": 99,
+    "createdAt": "2024-07-07T07:00:59.593Z",
+    "updatedAt": "2024-07-07T07:00:59.593Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_tabuk_11"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "8",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة النقل السريع لنقل عفش شقتي في تبوك، وكان مستوى الخدمة مميزة جداً. العمال كانوا محترفين ومتعاونين. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 90,
+    "createdAt": "2024-12-15T11:16:15.176Z",
+    "updatedAt": "2024-12-15T11:16:15.176Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_tabuk_12"
+  },
+  {
+    "user_id": "user_29",
+    "city_id": "8",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في تبوك فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة ممتازة بكل المقاييس. التزموا بالموعد المحدد تماماً. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-06-10T00:58:40.593Z",
+    "updatedAt": "2024-06-10T00:58:40.593Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg"
+    },
+    "_id": "review_tabuk_13"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "8",
+    "rating": 5,
+    "content": "اخترت شركة النقل السريع لنقل عفش منزلي في تبوك بعد توصية من صديق، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 92,
+    "createdAt": "2024-06-10T10:03:55.238Z",
+    "updatedAt": "2024-06-10T10:03:55.238Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    "_id": "review_tabuk_14"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "8",
+    "rating": 4,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الصقر لنقل الأثاث في تبوك، وكانت التجربة ممتازة بكل المقاييس. قاموا بفك وتركيب الأثاث باحترافية عالية. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2024-07-19T14:48:12.404Z",
+    "updatedAt": "2024-07-19T14:48:12.404Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_tabuk_15"
+  }
+]

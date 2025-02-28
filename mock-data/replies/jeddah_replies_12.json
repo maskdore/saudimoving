@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_jeddah_12",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. شكراً لتقييمك، سنأخذ ملاحظاتك بعين الاعتبار لتحسين تجربة العملاء.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2025-01-20T15:33:13.786Z",
+    "updated_at": "2025-01-20T15:33:13.786Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

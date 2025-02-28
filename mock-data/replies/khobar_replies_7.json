@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_khobar_7",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-08-21T03:26:28.870Z",
+    "updated_at": "2024-08-21T03:26:28.870Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_khobar_7",
+    "user_id": "user_10",
+    "content": "نشكرك بندر العنزي على تقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-03T05:34:51.178Z",
+    "updated_at": "2024-05-03T05:34:51.178Z",
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "role": "user"
+    }
+  }
+]

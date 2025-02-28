@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_dammam_7",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-12-03T14:10:05.622Z",
+    "updated_at": "2024-12-03T14:10:05.622Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_dammam_7",
+    "user_id": "user_18",
+    "content": "شكراً جزيلاً أمل الدوسري لتقييمك. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-24T07:02:04.732Z",
+    "updated_at": "2024-05-24T07:02:04.732Z",
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_dammam_7",
+    "user_id": "user_29",
+    "content": "نشكرك نايف الحازمي على تقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-07-18T14:20:50.062Z",
+    "updated_at": "2024-07-18T14:20:50.062Z",
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg",
+      "role": "user"
+    }
+  }
+]

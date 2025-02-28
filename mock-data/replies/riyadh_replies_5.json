@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_riyadh_5",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. شكراً لملاحظاتك، سنعمل على معالجة النقاط التي ذكرتها لتحسين خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-03T08:33:24.315Z",
+    "updated_at": "2024-04-03T08:33:24.315Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_riyadh_5",
+    "user_id": "user_6",
+    "content": "نشكرك سعود المطيري على تقييمك. نعتذر عن أي إزعاج قد سببناه لك ونقدر ملاحظاتك التي ستساعدنا في التطوير.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-03-17T05:44:48.496Z",
+    "updated_at": "2024-03-17T05:44:48.496Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_riyadh_5",
+    "user_id": "user_12",
+    "content": "نشكرك نورة السبيعي على ملاحظاتك القيمة. نقدر صراحتك ونعدك بأخذ ملاحظاتك بعين الاعتبار لتطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-01T05:33:15.150Z",
+    "updated_at": "2024-10-01T05:33:15.150Z",
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  }
+]

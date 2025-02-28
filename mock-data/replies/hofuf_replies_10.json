@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_hofuf_10",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-01T21:07:04.657Z",
+    "updated_at": "2024-05-01T21:07:04.657Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_hofuf_10",
+    "user_id": "user_26",
+    "content": "نقدر لك سلمان الشهري مشاركة تجربتك. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-14T04:38:46.108Z",
+    "updated_at": "2025-02-14T04:38:46.108Z",
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_hofuf_10",
+    "user_id": "user_30",
+    "content": "شكراً جزيلاً حسام الثبيتي لتقييمك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-06-24T17:11:39.205Z",
+    "updated_at": "2024-06-24T17:11:39.205Z",
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg",
+      "role": "user"
+    }
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_riyadh_7",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-03-07T06:37:35.298Z",
+    "updated_at": "2024-03-07T06:37:35.298Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_riyadh_7",
+    "user_id": "user_20",
+    "content": "نشكرك دانة العنزي على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-03-15T07:39:54.992Z",
+    "updated_at": "2024-03-15T07:39:54.992Z",
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg",
+      "role": "user"
+    }
+  }
+]

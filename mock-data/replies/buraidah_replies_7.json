@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_buraidah_7",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-03-24T10:19:43.992Z",
+    "updated_at": "2024-03-24T10:19:43.992Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

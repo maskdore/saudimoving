@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_buraidah_13",
+    "user_id": "user_27",
+    "content": "شكراً جزيلاً طلال العمري لتقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-29T11:26:07.499Z",
+    "updated_at": "2024-11-29T11:26:07.499Z",
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/5.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_buraidah_13",
+    "user_id": "user_9",
+    "content": "شكراً لتقييمك ناصر البقمي. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-30T03:57:24.400Z",
+    "updated_at": "2024-11-30T03:57:24.400Z",
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_buraidah_13",
+    "user_id": "user_21",
+    "content": "نشكرك ماجد السلمي على ملاحظاتك القيمة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-06-09T08:02:02.521Z",
+    "updated_at": "2024-06-09T08:02:02.521Z",
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/7.jpg",
+      "role": "user"
+    }
+  }
+]

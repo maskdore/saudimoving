@@ -1,0 +1,240 @@
+[
+  {
+    "user_id": "user_7",
+    "city_id": "10",
+    "rating": 4,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة الفهد للنقل، وكانت التجربة ممتازة. قدموا خدمات إضافية دون تكلفة زائدة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 21,
+    "createdAt": "2024-08-25T14:23:02.125Z",
+    "updatedAt": "2024-08-25T14:23:02.125Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_hofuf_1"
+  },
+  {
+    "user_id": "user_26",
+    "city_id": "10",
+    "rating": 4,
+    "content": "استعنت بـ شركة الشرق للنقل لنقل عفش منزلي داخل الهفوف، وكان مستوى الخدمة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة مقبولة لكن هناك مجال للتحسين.",
+    "status": "approved",
+    "engagement_score": 38,
+    "createdAt": "2024-12-03T12:57:21.552Z",
+    "updatedAt": "2024-12-03T12:57:21.552Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_hofuf_2"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استأجرت شركة جدة لنقل الأثاث لنقل أثاث فيلتي في الهفوف، وكانت الخدمة مقبولة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 12,
+    "createdAt": "2024-05-06T08:17:37.424Z",
+    "updatedAt": "2024-05-06T08:17:37.424Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_hofuf_3"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "10",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة جدة لنقل الأثاث، وكانت التجربة سيئة للغاية. العمال لم يكونوا متعاونين بالشكل المطلوب. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 31,
+    "createdAt": "2024-05-19T11:12:31.141Z",
+    "updatedAt": "2024-05-19T11:12:31.141Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg"
+    },
+    "_id": "review_hofuf_4"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "10",
+    "rating": 4,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في الهفوف، وكان مستوى الخدمة عادية. كان التواصل صعباً في البداية لكن تحسن لاحقاً. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-03-23T02:12:40.122Z",
+    "updatedAt": "2024-03-23T02:12:40.122Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_hofuf_5"
+  },
+  {
+    "user_id": "user_25",
+    "city_id": "10",
+    "rating": 4,
+    "content": "تعاملت مع شركة النخبة لنقل العفش بناءً على تقييمات إيجابية في الهفوف، وكانت التجربة احترافية. قدموا خدمات إضافية دون تكلفة زائدة. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-12-02T07:37:29.363Z",
+    "updatedAt": "2024-12-02T07:37:29.363Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "راشد المري",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_hofuf_6"
+  },
+  {
+    "user_id": "user_4",
+    "city_id": "10",
+    "rating": 5,
+    "content": "استأجرت شركة المملكة لنقل العفش لنقل أثاث فيلتي في الهفوف، وكانت الخدمة احترافية. التزموا بالموعد المحدد تماماً. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 69,
+    "createdAt": "2024-05-10T06:58:23.458Z",
+    "updatedAt": "2024-05-10T06:58:23.458Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "خالد الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_hofuf_7"
+  },
+  {
+    "user_id": "user_12",
+    "city_id": "10",
+    "rating": 4,
+    "content": "تعاملت مع شركة الصقر لنقل الأثاث بناءً على تقييمات إيجابية في الهفوف، وكانت التجربة رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 56,
+    "createdAt": "2025-02-06T07:47:29.649Z",
+    "updatedAt": "2025-02-06T07:47:29.649Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "نورة السبيعي",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg"
+    },
+    "_id": "review_hofuf_8"
+  },
+  {
+    "user_id": "user_13",
+    "city_id": "10",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الهفوف فتواصلت مع شركة مكة للنقل، وكانت الخدمة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2024-07-14T21:38:50.341Z",
+    "updatedAt": "2024-07-14T21:38:50.341Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_hofuf_9"
+  },
+  {
+    "user_id": "user_22",
+    "city_id": "10",
+    "rating": 4,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في الهفوف فتواصلت مع شركة النخبة لنقل العفش، وكانت الخدمة معقولة. كانت هناك بعض المشاكل البسيطة لكنهم تعاملوا معها بشكل جيد. يمكن التعامل معهم في حالة عدم وجود خيارات أفضل.",
+    "status": "approved",
+    "engagement_score": 98,
+    "createdAt": "2025-01-30T21:31:37.366Z",
+    "updatedAt": "2025-01-30T21:31:37.366Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    "_id": "review_hofuf_10"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استعنت بـ شركة الفهد للنقل لنقل عفش منزلي داخل الهفوف، وكان مستوى الخدمة عادية. الخدمة كانت مقبولة بشكل عام لكن هناك مجال للتحسين. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 80,
+    "createdAt": "2024-05-07T18:43:47.704Z",
+    "updatedAt": "2024-05-07T18:43:47.704Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg"
+    },
+    "_id": "review_hofuf_11"
+  },
+  {
+    "user_id": "user_21",
+    "city_id": "10",
+    "rating": 5,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الهفوف واخترت شركة النخبة لنقل العفش، وكانت التجربة ممتازة. التزموا بالموعد المحدد تماماً. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 97,
+    "createdAt": "2024-05-26T00:04:23.863Z",
+    "updatedAt": "2024-05-26T00:04:23.863Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_hofuf_12"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "10",
+    "rating": 3,
+    "content": "قمت بالاستعانة بـ شركة الرياض لنقل العفش لنقل عفش شقتي في الهفوف، وكان مستوى الخدمة متوسطة. العمال كانوا متعاونين لكن كان هناك بعض الإهمال في التعامل مع الأثاث. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 62,
+    "createdAt": "2025-01-17T10:07:58.820Z",
+    "updatedAt": "2025-01-17T10:07:58.820Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg"
+    },
+    "_id": "review_hofuf_13"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "10",
+    "rating": 3,
+    "content": "استأجرت شركة النخبة لنقل العفش لنقل أثاث فيلتي في الهفوف، وكانت الخدمة جيدة نوعاً ما. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. ليسوا الأفضل لكنهم ليسوا الأسوأ.",
+    "status": "approved",
+    "engagement_score": 77,
+    "createdAt": "2025-02-09T00:36:32.792Z",
+    "updatedAt": "2025-02-09T00:36:32.792Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_hofuf_14"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_makkah_6",
+    "user_id": "company_user_id",
+    "content": "نقدر لك ممثل الشركة مشاركة تجربتك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-04T09:06:40.365Z",
+    "updated_at": "2024-04-04T09:06:40.365Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_makkah_6",
+    "user_id": "user_1",
+    "content": "شكراً لتقييمك أحمد الشمري. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-07T10:18:08.271Z",
+    "updated_at": "2025-02-07T10:18:08.271Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_makkah_6",
+    "user_id": "user_27",
+    "content": "نشكرك طلال العمري على ملاحظاتك القيمة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-07-08T03:15:14.175Z",
+    "updated_at": "2024-07-08T03:15:14.175Z",
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/men/9.jpg",
+      "role": "user"
+    }
+  }
+]

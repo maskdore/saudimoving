@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_al-baha_11",
+    "user_id": "user_21",
+    "content": "نشكرك ماجد السلمي على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-07T11:04:19.996Z",
+    "updated_at": "2024-12-07T11:04:19.996Z",
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_al-baha_11",
+    "user_id": "user_7",
+    "content": "نقدر لك عمر الغامدي مشاركة تجربتك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-25T07:10:25.396Z",
+    "updated_at": "2024-05-25T07:10:25.396Z",
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg",
+      "role": "user"
+    }
+  }
+]

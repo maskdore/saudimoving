@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_riyadh_13",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-09-21T14:16:44.459Z",
+    "updated_at": "2024-09-21T14:16:44.459Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

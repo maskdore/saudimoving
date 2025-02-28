@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_riyadh_6",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على تقييمك. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-17T05:47:17.402Z",
+    "updated_at": "2024-05-17T05:47:17.402Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_riyadh_6",
+    "user_id": "user_18",
+    "content": "نشكرك أمل الدوسري على تقييمك. نشكرك على الإيجابيات التي ذكرتها وسنعمل على معالجة السلبيات.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-16T10:48:28.201Z",
+    "updated_at": "2024-10-16T10:48:28.201Z",
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_riyadh_6",
+    "user_id": "user_6",
+    "content": "نشكرك سعود المطيري على ملاحظاتك القيمة. نشكرك على ملاحظاتك وسنعمل على تحسين الجوانب التي ذكرتها.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-09T03:36:12.011Z",
+    "updated_at": "2024-08-09T03:36:12.011Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg",
+      "role": "user"
+    }
+  }
+]

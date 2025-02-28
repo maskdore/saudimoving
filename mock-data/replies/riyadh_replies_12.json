@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_riyadh_12",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-10-29T12:23:51.249Z",
+    "updated_at": "2024-10-29T12:23:51.249Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_riyadh_12",
+    "user_id": "user_21",
+    "content": "شكراً لتقييمك ماجد السلمي. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-04T22:10:53.462Z",
+    "updated_at": "2024-09-04T22:10:53.462Z",
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_riyadh_12",
+    "user_id": "user_9",
+    "content": "نشكرك ناصر البقمي على ملاحظاتك القيمة. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-03-13T22:51:12.432Z",
+    "updated_at": "2024-03-13T22:51:12.432Z",
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg",
+      "role": "user"
+    }
+  }
+]

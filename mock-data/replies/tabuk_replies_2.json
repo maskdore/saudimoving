@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_tabuk_2",
+    "user_id": "company_user_id",
+    "content": "نقدر لك ممثل الشركة مشاركة تجربتك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-04-07T02:23:46.056Z",
+    "updated_at": "2024-04-07T02:23:46.056Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_tabuk_2",
+    "user_id": "user_2",
+    "content": "نشكرك محمد العتيبي على ملاحظاتك القيمة. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-08T23:31:31.069Z",
+    "updated_at": "2024-10-08T23:31:31.069Z",
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_2",
+    "user_id": "user_22",
+    "content": "شكراً لتقييمك فيصل الجهني. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-04-21T06:56:56.729Z",
+    "updated_at": "2024-04-21T06:56:56.729Z",
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg",
+      "role": "user"
+    }
+  }
+]

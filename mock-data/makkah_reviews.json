@@ -1,0 +1,223 @@
+[
+  {
+    "user_id": "user_26",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الأمانة للنقل، وكانت الخدمة أكثر من رائعة. تم نقل الأثاث بعناية فائقة دون أي خدوش. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 56,
+    "createdAt": "2024-06-28T08:25:28.631Z",
+    "updatedAt": "2024-06-28T08:25:28.631Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    "_id": "review_makkah_1"
+  },
+  {
+    "user_id": "user_5",
+    "city_id": "3",
+    "rating": 5,
+    "content": "تعاملت مع شركة الخبراء لنقل الأثاث بناءً على تقييمات إيجابية في مكة المكرمة، وكانت التجربة ممتازة بكل المقاييس. تواصلهم كان ممتاز طوال فترة النقل. من أفضل شركات النقل التي تعاملت معها.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-07-06T18:25:27.338Z",
+    "updatedAt": "2024-07-06T18:25:27.338Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "فهد الحربي",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_makkah_2"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة المحترفون للنقل، وكانت الخدمة أكثر من رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 20,
+    "createdAt": "2024-08-20T03:59:38.748Z",
+    "updatedAt": "2024-08-20T03:59:38.748Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    "_id": "review_makkah_3"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "3",
+    "rating": 3,
+    "content": "تعاملت مع شركة النقل السريع لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة جيدة نوعاً ما. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. قد أنصح بهم لبعض الأشخاص وليس للجميع.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-07-18T09:09:37.647Z",
+    "updatedAt": "2024-07-18T09:09:37.647Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    "_id": "review_makkah_4"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "3",
+    "rating": 5,
+    "content": "تعاملت مع شركة الفهد للنقل لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة أكثر من رائعة. كانوا منظمين جداً في عملية النقل. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 15,
+    "createdAt": "2024-10-14T14:35:53.144Z",
+    "updatedAt": "2024-10-14T14:35:53.144Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    "_id": "review_makkah_5"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الفرسان لنقل العفش، وكانت الخدمة ممتازة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 36,
+    "createdAt": "2024-08-02T21:33:41.958Z",
+    "updatedAt": "2024-08-02T21:33:41.958Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg"
+    },
+    "_id": "review_makkah_6"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "3",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى مكة المكرمة مع شركة الشرق للنقل، وكانت التجربة ممتازة بكل المقاييس. كانوا منظمين جداً في عملية النقل. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 37,
+    "createdAt": "2024-10-19T16:59:15.600Z",
+    "updatedAt": "2024-10-19T16:59:15.600Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_makkah_7"
+  },
+  {
+    "user_id": "user_24",
+    "city_id": "3",
+    "rating": 5,
+    "content": "احتجت لنقل أثاث منزلي بسرعة في مكة المكرمة فتواصلت مع شركة الفرسان لنقل العفش، وكانت الخدمة رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. أنصح الجميع بالتعامل معهم.",
+    "status": "approved",
+    "engagement_score": 75,
+    "createdAt": "2024-04-06T19:12:56.810Z",
+    "updatedAt": "2024-04-06T19:12:56.810Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "يوسف البلوي",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_makkah_8"
+  },
+  {
+    "user_id": "user_3",
+    "city_id": "3",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في مكة المكرمة واخترت شركة الصقر لنقل الأثاث، وكانت التجربة سيئة. تأخروا كثيراً عن الموعد المحدد. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 93,
+    "createdAt": "2025-02-10T17:28:37.898Z",
+    "updatedAt": "2025-02-10T17:28:37.898Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالله القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_makkah_9"
+  },
+  {
+    "user_id": "user_15",
+    "city_id": "3",
+    "rating": 4,
+    "content": "تعاملت مع شركة الفهد للنقل لنقل أثاث منزلي في مكة المكرمة، وكانت التجربة مميزة جداً. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. أوصي بهم لكل من يبحث عن خدمة نقل عفش محترفة.",
+    "status": "approved",
+    "engagement_score": 22,
+    "createdAt": "2024-09-12T20:50:16.978Z",
+    "updatedAt": "2024-09-12T20:50:16.978Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    "_id": "review_makkah_10"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "3",
+    "rating": 4,
+    "content": "استأجرت شركة الشرق للنقل لنقل أثاث فيلتي في مكة المكرمة، وكانت الخدمة ممتازة بكل المقاييس. أسعارهم مناسبة مقارنة بالخدمة الممتازة. خدمة ممتازة تستحق التجربة.",
+    "status": "approved",
+    "engagement_score": 74,
+    "createdAt": "2024-12-09T17:56:51.381Z",
+    "updatedAt": "2024-12-09T17:56:51.381Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg"
+    },
+    "_id": "review_makkah_11"
+  },
+  {
+    "user_id": "user_20",
+    "city_id": "3",
+    "rating": 4,
+    "content": "تعاملت مع شركة الدمام للنقل بناءً على تقييمات إيجابية في مكة المكرمة، وكانت التجربة متوسطة. بعض العمال كانوا محترفين والبعض الآخر أقل خبرة. تجربة مقبولة بشكل عام.",
+    "status": "approved",
+    "engagement_score": 47,
+    "createdAt": "2024-03-12T17:48:53.147Z",
+    "updatedAt": "2024-03-12T17:48:53.147Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "دانة العنزي",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_makkah_12"
+  },
+  {
+    "user_id": "user_11",
+    "city_id": "3",
+    "rating": 2,
+    "content": "اخترت شركة الشرق للنقل لنقل عفش منزلي في مكة المكرمة بعد توصية من صديق، وكانت الخدمة سيئة للغاية. العمال لم يكونوا متعاونين بالشكل المطلوب. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 41,
+    "createdAt": "2024-11-17T09:19:14.596Z",
+    "updatedAt": "2024-11-17T09:19:14.596Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سارة الزهراني",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_makkah_13"
+  }
+]

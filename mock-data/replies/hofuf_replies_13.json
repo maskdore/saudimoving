@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_hofuf_13",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-18T03:59:00.225Z",
+    "updated_at": "2024-05-18T03:59:00.225Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

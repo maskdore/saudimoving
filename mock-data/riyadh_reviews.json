@@ -1,0 +1,257 @@
+[
+  {
+    "user_id": "user_15",
+    "city_id": "1",
+    "rating": 2,
+    "content": "بحثت كثيراً عن شركة نقل عفش موثوقة في الرياض واخترت شركة المحترفون للنقل، وكانت التجربة غير احترافية. أسعارهم مرتفعة مقارنة بمستوى الخدمة. تجربة مخيبة للآمال.",
+    "status": "approved",
+    "engagement_score": 50,
+    "createdAt": "2024-04-28T06:09:13.355Z",
+    "updatedAt": "2024-04-28T06:09:13.355Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    "_id": "review_riyadh_1"
+  },
+  {
+    "user_id": "user_8",
+    "city_id": "1",
+    "rating": 5,
+    "content": "نقلت أثاث منزلي من وإلى الرياض مع شركة الخليج لنقل الأثاث، وكانت التجربة رائعة. أسعارهم مناسبة مقارنة بالخدمة الممتازة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 46,
+    "createdAt": "2024-09-06T21:28:20.672Z",
+    "updatedAt": "2024-09-06T21:28:20.672Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/19.jpg"
+    },
+    "_id": "review_riyadh_2"
+  },
+  {
+    "user_id": "user_18",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استعنت بـ شركة النسر لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة رائعة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. شركة موثوقة وتستحق التعامل.",
+    "status": "approved",
+    "engagement_score": 25,
+    "createdAt": "2024-08-16T14:51:16.758Z",
+    "updatedAt": "2024-08-16T14:51:16.758Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_riyadh_3"
+  },
+  {
+    "user_id": "user_19",
+    "city_id": "1",
+    "rating": 5,
+    "content": "تم نقل أثاث مكتبي بواسطة شركة الرياض لنقل العفش في الرياض، وكانت التجربة فوق التوقعات. قدموا خدمات إضافية دون تكلفة زائدة. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 49,
+    "createdAt": "2024-11-07T00:01:17.485Z",
+    "updatedAt": "2024-11-07T00:01:17.485Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "جواهر المالكي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_riyadh_4"
+  },
+  {
+    "user_id": "user_1",
+    "city_id": "1",
+    "rating": 1,
+    "content": "اخترت شركة النقل السريع لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة أقل من المتوقع. أسعارهم مرتفعة مقارنة بمستوى الخدمة. سعر مرتفع مقابل خدمة سيئة.",
+    "status": "approved",
+    "engagement_score": 66,
+    "createdAt": "2024-11-05T18:36:35.397Z",
+    "updatedAt": "2024-11-05T18:36:35.397Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg"
+    },
+    "_id": "review_riyadh_5"
+  },
+  {
+    "user_id": "user_10",
+    "city_id": "1",
+    "rating": 3,
+    "content": "استعنت بـ شركة الخبراء لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة عادية. تعرضت بعض القطع لخدوش بسيطة لكنهم حاولوا إصلاحها. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 70,
+    "createdAt": "2024-07-28T07:25:17.943Z",
+    "updatedAt": "2024-07-28T07:25:17.943Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "بندر العنزي",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_riyadh_6"
+  },
+  {
+    "user_id": "user_23",
+    "city_id": "1",
+    "rating": 5,
+    "content": "تعاملت مع شركة الخليج لنقل الأثاث لنقل أثاث منزلي في الرياض، وكانت التجربة ممتازة. العمال كانوا محترفين ومتعاونين. سعيد جداً بالتعامل معهم وأوصي بهم.",
+    "status": "approved",
+    "engagement_score": 65,
+    "createdAt": "2024-05-29T00:21:06.363Z",
+    "updatedAt": "2024-05-29T00:21:06.363Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "عبدالرحمن الزهراني",
+      "image": "https://randomuser.me/api/portraits/men/15.jpg"
+    },
+    "_id": "review_riyadh_7"
+  },
+  {
+    "user_id": "user_9",
+    "city_id": "1",
+    "rating": 3,
+    "content": "اخترت شركة الأمانة للنقل لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة معقولة. كان التواصل صعباً في البداية لكن تحسن لاحقاً. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 42,
+    "createdAt": "2024-03-04T10:41:37.477Z",
+    "updatedAt": "2024-03-04T10:41:37.477Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "ناصر البقمي",
+      "image": "https://randomuser.me/api/portraits/women/3.jpg"
+    },
+    "_id": "review_riyadh_8"
+  },
+  {
+    "user_id": "user_2",
+    "city_id": "1",
+    "rating": 4,
+    "content": "اخترت شركة الجزيرة للنقل لنقل عفش منزلي في الرياض بعد توصية من صديق، وكانت الخدمة فوق التوقعات. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. تجربة تستحق التكرار.",
+    "status": "approved",
+    "engagement_score": 29,
+    "createdAt": "2024-12-16T23:39:33.015Z",
+    "updatedAt": "2024-12-16T23:39:33.015Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "محمد العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/10.jpg"
+    },
+    "_id": "review_riyadh_9"
+  },
+  {
+    "user_id": "user_7",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استعنت بـ شركة مكة للنقل لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة ممتازة. استخدموا مواد تغليف عالية الجودة لحماية الأثاث. سأتعامل معهم مرة أخرى بالتأكيد.",
+    "status": "approved",
+    "engagement_score": 18,
+    "createdAt": "2024-08-28T18:13:21.134Z",
+    "updatedAt": "2024-08-28T18:13:21.134Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "عمر الغامدي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg"
+    },
+    "_id": "review_riyadh_10"
+  },
+  {
+    "user_id": "user_14",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة الشرق للنقل لنقل أثاث فيلتي في الرياض، وكانت الخدمة رائعة. تعاملهم كان راقي جداً وخدمتهم سريعة. أنصح بالتعامل معهم بشدة.",
+    "status": "approved",
+    "engagement_score": 72,
+    "createdAt": "2024-10-10T15:31:13.245Z",
+    "updatedAt": "2024-10-10T15:31:13.245Z",
+    "reply_count": 0,
+    "reaction_count": 0,
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg"
+    },
+    "_id": "review_riyadh_11"
+  },
+  {
+    "user_id": "user_30",
+    "city_id": "1",
+    "rating": 5,
+    "content": "قمت بالاستعانة بـ شركة الفهد للنقل لنقل عفش شقتي في الرياض، وكان مستوى الخدمة أكثر من رائعة. العمال كانوا محترفين ومتعاونين. تستحق الشركة كل التقدير والتوصية.",
+    "status": "approved",
+    "engagement_score": 28,
+    "createdAt": "2024-09-22T00:59:49.171Z",
+    "updatedAt": "2024-09-22T00:59:49.171Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "حسام الثبيتي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    },
+    "_id": "review_riyadh_12"
+  },
+  {
+    "user_id": "user_16",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة الخبراء لنقل الأثاث لنقل أثاث فيلتي في الرياض، وكانت الخدمة معقولة. الأسعار مرتفعة قليلاً لكن الخدمة كانت جيدة. خدمة متوسطة تحتاج إلى تطوير.",
+    "status": "approved",
+    "engagement_score": 35,
+    "createdAt": "2025-01-19T18:18:47.353Z",
+    "updatedAt": "2025-01-19T18:18:47.353Z",
+    "reply_count": 1,
+    "reaction_count": 0,
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg"
+    },
+    "_id": "review_riyadh_13"
+  },
+  {
+    "user_id": "user_27",
+    "city_id": "1",
+    "rating": 4,
+    "content": "استأجرت شركة جدة لنقل الأثاث لنقل أثاث فيلتي في الرياض، وكانت الخدمة عادية. استغرقت عملية النقل وقتاً أطول من المتوقع لكن النتيجة كانت مرضية. تجربة عادية لا أستطيع الحكم عليها بشكل قاطع.",
+    "status": "approved",
+    "engagement_score": 72,
+    "createdAt": "2024-12-03T03:15:38.336Z",
+    "updatedAt": "2024-12-03T03:15:38.336Z",
+    "reply_count": 2,
+    "reaction_count": 0,
+    "user": {
+      "name": "طلال العمري",
+      "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    "_id": "review_riyadh_14"
+  },
+  {
+    "user_id": "user_6",
+    "city_id": "1",
+    "rating": 2,
+    "content": "استعنت بـ شركة الخليج لنقل الأثاث لنقل عفش منزلي داخل الرياض، وكان مستوى الخدمة مخيبة للآمال. استغرقوا وقتاً طويلاً في عملية النقل. أنصح بالبحث عن شركة أخرى.",
+    "status": "approved",
+    "engagement_score": 58,
+    "createdAt": "2024-10-30T05:27:36.142Z",
+    "updatedAt": "2024-10-30T05:27:36.142Z",
+    "reply_count": 3,
+    "reaction_count": 0,
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/9.jpg"
+    },
+    "_id": "review_riyadh_15"
+  }
+]

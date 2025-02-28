@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_al-baha_1",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-17T13:23:46.190Z",
+    "updated_at": "2024-05-17T13:23:46.190Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

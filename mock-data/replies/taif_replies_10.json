@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_taif_10",
+    "user_id": "company_user_id",
+    "content": "شكراً لتقييمك ممثل الشركة. نقدر صراحتك ونعدك بأخذ ملاحظاتك بعين الاعتبار لتطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-11-21T12:17:22.851Z",
+    "updated_at": "2024-11-21T12:17:22.851Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_taif_10",
+    "user_id": "user_14",
+    "content": "نشكرك منى العتيبي على تقييمك. نقدر صراحتك ونعدك بأخذ ملاحظاتك بعين الاعتبار لتطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-28T02:55:55.182Z",
+    "updated_at": "2024-12-28T02:55:55.182Z",
+    "user": {
+      "name": "منى العتيبي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg",
+      "role": "user"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_jazan_16",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-11-09T08:26:06.504Z",
+    "updated_at": "2024-11-09T08:26:06.504Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_jazan_16",
+    "user_id": "user_1",
+    "content": "نقدر لك أحمد الشمري مشاركة تجربتك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-02-24T10:51:42.423Z",
+    "updated_at": "2025-02-24T10:51:42.423Z",
+    "user": {
+      "name": "أحمد الشمري",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jazan_16",
+    "user_id": "user_22",
+    "content": "نشكرك فيصل الجهني على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-26T12:21:14.518Z",
+    "updated_at": "2024-11-26T12:21:14.518Z",
+    "user": {
+      "name": "فيصل الجهني",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg",
+      "role": "user"
+    }
+  }
+]

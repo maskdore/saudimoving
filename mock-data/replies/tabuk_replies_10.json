@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_tabuk_10",
+    "user_id": "user_13",
+    "content": "نشكرك هند الرشيدي على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-24T01:11:54.205Z",
+    "updated_at": "2025-01-24T01:11:54.205Z",
+    "user": {
+      "name": "هند الرشيدي",
+      "image": "https://randomuser.me/api/portraits/women/8.jpg",
+      "role": "user"
+    }
+  }
+]

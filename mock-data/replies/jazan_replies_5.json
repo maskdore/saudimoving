@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_jazan_5",
+    "user_id": "user_21",
+    "content": "نشكرك ماجد السلمي على تقييمك. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-30T06:00:17.568Z",
+    "updated_at": "2024-08-30T06:00:17.568Z",
+    "user": {
+      "name": "ماجد السلمي",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jazan_5",
+    "user_id": "user_8",
+    "content": "شكراً جزيلاً سلطان الشهراني لتقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-13T11:43:40.683Z",
+    "updated_at": "2024-08-13T11:43:40.683Z",
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/17.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_jazan_5",
+    "user_id": "user_29",
+    "content": "نشكرك نايف الحازمي على ملاحظاتك القيمة. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-10-04T05:52:16.257Z",
+    "updated_at": "2024-10-04T05:52:16.257Z",
+    "user": {
+      "name": "نايف الحازمي",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg",
+      "role": "user"
+    }
+  }
+]

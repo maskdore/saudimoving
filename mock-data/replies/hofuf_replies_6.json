@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_hofuf_6",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-09-06T23:58:33.337Z",
+    "updated_at": "2024-09-06T23:58:33.337Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_hofuf_6",
+    "user_id": "user_16",
+    "content": "نشكرك لمياء الحربي على ملاحظاتك القيمة. نشكرك على ثقتك بنا ونتطلع لخدمتك مرة أخرى في المستقبل.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-23T05:24:03.045Z",
+    "updated_at": "2024-12-23T05:24:03.045Z",
+    "user": {
+      "name": "لمياء الحربي",
+      "image": "https://randomuser.me/api/portraits/women/6.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_hofuf_6",
+    "user_id": "user_26",
+    "content": "نشكرك سلمان الشهري على ملاحظاتك القيمة. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-09-12T00:08:23.570Z",
+    "updated_at": "2024-09-12T00:08:23.570Z",
+    "user": {
+      "name": "سلمان الشهري",
+      "image": "https://randomuser.me/api/portraits/men/11.jpg",
+      "role": "user"
+    }
+  }
+]

@@ -1,5 +1,34 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
+import { getMockCities } from '@/lib/mock-data';
+import { IService } from '@/models/Service';
+import { Document, WithId } from 'mongodb';
+
+export async function generateStaticParams() {
+  try {
+    // Try to get data from MongoDB
+    const { db } = await connectToDatabase();
+    
+    // Get all cities
+    const cities = await db
+      .collection('cities')
+      .find({})
+      .sort({ arabicName: 1 })
+      .toArray();
+    
+    return cities.map((city) => ({
+      slug: city.englishSlug,
+    }));
+  } catch (error) {
+    console.error('Error fetching cities for static params:', error);
+    
+    // Use mock data as fallback
+    const mockCities = getMockCities();
+    return mockCities.map((city) => ({
+      slug: city.englishSlug,
+    }));
+  }
+}
 
 export async function GET(
   request: NextRequest,
@@ -27,7 +56,7 @@ export async function GET(
       .toArray();
     
     // Get places count for each service in this city
-    const placesCountPromises = services.map(async (service: any) => {
+    const placesCountPromises = services.map(async (service: { englishSlug: string, [key: string]: any }) => {
       const count = await db.collection('places').countDocuments({
         citySlug: slug,
         serviceSlug: service.englishSlug,

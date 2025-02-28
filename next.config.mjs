@@ -5,8 +5,8 @@
 const nextConfig = {
   // Specify a custom build directory
   distDir: '.next',
-  // Set output to export for static site generation
-  output: 'export',
+  // Set output to standalone for server-side rendering
+  output: 'standalone',
   
   // Add trailingSlash for consistent URL handling
   trailingSlash: true,
@@ -16,38 +16,9 @@ const nextConfig = {
   // Skip trailing slash redirect during export (moved from experimental)
   skipTrailingSlashRedirect: true,
   
-  // Exclude specific pages from static generation
-  // Using the new excludeDefaultPaths option
-  exportPathMap: async function (defaultPathMap) {
-    const pathMap = { ...defaultPathMap };
-    
-    // Remove paths that should be excluded
-    const excludePaths = [
-      '/admin/reviews',
-      '/admin/reviews/[id]',
-      '/admin/users',
-      '/admin/replies',
-      '/admin/update-slugs',
-      '/auth/error',
-      '/auth/signin',
-      '/auth/signout',
-      '/api/admin/reviews',
-      '/api/admin/stats'
-    ];
-    
-    excludePaths.forEach(path => {
-      if (pathMap[path]) {
-        delete pathMap[path];
-      }
-    });
-    
-    return pathMap;
-  },
-  
   // Disable static generation for specific routes
   experimental: {
-    // Renamed from serverComponentsExternalPackages to serverExternalPackages
-    serverExternalPackages: ['firebase-admin'],
+    // Using the correct experimental option for Next.js 14.2.23
     disableOptimizedLoading: true,
     serverActions: {
       bodySizeLimit: '2mb',

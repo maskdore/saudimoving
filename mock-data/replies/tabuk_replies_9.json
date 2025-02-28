@@ -1,0 +1,44 @@
+[
+  {
+    "review_id": "review_tabuk_9",
+    "user_id": "company_user_id",
+    "content": "شكراً جزيلاً ممثل الشركة لتقييمك. شكراً لتقييمك، سنأخذ ملاحظاتك بعين الاعتبار لتحسين تجربة العملاء.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2025-01-01T02:01:31.239Z",
+    "updated_at": "2025-01-01T02:01:31.239Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_tabuk_9",
+    "user_id": "user_8",
+    "content": "شكراً لتقييمك سلطان الشهراني. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-05-29T14:27:01.301Z",
+    "updated_at": "2024-05-29T14:27:01.301Z",
+    "user": {
+      "name": "سلطان الشهراني",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "role": "user"
+    }
+  },
+  {
+    "review_id": "review_tabuk_9",
+    "user_id": "user_15",
+    "content": "نقدر لك ريم القحطاني مشاركة تجربتك. نشكرك على الإيجابيات التي ذكرتها وسنعمل على معالجة السلبيات.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-08-27T21:54:57.911Z",
+    "updated_at": "2024-08-27T21:54:57.911Z",
+    "user": {
+      "name": "ريم القحطاني",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "role": "user"
+    }
+  }
+]

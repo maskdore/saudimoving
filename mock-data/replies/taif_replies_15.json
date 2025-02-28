@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_taif_15",
+    "user_id": "user_18",
+    "content": "نقدر لك أمل الدوسري مشاركة تجربتك. يسعدنا أن تكون راضياً عن خدماتنا ونعدك بالمحافظة على هذا المستوى دائماً.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2025-01-24T01:27:31.160Z",
+    "updated_at": "2025-01-24T01:27:31.160Z",
+    "user": {
+      "name": "أمل الدوسري",
+      "image": "https://randomuser.me/api/portraits/men/13.jpg",
+      "role": "user"
+    }
+  }
+]

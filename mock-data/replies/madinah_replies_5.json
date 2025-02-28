@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_madinah_5",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. نقدر وقتك في كتابة هذا التقييم وسنستفيد منه في تطوير خدماتنا.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-06-13T18:21:49.713Z",
+    "updated_at": "2024-06-13T18:21:49.713Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_madinah_5",
+    "user_id": "user_6",
+    "content": "نشكرك سعود المطيري على تقييمك. نشكرك على ملاحظاتك وسنعمل على تحسين الجوانب التي ذكرتها.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-11-23T13:20:25.115Z",
+    "updated_at": "2024-11-23T13:20:25.115Z",
+    "user": {
+      "name": "سعود المطيري",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "role": "user"
+    }
+  }
+]

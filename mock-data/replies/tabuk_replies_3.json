@@ -1,0 +1,16 @@
+[
+  {
+    "review_id": "review_tabuk_3",
+    "user_id": "company_user_id",
+    "content": "نشكرك ممثل الشركة على ملاحظاتك القيمة. نحن سعداء بأن الخدمة كانت على مستوى توقعاتك ونتطلع للتعامل معك مرة أخرى.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-05-08T17:49:15.644Z",
+    "updated_at": "2024-05-08T17:49:15.644Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  }
+]

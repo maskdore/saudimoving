@@ -1,0 +1,30 @@
+[
+  {
+    "review_id": "review_jeddah_8",
+    "user_id": "company_user_id",
+    "content": "نقدر لك ممثل الشركة مشاركة تجربتك. فريقنا سعيد جداً بتقييمك الإيجابي ونعدك بالاستمرار في تقديم خدمات عالية الجودة.",
+    "status": "approved",
+    "is_company_reply": true,
+    "created_at": "2024-10-25T19:31:41.347Z",
+    "updated_at": "2024-10-25T19:31:41.347Z",
+    "user": {
+      "name": "ممثل الشركة",
+      "image": null,
+      "role": "company"
+    }
+  },
+  {
+    "review_id": "review_jeddah_8",
+    "user_id": "user_28",
+    "content": "نشكرك مشعل الرويلي على تقييمك. سعادتك هي هدفنا الأول ونسعى دائماً لتقديم أفضل خدمة ممكنة.",
+    "status": "approved",
+    "is_company_reply": false,
+    "created_at": "2024-12-10T15:15:09.425Z",
+    "updated_at": "2024-12-10T15:15:09.425Z",
+    "user": {
+      "name": "مشعل الرويلي",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg",
+      "role": "user"
+    }
+  }
+]
