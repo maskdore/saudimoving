@@ -15,16 +15,12 @@ import { connectToDatabase } from '@/lib/db/mongodb';
 import { mockCities, mockServices } from '@/lib/mock-data';
 
 // Generate static params for all city-service combinations
-export function generateStaticParams() {
-  // Return hardcoded parameters for critical routes
-  // This ensures the static export process always has the necessary parameters
-  return [
-    { city: 'riyadh', service: 'furniture-moving' },
-    { city: 'jeddah', service: 'furniture-moving' },
-    { city: 'makkah', service: 'furniture-moving' },
-    { city: 'dammam', service: 'furniture-moving' }
-  ];
-}
+export const generateStaticParams = [
+  { city: 'riyadh', service: 'furniture-moving' },
+  { city: 'jeddah', service: 'furniture-moving' },
+  { city: 'makkah', service: 'furniture-moving' },
+  { city: 'dammam', service: 'furniture-moving' }
+];
 
 // Types for Next.js App Router page component
 type Props = {
