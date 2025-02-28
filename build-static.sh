@@ -58,10 +58,23 @@ mkdir -p out/auth/signin
 mkdir -p out/auth/error
 mkdir -p out/admin/reviews
 
+# Create fallback directories for dynamic routes
+mkdir -p out/riyadh/furniture-moving
+mkdir -p out/jeddah/furniture-moving
+mkdir -p out/makkah/furniture-moving
+mkdir -p out/dammam/furniture-moving
+
 # Copy fallback HTML files to the output directory
 cp src/app/auth/signin/fallback.html out/auth/signin/index.html
 cp src/app/auth/error/fallback.html out/auth/error/index.html
 cp src/app/admin/reviews/fallback.html out/admin/reviews/index.html
+
+# Copy fallback HTML files for dynamic routes
+cp src/app/\[city\]/\[service\]/fallback.html out/riyadh/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/jeddah/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/makkah/furniture-moving/index.html
+cp src/app/\[city\]/\[service\]/fallback.html out/dammam/furniture-moving/index.html
+
 echo "Created fallback pages in output directory"
 
 # Create placeholder files for API routes
@@ -106,7 +119,17 @@ cat > out/routes-manifest.json << EOF
   "redirects": [],
   "rewrites": [],
   "headers": [],
-  "dynamicRoutes": [],
+  "dynamicRoutes": [
+    {
+      "page": "/[city]/[service]",
+      "regex": "^/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "city": "city",
+        "service": "service"
+      },
+      "namedRegex": "^/(?<city>[^/]+?)/(?<service>[^/]+?)(?:/)?$"
+    }
+  ],
   "staticRoutes": [
     {
       "page": "/",
@@ -131,6 +154,30 @@ cat > out/routes-manifest.json << EOF
       "regex": "^/admin/reviews(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/admin/reviews(?:/)?$"
+    },
+    {
+      "page": "/riyadh/furniture-moving",
+      "regex": "^/riyadh/furniture-moving(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/riyadh/furniture-moving(?:/)?$"
+    },
+    {
+      "page": "/jeddah/furniture-moving",
+      "regex": "^/jeddah/furniture-moving(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/jeddah/furniture-moving(?:/)?$"
+    },
+    {
+      "page": "/makkah/furniture-moving",
+      "regex": "^/makkah/furniture-moving(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/makkah/furniture-moving(?:/)?$"
+    },
+    {
+      "page": "/dammam/furniture-moving",
+      "regex": "^/dammam/furniture-moving(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dammam/furniture-moving(?:/)?$"
     }
   ],
   "dataRoutes": [],
