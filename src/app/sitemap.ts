@@ -1,5 +1,5 @@
-// This file now re-exports the sitemap index as the default sitemap
-// This ensures that /sitemap.xml will use the sitemap index
+// This file now re-exports the sitemap-all as the default sitemap
+// This ensures that /sitemap.xml will use the combined sitemap with all URLs
 
-// Re-export the sitemap index as the default sitemap
-export { default } from './sitemap-index';
+// Re-export the sitemap-all as the default sitemap
+export { default } from './sitemap-all';
