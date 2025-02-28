@@ -6,15 +6,15 @@
 # Set the working directory to the script's directory
 cd "$(dirname "$0")"
 
-# Check if ts-node is installed
-if ! command -v ts-node &> /dev/null; then
-    echo "ts-node is not installed. Installing..."
-    npm install -g ts-node typescript
+# Install ts-node and typescript locally if not already installed
+if ! [ -d "node_modules/ts-node" ]; then
+    echo "ts-node is not installed locally. Installing..."
+    npm install --save-dev ts-node typescript @types/node
 fi
 
-# Run the TypeScript script
+# Run the JavaScript script
 echo "Generating sitemap report..."
-ts-node src/scripts/generate-sitemap-report.ts
+node src/scripts/generate-sitemap-report.js
 
 # Check if the report was generated successfully
 if [ $? -eq 0 ]; then
