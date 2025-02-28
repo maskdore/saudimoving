@@ -6,6 +6,9 @@ import { join } from 'path';
 import { v4 as uuidv4 } from 'uuid';
 import { mkdir } from 'fs/promises';
 
+// Route segment config
+export const dynamic = 'force-dynamic';
+
 // Maximum file size (5MB)
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
 

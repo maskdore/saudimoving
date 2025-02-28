@@ -3,6 +3,9 @@ import { getServerSession } from 'next-auth';
 import { authOptions } from '@/app/api/auth/[...nextauth]/route';
 import { connectToDatabase } from '@/lib/db/database';
 
+// Route segment config
+export const dynamic = 'force-dynamic';
+
 // Generate static params for all review IDs
 export async function generateStaticParams() {
   try {
