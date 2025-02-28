@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "chmod +x build-simple.sh && ./build-simple.sh || exit 0",
+  "buildCommand": "next build",
   "installCommand": "npm install",
   "framework": "nextjs",
   "regions": ["iad1"],
@@ -10,13 +10,10 @@
   "build": {
     "env": {
       "NODE_ENV": "production",
-      "NEXT_SKIP_EXPORT_ERRORS": "true",
       "NEXT_TELEMETRY_DISABLED": "1",
-      "NEXT_PUBLIC_SITE_URL": "https://saudimoving.com",
-      "NEXT_STATIC_EXPORT": "true"
+      "NEXT_PUBLIC_SITE_URL": "https://saudimoving.com"
     }
   },
-  "outputDirectory": "out",
   "headers": [
     {
       "source": "/(.*)",

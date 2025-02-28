@@ -5,16 +5,9 @@
 const nextConfig = {
   // Specify a custom build directory
   distDir: '.next',
-  // Set output to export for static site generation only in production
-  output: process.env.NODE_ENV === 'production' ? 'export' : undefined,
   
   // Add trailingSlash for consistent URL handling
   trailingSlash: true,
-  
-  // Skip middleware during export (moved from experimental)
-  skipMiddlewareUrlNormalize: true,
-  // Skip trailing slash redirect during export (moved from experimental)
-  skipTrailingSlashRedirect: true,
   
   // Disable static generation for specific routes
   experimental: {
@@ -39,9 +32,9 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   
-  // Configure image options for static export
+  // Configure image options
   images: {
-    unoptimized: true,
+    domains: ['maps.googleapis.com', 'placehold.co', 'lh3.googleusercontent.com', 'via.placeholder.com'],
     remotePatterns: [
       {
         protocol: 'https',
