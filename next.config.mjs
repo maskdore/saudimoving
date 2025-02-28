@@ -16,9 +16,6 @@ const nextConfig = {
   // Skip trailing slash redirect during export (moved from experimental)
   skipTrailingSlashRedirect: true,
   
-  // Set dynamicParams to false to only generate pages for params specified by generateStaticParams
-  dynamicParams: false,
-  
   // Disable static generation for specific routes
   experimental: {
     // Using the correct experimental option for Next.js 14.2.23
@@ -27,7 +24,6 @@ const nextConfig = {
       bodySizeLimit: '2mb',
     },
   },
-  
   
   // Disable ESLint during build
   eslint: {
