@@ -12,75 +12,18 @@ import FreePricingForm from '@/components/ui/FreePricingForm';
 import SocialShareButtons from '@/components/ui/SocialShareButtons';
 import ReviewSection from '@/components/reviews/ReviewSection';
 import { connectToDatabase } from '@/lib/db/mongodb';
+import { mockCities, mockServices } from '@/lib/mock-data';
 
 // Generate static params for all city-service combinations
-export async function generateStaticParams() {
-  try {
-    let cities = [];
-    let services = [];
-    
-    // Try to connect to the database first
-    try {
-      // Connect to primary database for cities and services
-      const { db } = await connectToDatabase('cities');
-      
-      // Get all cities and services
-      cities = await db.collection('cities').find({}).toArray();
-      services = await db.collection('services').find({}).toArray();
-      
-      console.log(`Successfully fetched ${cities.length} cities and ${services.length} services from database`);
-    } catch (dbError) {
-      console.error('Error connecting to database, falling back to mock data:', dbError);
-      
-      // If database connection fails, use mock data
-      const { getMockCities, getMockServices } = await import('@/lib/mock-data');
-      cities = getMockCities();
-      services = getMockServices();
-      
-      console.log(`Using mock data: ${cities.length} cities and ${services.length} services`);
-    }
-    
-    // Generate all combinations
-    const params = [];
-    
-    // Generate params for all cities with all services
-    // To reduce the load, we'll focus on the top cities with all services
-    const topCities = cities.slice(0, 10); // Top 10 cities
-    const allServices = services.slice(0, 20); // Top 20 services to reduce combinations
-    
-    for (const city of topCities) {
-      for (const service of allServices) {
-        params.push({
-          city: city.englishSlug,
-          service: service.englishSlug,
-        });
-      }
-    }
-    
-    console.log(`Generated ${params.length} static params`);
-    
-    // Ensure we have at least some params even if everything else fails
-    if (params.length === 0) {
-      console.log('Generating fallback params');
-      return [
-        { city: 'riyadh', service: 'furniture-moving' },
-        { city: 'jeddah', service: 'furniture-moving' },
-        { city: 'makkah', service: 'furniture-moving' },
-        { city: 'dammam', service: 'furniture-moving' }
-      ];
-    }
-    
-    return params;
-  } catch (error) {
-    console.error('Error generating static params:', error);
-    // Return fallback params for critical routes
-    return [
-      { city: 'riyadh', service: 'furniture-moving' },
-      { city: 'jeddah', service: 'furniture-moving' },
-      { city: 'makkah', service: 'furniture-moving' },
-      { city: 'dammam', service: 'furniture-moving' }
-    ];
-  }
+export function generateStaticParams() {
+  // Return hardcoded parameters for critical routes
+  // This ensures the static export process always has the necessary parameters
+  return [
+    { city: 'riyadh', service: 'furniture-moving' },
+    { city: 'jeddah', service: 'furniture-moving' },
+    { city: 'makkah', service: 'furniture-moving' },
+    { city: 'dammam', service: 'furniture-moving' }
+  ];
 }
 
 // Types for Next.js App Router page component
