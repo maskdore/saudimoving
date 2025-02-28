@@ -15,7 +15,8 @@ import { connectToDatabase } from '@/lib/db/mongodb';
 import { mockCities, mockServices } from '@/lib/mock-data';
 
 // Define generateStaticParams directly in the page component
-export function generateStaticParams() {
+export async function generateStaticParams() {
+  // Return all supported city-service combinations
   return [
     // Furniture moving
     { city: 'riyadh', service: 'furniture-moving' },
