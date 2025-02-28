@@ -24,6 +24,13 @@ const nextConfig = {
       bodySizeLimit: '2mb',
     },
   },
+  
+  // Exclude problematic pages from static generation
+  unstable_excludeFiles: [
+    '**/app/auth/signin/page.tsx',
+    '**/app/auth/error/page.tsx',
+    '**/app/admin/reviews/page.tsx',
+  ],
   // Disable ESLint during build
   eslint: {
     // Warning: This allows production builds to successfully complete even if
@@ -67,12 +74,22 @@ const nextConfig = {
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
   
-  // Configure webpack to ignore firebase-admin modules
+  // Configure webpack to ignore firebase-admin modules and handle dynamic imports
   webpack: (config, { isServer }) => {
     if (isServer) {
       config.resolve.alias['firebase-admin/app'] = false;
       config.resolve.alias['firebase-admin/firestore'] = false;
+      config.resolve.alias['firebase-admin'] = false;
     }
+    
+    // Add fallbacks for node modules
+    config.resolve.fallback = {
+      ...config.resolve.fallback,
+      fs: false,
+      path: false,
+      os: false,
+    };
+    
     return config;
   },
 };

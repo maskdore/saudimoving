@@ -5,7 +5,7 @@ import { User } from '@/models/User';
 import { ObjectId } from 'mongodb';
 
 // Generate static params for NextAuth route
-export async function generateStaticParams() {
+export function generateStaticParams() {
   // For catch-all routes like [...nextauth], we need to specify the possible values
   // NextAuth typically handles these paths: callback, signin, signout, session, etc.
   return [
