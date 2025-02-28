@@ -12,9 +12,11 @@
       "NODE_ENV": "production",
       "NEXT_SKIP_EXPORT_ERRORS": "true",
       "NEXT_TELEMETRY_DISABLED": "1",
-      "NEXT_PUBLIC_SITE_URL": "https://saudimoving.com"
+      "NEXT_PUBLIC_SITE_URL": "https://saudimoving.com",
+      "NEXT_STATIC_EXPORT": "true"
     }
   },
+  "outputDirectory": "out",
   "headers": [
     {
       "source": "/(.*)",

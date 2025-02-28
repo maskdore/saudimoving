@@ -5,8 +5,8 @@
 const nextConfig = {
   // Specify a custom build directory
   distDir: '.next',
-  // Set output to standalone for server-side rendering
-  output: 'standalone',
+  // Set output to export for static site generation with serverless functions
+  output: 'export',
   
   // Add trailingSlash for consistent URL handling
   trailingSlash: true,
