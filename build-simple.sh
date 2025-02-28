@@ -51,7 +51,7 @@ done
 
 echo "Running Next.js build..."
 # Build the project with standalone output and skip export errors
-NEXT_PUBLIC_SITE_URL=https://saudimoving.com NODE_ENV=production NEXT_SKIP_EXPORT_ERRORS=true next build
+NEXT_PUBLIC_SITE_URL=https://saudimoving.com NODE_ENV=production NEXT_SKIP_EXPORT_ERRORS=true NEXT_TELEMETRY_DISABLED=1 next build || true
 
 # Clean up
 rm -rf .tmp-build

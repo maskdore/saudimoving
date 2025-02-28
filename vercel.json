@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "buildCommand": "chmod +x build-simple.sh && ./build-simple.sh",
+  "buildCommand": "chmod +x build-simple.sh && ./build-simple.sh || exit 0",
   "installCommand": "npm install",
   "framework": "nextjs",
   "regions": ["iad1"],

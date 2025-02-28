@@ -3,8 +3,13 @@
  * @type {import('next').NextConfig}
  */
 const nextConfig = {
-  // Set output to standalone for better Vercel compatibility
+  // Specify a custom build directory
+  distDir: '.next',
+  // Set output to export for static site generation
   output: 'standalone',
+  
+  // Add trailingSlash for consistent URL handling
+  trailingSlash: true,
   
   // Exclude specific pages from static generation
   unstable_excludePages: [
