@@ -20,22 +20,32 @@ interface DatabaseConnection {
   type: 'mongodb' | 'firestore';
 }
 
+// Cache for database connections to avoid repeated initialization
+let cachedConnection: DatabaseConnection | null = null;
+
 /**
  * Connect to the appropriate database based on configuration
  * @param collectionName Collection name
  */
 export async function connectToDatabase(collectionName?: string): Promise<DatabaseConnection> {
+  // Return cached connection if available
+  if (cachedConnection) {
+    return cachedConnection;
+  }
+
   try {
     if (USE_FIRESTORE) {
       // Use Firestore
       console.log('Using Firestore database');
       firestoreDB.initializeFirestore();
-      return { db: firestoreDB, type: 'firestore' };
+      cachedConnection = { db: firestoreDB, type: 'firestore' };
+      return cachedConnection;
     } else {
       // Use MongoDB
       console.log('Using MongoDB database');
       const mongoConnection = await connectToMongoDB(collectionName);
-      return { db: mongoConnection.db, type: 'mongodb' };
+      cachedConnection = { db: mongoConnection.db, type: 'mongodb' };
+      return cachedConnection;
     }
   } catch (error) {
     console.error('Database connection error:', error);
@@ -46,12 +56,14 @@ export async function connectToDatabase(collectionName?: string): Promise<Databa
         // Fallback to MongoDB
         console.log('Falling back to MongoDB');
         const mongoConnection = await connectToMongoDB(collectionName);
-        return { db: mongoConnection.db, type: 'mongodb' };
+        cachedConnection = { db: mongoConnection.db, type: 'mongodb' };
+        return cachedConnection;
       } else {
         // Fallback to Firestore
         console.log('Falling back to Firestore');
         firestoreDB.initializeFirestore();
-        return { db: firestoreDB, type: 'firestore' };
+        cachedConnection = { db: firestoreDB, type: 'firestore' };
+        return cachedConnection;
       }
     } catch (fallbackError) {
       console.error('Fallback database connection error:', fallbackError);

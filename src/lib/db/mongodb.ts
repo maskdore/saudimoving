@@ -2,11 +2,11 @@ import { MongoClient, ServerApiVersion, Db } from 'mongodb';
 
 // Primary MongoDB connection (for cities, services, etc.)
 const PRIMARY_MONGODB_URI = process.env.PRIMARY_MONGODB_URI || 
-  `mongodb+srv://saudimovingcom:1ezofjxwnUO2QnEb@cluster0.vfvo3.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
+  `mongodb+srv://saudimovingcom:${process.env.PRIMARY_MONGODB_PASSWORD || '1ezofjxwnUO2QnEb'}@cluster0.vfvo3.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 // Secondary MongoDB connection (for places, users, etc.)
 const SECONDARY_MONGODB_URI = process.env.SECONDARY_MONGODB_URI || 
-  `mongodb+srv://althaqelco:NNxjVquQf9WqXxe4@cluster0.0z967.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
+  `mongodb+srv://althaqelco:${process.env.SECONDARY_MONGODB_PASSWORD || 'NNxjVquQf9WqXxe4'}@cluster0.0z967.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 // For development, use a local MongoDB if available
 const USE_LOCAL_MONGODB = process.env.USE_LOCAL_MONGODB === 'true';
