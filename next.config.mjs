@@ -25,6 +25,21 @@ const nextConfig = {
     },
   },
   
+  // Exclude API routes and dynamic routes from the build
+  exportPathMap: async function (defaultPathMap) {
+    // Filter out API routes and dynamic routes
+    const filteredPathMap = {};
+    
+    for (const [path, page] of Object.entries(defaultPathMap)) {
+      // Skip API routes
+      if (!path.startsWith('/api/')) {
+        filteredPathMap[path] = page;
+      }
+    }
+    
+    return filteredPathMap;
+  },
+  
   // Disable ESLint during build
   eslint: {
     // Warning: This allows production builds to successfully complete even if

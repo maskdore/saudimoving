@@ -14,12 +14,20 @@ if [[ "$OSTYPE" == "darwin"* ]]; then
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import admin from "firebase-admin";/const admin = {};/g'
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import { initializeApp } from "firebase-admin\/app";/const initializeApp = () => ({});/g'
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e 's/import { getFirestore } from "firebase-admin\/firestore";/const getFirestore = () => ({});/g'
+  
+  # Remove generateStaticParams from API routes
+  echo "Removing generateStaticParams from API routes..."
+  find ./src/app/api -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i '' -e '/export.*generateStaticParams/,/^}/d'
 else
   # Linux (Vercel)
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import \* as admin from "firebase-admin";/const admin = {};/g'
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import admin from "firebase-admin";/const admin = {};/g'
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import { initializeApp } from "firebase-admin\/app";/const initializeApp = () => ({});/g'
   find ./src -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e 's/import { getFirestore } from "firebase-admin\/firestore";/const getFirestore = () => ({});/g'
+  
+  # Remove generateStaticParams from API routes
+  echo "Removing generateStaticParams from API routes..."
+  find ./src/app/api -type f -name "*.ts" -o -name "*.tsx" | xargs sed -i -e '/export.*generateStaticParams/,/^}/d'
 fi
 
 # Add 'use client' directive to problematic pages to ensure they're treated as client components
@@ -67,6 +75,21 @@ cp src/app/auth/signin/fallback.html out/auth/signin/index.html
 cp src/app/auth/error/fallback.html out/auth/error/index.html
 cp src/app/admin/reviews/fallback.html out/admin/reviews/index.html
 echo "Created fallback pages in output directory"
+
+# Create placeholder files for API routes
+echo "Creating placeholder files for API routes..."
+mkdir -p out/api
+find src/app/api -type d -not -path "*/node_modules/*" | while read -r dir; do
+  # Convert src/app path to output path
+  outdir=${dir/src\/app/out}
+  mkdir -p "$outdir"
+  
+  # Create placeholder index.html for each API directory
+  if [ ! -f "$outdir/index.html" ]; then
+    cp src/app/api/placeholder.html "$outdir/index.html"
+  fi
+done
+echo "Created placeholder files for API routes"
 
 # Ensure there's at least one valid static page
 if [ ! -f "out/index.html" ]; then
