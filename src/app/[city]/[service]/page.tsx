@@ -14,13 +14,8 @@ import ReviewSection from '@/components/reviews/ReviewSection';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { mockCities, mockServices } from '@/lib/mock-data';
 
-// Generate static params for all city-service combinations
-export const generateStaticParams = [
-  { city: 'riyadh', service: 'furniture-moving' },
-  { city: 'jeddah', service: 'furniture-moving' },
-  { city: 'makkah', service: 'furniture-moving' },
-  { city: 'dammam', service: 'furniture-moving' }
-];
+// Import generateStaticParams from separate file
+export { generateStaticParams } from './staticParams';
 
 // Types for Next.js App Router page component
 type Props = {
