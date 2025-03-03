@@ -18,7 +18,12 @@ const nextConfig = {
     },
     // Only include valid experimental options for Next.js 14.2.23
     optimizePackageImports: ['react-icons', 'framer-motion', 'react-datepicker'],
+    // Add improved hydration options
+    strictHydration: true,
   },
+  
+  // Enable React strict mode for better error detection
+  reactStrictMode: true,
   
   // Optimize fonts (moved from experimental to root)
   optimizeFonts: true,
@@ -112,7 +117,7 @@ const nextConfig = {
           // Performance headers
           {
             key: 'Cache-Control',
-            value: 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=31536000',
+            value: 'public, max-age=0, s-maxage=60, stale-while-revalidate=0',
           },
         ],
       },

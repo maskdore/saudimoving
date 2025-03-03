@@ -4,10 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "chmod +x build.sh && ./build.sh",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "next dev -p 3002",
+    "dev:clean": "bash scripts/kill-port.sh 3001 && bash scripts/kill-port.sh 3002 && next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint",
+    "generate-sitemap": "node scripts/sitemap-generator/generate-city-service-sitemaps.js",
+    "update-sitemap": "npm run generate-sitemap",
+    "build-unified-sitemap": "next build"
   },
   "dependencies": {
     "@googlemaps/google-maps-services-js": "^3.4.0",
@@ -51,13 +55,13 @@
     "xml2js": "^0.6.2"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "@types/react": "^18",
+    "@types/node": "20.17.22",
+    "@types/react": "18.3.18",
     "@types/react-dom": "^18",
     "@types/uuid": "^10.0.0",
     "eslint": "^8",
     "eslint-config-next": "14.2.23",
     "ts-node": "^10.9.2",
-    "typescript": "^5"
+    "typescript": "5.7.3"
   }
 }

@@ -19,43 +19,11 @@ export default function EnhancedBusinessList({
   serviceSlug,
   loading = false, 
   error, 
-  useMockCompanies = false // Default to false to prioritize Google Maps results
+  useMockCompanies = false // Set to false to prevent using mock data
 }: EnhancedBusinessListProps) {
-  // Get companies from the sheet data
-  const displayBusinesses = React.useMemo(() => {
-    let sheetCompanies: any[] = [];
-    let apiBusinesses: any[] = [];
-    
-    // If citySlug and serviceSlug are provided, get companies by city and service
-    if (useMockCompanies && citySlug && serviceSlug) {
-      console.log(`Getting companies for ${citySlug} and ${serviceSlug}`);
-      const companies = getCompaniesByCityAndService(citySlug, serviceSlug);
-      console.log(`Found ${companies.length} companies from sheet for ${citySlug} and ${serviceSlug}`);
-      sheetCompanies = companies.map(company => companyToBusiness(company));
-    }
-    // If only citySlug is provided, get all companies in that city
-    else if (useMockCompanies && citySlug) {
-      console.log(`Getting all companies for ${citySlug}`);
-      const companies = getCompaniesByCity(citySlug);
-      console.log(`Found ${companies.length} companies from sheet for ${citySlug}`);
-      sheetCompanies = companies.map(company => companyToBusiness(company));
-    }
-    
-    // Add Google Maps API businesses after sheet companies
-    if (businesses && businesses.length > 0) {
-      console.log(`Found ${businesses.length} businesses from API`);
-      // Filter out any API businesses that have the same name as sheet companies
-      // to avoid duplicates
-      const sheetCompanyNames = new Set(sheetCompanies.map(company => company.name));
-      apiBusinesses = businesses.filter(business => !sheetCompanyNames.has(business.name));
-      console.log(`After filtering, ${apiBusinesses.length} API businesses remain`);
-    }
-    
-    // Combine sheet companies and API businesses, with sheet companies first
-    const result = [...sheetCompanies, ...apiBusinesses];
-    console.log(`Total businesses to display: ${result.length}`);
-    return result;
-  }, [businesses, citySlug, serviceSlug, useMockCompanies]);
+  // Return empty array to remove all company listings as requested
+  const displayBusinesses: any[] = [];
+  console.log('Company listings have been disabled as requested');
 
   if (loading) {
     return (
@@ -75,19 +43,20 @@ export default function EnhancedBusinessList({
 
   if (!displayBusinesses || displayBusinesses.length === 0) {
     return (
-      <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4">
-        <p>لم يتم العثور على شركات نقل عفش في هذه المنطقة. يرجى تجربة مدينة أخرى أو خدمة أخرى.</p>
+      <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4 text-center">
+        <p className="text-xl font-semibold py-8">جاري اضافة شركات جديدة</p>
       </div>
     );
   }
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-      {displayBusinesses.map((business, index) => (
+    <div className="grid grid-cols-1 gap-6 md:gap-8">
+      {displayBusinesses.map((business) => (
         <EnhancedBusinessCard 
-          key={business.place_id || index} 
-          business={business} 
-          featured={business.featured || false} // Use featured flag from business data
+          key={business.id} 
+          business={business}
+          citySlug={citySlug}
+          serviceSlug={serviceSlug}
         />
       ))}
     </div>

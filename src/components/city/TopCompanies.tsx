@@ -115,13 +115,12 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
     );
   }
 
-  if (!companies || companies.length === 0) {
-    return (
-      <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4">
-        <p>لم يتم العثور على شركات نقل عفش في {cityName}. يرجى المحاولة مرة أخرى لاحقاً.</p>
-      </div>
-    );
-  }
+  // Always return the message regardless of whether companies are found or not
+  return (
+    <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4 text-center">
+      <p className="text-xl font-semibold py-8">جاري اضافة شركات جديدة</p>
+    </div>
+  );
 
   function classNames(...classes: string[]) {
     return classes.filter(Boolean).join(' ');
@@ -169,18 +168,13 @@ export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) 
                     return company.photos[0];
                   }
                   
-                  // If the photo is a Google Places photo reference
+                  // If the photo has a photo_reference property
                   if (company.photos && company.photos.length > 0 && company.photos[0].photo_reference) {
                     // If the photo reference is already a full URL or a placeholder
                     if (company.photos[0].photo_reference.startsWith('http') || 
                         company.photos[0].photo_reference.startsWith('/images/') ||
                         company.photos[0].photo_reference.includes('placehold.co')) {
                       return company.photos[0].photo_reference;
-                    }
-                    
-                    // If it's a Google Places photo reference (and not a URL)
-                    if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY) {
-                      return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${company.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
                     }
                   }
                   

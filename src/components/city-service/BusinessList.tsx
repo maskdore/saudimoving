@@ -28,8 +28,8 @@ export default function BusinessList({ businesses, loading, error }: BusinessLis
 
   if (!businesses || businesses.length === 0) {
     return (
-      <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4">
-        <p>لم يتم العثور على شركات نقل عفش في هذه المنطقة. يرجى تجربة مدينة أخرى أو خدمة أخرى.</p>
+      <div className="bg-yellow-50 border border-yellow-200 text-yellow-800 rounded-md p-4 my-4 text-center">
+        <p className="text-xl font-semibold py-8">جاري اضافة شركات جديدة</p>
       </div>
     );
   }
