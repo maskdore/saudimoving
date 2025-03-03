@@ -458,7 +458,7 @@ export const mockCities = [
   },
   {
     _id: '39',
-    arabicName: 'مدينة Baljurashi',
+    arabicName: 'بلجرشي',
     englishName: 'Baljurashi',
     englishSlug: 'baljurashi',
     region: 'جازان',
@@ -470,7 +470,7 @@ export const mockCities = [
   },
   {
     _id: '40',
-    arabicName: 'مدينة Wajh',
+    arabicName: 'الوجه',
     englishName: 'Wajh',
     englishSlug: 'wajh',
     region: 'الباحة',
@@ -482,7 +482,7 @@ export const mockCities = [
   },
   {
     _id: '41',
-    arabicName: 'مدينة Turaif',
+    arabicName: 'طريف',
     englishName: 'Turaif',
     englishSlug: 'turaif',
     region: 'تبوك',
@@ -506,7 +506,7 @@ export const mockCities = [
   },
   {
     _id: '43',
-    arabicName: 'مدينة Aflaj',
+    arabicName: 'الأفلاج',
     englishName: 'Aflaj',
     englishSlug: 'aflaj',
     region: 'الباحة',
@@ -518,7 +518,7 @@ export const mockCities = [
   },
   {
     _id: '44',
-    arabicName: 'مدينة Rafha',
+    arabicName: 'رفحاء',
     englishName: 'Rafha',
     englishSlug: 'rafha',
     region: 'جازان',
@@ -530,7 +530,7 @@ export const mockCities = [
   },
   {
     _id: '45',
-    arabicName: 'مدينة Shanan',
+    arabicName: 'شنان',
     englishName: 'Shanan',
     englishSlug: 'shanan',
     region: 'الشمالية',
@@ -542,7 +542,7 @@ export const mockCities = [
   },
   {
     _id: '46',
-    arabicName: 'مدينة Diriyah',
+    arabicName: 'الدرعية',
     englishName: 'Diriyah',
     englishSlug: 'diriyah',
     region: 'الشرقية',
@@ -554,7 +554,7 @@ export const mockCities = [
   },
   {
     _id: '47',
-    arabicName: 'مدينة Tarut',
+    arabicName: 'تاروت',
     englishName: 'Tarut',
     englishSlug: 'tarut',
     region: 'نجران',
@@ -566,7 +566,7 @@ export const mockCities = [
   },
   {
     _id: '48',
-    arabicName: 'مدينة Duba',
+    arabicName: 'ضباء',
     englishName: 'Duba',
     englishSlug: 'duba',
     region: 'الشمالية',
@@ -578,7 +578,7 @@ export const mockCities = [
   },
   {
     _id: '49',
-    arabicName: 'مدينة Buqayq',
+    arabicName: 'بقيق',
     englishName: 'Buqayq',
     englishSlug: 'buqayq',
     region: 'جازان',
@@ -590,7 +590,7 @@ export const mockCities = [
   },
   {
     _id: '50',
-    arabicName: 'مدينة Umluj',
+    arabicName: 'أملج',
     englishName: 'Umluj',
     englishSlug: 'umluj',
     region: 'القصيم',
@@ -602,7 +602,7 @@ export const mockCities = [
   },
   {
     _id: '51',
-    arabicName: 'مدينة Dhahran',
+    arabicName: 'الظهران',
     englishName: 'Dhahran',
     englishSlug: 'dhahran',
     region: 'نجران',
@@ -614,7 +614,7 @@ export const mockCities = [
   },
   {
     _id: '52',
-    arabicName: 'مدينة Sharurah',
+    arabicName: 'شرورة',
     englishName: 'Sharurah',
     englishSlug: 'sharurah',
     region: 'الشرقية',
@@ -626,7 +626,7 @@ export const mockCities = [
   },
   {
     _id: '53',
-    arabicName: 'مدينة Samtah',
+    arabicName: 'صامطة',
     englishName: 'Samtah',
     englishSlug: 'samtah',
     region: 'الشمالية',
@@ -638,7 +638,7 @@ export const mockCities = [
   },
   {
     _id: '54',
-    arabicName: 'مدينة Muzahmiyah',
+    arabicName: 'المزاحمية',
     englishName: 'Muzahmiyah',
     englishSlug: 'muzahmiyah',
     region: 'الشرقية',
@@ -650,7 +650,7 @@ export const mockCities = [
   },
   {
     _id: '55',
-    arabicName: 'مدينة Jumum',
+    arabicName: 'الجموم',
     englishName: 'Jumum',
     englishSlug: 'jumum',
     region: 'الشرقية',
@@ -662,7 +662,7 @@ export const mockCities = [
   },
   {
     _id: '56',
-    arabicName: 'مدينة Ranyah',
+    arabicName: 'رنية',
     englishName: 'Ranyah',
     englishSlug: 'ranyah',
     region: 'القصيم',
@@ -674,7 +674,7 @@ export const mockCities = [
   },
   {
     _id: '57',
-    arabicName: 'مدينة Badayea',
+    arabicName: 'البدائع',
     englishName: 'Badayea',
     englishSlug: 'badayea',
     region: 'الغربية',
@@ -686,7 +686,7 @@ export const mockCities = [
   },
   {
     _id: '58',
-    arabicName: 'مدينة Tayma',
+    arabicName: 'تيماء',
     englishName: 'Tayma',
     englishSlug: 'tayma',
     region: 'الوسطى',
@@ -698,7 +698,7 @@ export const mockCities = [
   },
   {
     _id: '59',
-    arabicName: 'مدينة Nuairiyah',
+    arabicName: 'النعيرية',
     englishName: 'Nuairiyah',
     englishSlug: 'nuairiyah',
     region: 'الشمالية',
@@ -710,7 +710,7 @@ export const mockCities = [
   },
   {
     _id: '60',
-    arabicName: 'مدينة Dumat Aljandal',
+    arabicName: 'دومة الجندل',
     englishName: 'Dumat Aljandal',
     englishSlug: 'dumat-aljandal',
     region: 'الباحة',
@@ -722,7 +722,7 @@ export const mockCities = [
   },
   {
     _id: '61',
-    arabicName: 'مدينة Midhnab',
+    arabicName: 'المذنب',
     englishName: 'Midhnab',
     englishSlug: 'midhnab',
     region: 'الشمالية',
@@ -734,7 +734,7 @@ export const mockCities = [
   },
   {
     _id: '62',
-    arabicName: 'مدينة Bukayriyah',
+    arabicName: 'البكيرية',
     englishName: 'Bukayriyah',
     englishSlug: 'bukayriyah',
     region: 'جازان',
@@ -746,7 +746,7 @@ export const mockCities = [
   },
   {
     _id: '63',
-    arabicName: 'مدينة Khurmah',
+    arabicName: 'الخرمة',
     englishName: 'Khurmah',
     englishSlug: 'khurmah',
     region: 'الجنوبية',
@@ -758,7 +758,7 @@ export const mockCities = [
   },
   {
     _id: '64',
-    arabicName: 'مدينة Ras Tanura',
+    arabicName: 'رأس تنورة',
     englishName: 'Ras Tanura',
     englishSlug: 'ras-tanura',
     region: 'الشرقية',
@@ -770,7 +770,7 @@ export const mockCities = [
   },
   {
     _id: '65',
-    arabicName: 'مدينة Uyun',
+    arabicName: 'العيون',
     englishName: 'Uyun',
     englishSlug: 'uyun',
     region: 'الوسطى',
@@ -782,7 +782,7 @@ export const mockCities = [
   },
   {
     _id: '66',
-    arabicName: 'مدينة Majardah',
+    arabicName: 'المجاردة',
     englishName: 'Majardah',
     englishSlug: 'majardah',
     region: 'تبوك',
@@ -794,7 +794,7 @@ export const mockCities = [
   },
   {
     _id: '67',
-    arabicName: 'مدينة Bish',
+    arabicName: 'بيش',
     englishName: 'Bish',
     englishSlug: 'bish',
     region: 'نجران',
@@ -806,7 +806,7 @@ export const mockCities = [
   },
   {
     _id: '68',
-    arabicName: 'مدينة Thadiq',
+    arabicName: 'ثادق',
     englishName: 'Thadiq',
     englishSlug: 'thadiq',
     region: 'تبوك',
@@ -818,7 +818,7 @@ export const mockCities = [
   },
   {
     _id: '69',
-    arabicName: 'مدينة Hanakiyah',
+    arabicName: 'الحناكية',
     englishName: 'Hanakiyah',
     englishSlug: 'hanakiyah',
     region: 'الباحة',
@@ -830,7 +830,7 @@ export const mockCities = [
   },
   {
     _id: '70',
-    arabicName: 'مدينة Ula',
+    arabicName: 'العلا',
     englishName: 'Ula',
     englishSlug: 'ula',
     region: 'الجوف',
@@ -842,7 +842,7 @@ export const mockCities = [
   },
   {
     _id: '71',
-    arabicName: 'مدينة Turbah',
+    arabicName: 'تربة',
     englishName: 'Turbah',
     englishSlug: 'turbah',
     region: 'الوسطى',
@@ -854,7 +854,7 @@ export const mockCities = [
   },
   {
     _id: '72',
-    arabicName: 'مدينة Dharmaa',
+    arabicName: 'ضرماء',
     englishName: 'Dharmaa',
     englishSlug: 'dharmaa',
     region: 'تبوك',
@@ -866,7 +866,7 @@ export const mockCities = [
   },
   {
     _id: '73',
-    arabicName: 'مدينة Asyah',
+    arabicName: 'الأسياح',
     englishName: 'Asyah',
     englishSlug: 'asyah',
     region: 'الجوف',
@@ -878,7 +878,7 @@ export const mockCities = [
   },
   {
     _id: '74',
-    arabicName: 'مدينة Tuwal',
+    arabicName: 'طوال',
     englishName: 'Tuwal',
     englishSlug: 'tuwal',
     region: 'الجنوبية',
@@ -890,7 +890,7 @@ export const mockCities = [
   },
   {
     _id: '75',
-    arabicName: 'مدينة Mahayil Asir',
+    arabicName: 'محايل عسير',
     englishName: 'Mahayil Asir',
     englishSlug: 'mahayil-asir',
     region: 'الجوف',
@@ -902,7 +902,7 @@ export const mockCities = [
   },
   {
     _id: '76',
-    arabicName: 'مدينة Qaisumah',
+    arabicName: 'القيصومة',
     englishName: 'Qaisumah',
     englishSlug: 'qaisumah',
     region: 'جازان',
@@ -914,7 +914,7 @@ export const mockCities = [
   },
   {
     _id: '77',
-    arabicName: 'مدينة Hawtat Bani Tamim',
+    arabicName: 'حوطة بني تميم',
     englishName: 'Hawtat Bani Tamim',
     englishSlug: 'hawtat-bani-tamim',
     region: 'الجنوبية',
@@ -926,7 +926,7 @@ export const mockCities = [
   },
   {
     _id: '78',
-    arabicName: 'مدينة Aidabi',
+    arabicName: 'عيدابي',
     englishName: 'Aidabi',
     englishSlug: 'aidabi',
     region: 'جازان',
@@ -938,7 +938,7 @@ export const mockCities = [
   },
   {
     _id: '79',
-    arabicName: 'مدينة Rijal Almaa',
+    arabicName: 'رجال ألمع',
     englishName: 'Rijal Almaa',
     englishSlug: 'rijal-almaa',
     region: 'الشمالية',
@@ -950,7 +950,7 @@ export const mockCities = [
   },
   {
     _id: '80',
-    arabicName: 'مدينة Shamli',
+    arabicName: 'الشملي',
     englishName: 'Shamli',
     englishSlug: 'shamli',
     region: 'جازان',
@@ -962,7 +962,7 @@ export const mockCities = [
   },
   {
     _id: '81',
-    arabicName: 'مدينة Haql',
+    arabicName: 'حقل',
     englishName: 'Haql',
     englishSlug: 'haql',
     region: 'الجوف',
@@ -974,7 +974,7 @@ export const mockCities = [
   },
   {
     _id: '82',
-    arabicName: 'مدينة Qawz',
+    arabicName: 'القوز',
     englishName: 'Qawz',
     englishSlug: 'qawz',
     region: 'الجنوبية',
@@ -986,7 +986,7 @@ export const mockCities = [
   },
   {
     _id: '83',
-    arabicName: 'مدينة Namas',
+    arabicName: 'النماص',
     englishName: 'Namas',
     englishSlug: 'namas',
     region: 'الوسطى',
@@ -1274,7 +1274,7 @@ export const mockCities = [
   },
   {
     _id: '107',
-    arabicName: 'مدينة Afif',
+    arabicName: 'عفيف',
     englishName: 'Afif',
     englishSlug: 'afif',
     region: 'الجوف',
@@ -1406,7 +1406,7 @@ export const mockCities = [
   },
   {
     _id: '118',
-    arabicName: 'مدينة ملك عبد الله الاقتصادية',
+    arabicName: 'مدينة الملك عبدالله الاقتصادية',
     englishName: 'King Abdullah Economic City',
     englishSlug: 'king-abdullah-economic-city',
     region: 'الوسطى',
@@ -3206,7 +3206,7 @@ export const mockCities = [
   },
   {
     _id: '268',
-    arabicName: 'مدينة Haid',
+    arabicName: 'حائط',
     englishName: 'Haid',
     englishSlug: 'haid',
     region: 'الباحة',
