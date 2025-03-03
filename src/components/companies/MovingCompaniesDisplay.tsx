@@ -43,11 +43,11 @@ export default function MovingCompaniesDisplay({
     return (
       <div className="py-8">
         <h2 className="text-2xl font-bold text-gray-800 mb-6 text-center">
-          Moving Companies in Saudi Arabia
+          شركات نقل الأثاث في المملكة العربية السعودية
         </h2>
         <CitySelector cities={cities} selectedCity={selectedCity} />
         <div className="text-center p-8 bg-gray-50 rounded-lg">
-          <p className="text-gray-600">Please select a city to view available moving companies.</p>
+          <p className="text-gray-600">الرجاء اختيار مدينة لعرض شركات النقل المتاحة.</p>
         </div>
       </div>
     );
@@ -56,7 +56,7 @@ export default function MovingCompaniesDisplay({
   return (
     <div className="py-8">
       <h2 className="text-2xl font-bold text-gray-800 mb-6 text-center">
-        Moving Companies in {selectedCity}
+        شركات نقل الأثاث في {selectedCity}
       </h2>
       
       <CitySelector cities={cities} selectedCity={selectedCity} />
@@ -72,7 +72,7 @@ export default function MovingCompaniesDisplay({
                 : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
             }`}
           >
-            Company Details
+            تفاصيل الشركات
           </button>
           <button
             onClick={() => setActiveTab('summary')}
@@ -82,7 +82,7 @@ export default function MovingCompaniesDisplay({
                 : 'border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300'
             }`}
           >
-            Statistics Summary
+            ملخص الإحصائيات
           </button>
         </div>
       </div>
@@ -91,7 +91,7 @@ export default function MovingCompaniesDisplay({
       <div className="mt-6">
         {activeTab === 'details' && (
           <>
-            {companies.length > 0 ? (
+            {companies && companies.length > 0 ? (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {companies.map((company, index) => (
                   <CompanyCard key={`${company.slug}-${index}`} {...company} />
@@ -99,7 +99,12 @@ export default function MovingCompaniesDisplay({
               </div>
             ) : (
               <div className="text-center p-8 bg-gray-50 rounded-lg">
-                <p className="text-gray-600">No moving companies found for this city.</p>
+                <p className="text-red-600 font-bold mb-2">لا توجد شركات نقل متاحة حاليًا لهذه المدينة</p>
+                <p className="text-gray-600">نحن نعمل على إضافة المزيد من شركات النقل قريبًا.</p>
+                <p className="text-gray-600 mt-2">جرب اختيار مدينة أخرى أو العودة لاحقًا.</p>
+                <div className="mt-4 p-4 bg-blue-50 rounded-lg inline-block">
+                  <p className="text-blue-700">إذا كنت تمتلك شركة نقل وترغب في إضافتها، يرجى التواصل معنا.</p>
+                </div>
               </div>
             )}
           </>

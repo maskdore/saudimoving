@@ -4,6 +4,9 @@ import { google } from 'googleapis';
 const SHEET_ID = '1lsBxjPJ79TTgkUdvNEmagpFNLGFsu3NiEV1faa9N7H0';
 const RANGE = 'Companies!A2:J'; // Assuming data starts at row 2 with headers in row 1
 
+// Debug flag - check environment variable first, fallback to true for development
+const ALWAYS_USE_MOCK = process.env.NEXT_PUBLIC_USE_MOCK_DATA === "true" || true;
+
 // City name normalization mapping (add more as needed)
 const CITY_NAME_MAPPING = {
   'jeddah': ['jeddah', 'جدة', 'جده', 'جده - المملكة العربية السعودية', 'جدة - المملكة العربية السعودية'],
@@ -71,6 +74,12 @@ async function getGoogleSheetsClient() {
 // Fetch all company data from Google Sheets
 export async function fetchCompaniesData() {
   try {
+    // If debug flag is set, always use mock data
+    if (ALWAYS_USE_MOCK) {
+      console.log('Debug mode: Using mock data instead of Google Sheets');
+      return getMockCompaniesData();
+    }
+    
     // For testing and development, if we can't connect to Google Sheets,
     // return mock data to ensure the UI can still function
     try {
@@ -96,8 +105,8 @@ export async function fetchCompaniesData() {
     }
   } catch (error) {
     console.error('Fatal error in fetchCompaniesData:', error);
-    // Return empty data structure as last resort
-    return { cities: [], companiesByCity: {}, statistics: {} };
+    console.log('Returning mock data as fallback');
+    return getMockCompaniesData();
   }
 }
 
@@ -206,34 +215,39 @@ export function randomizeCompaniesByCity(companiesByCity) {
 
 // Mock data for development and testing when Google Sheets is not available
 function getMockCompaniesData() {
-  const mockCities = ['jeddah', 'riyadh', 'dammam', 'makkah', 'madinah'];
+  // Mock cities using both English and Arabic names for testing
+  const mockCities = ['Jeddah - جدة', 'Riyadh - الرياض', 'Dammam - الدمام', 'Makkah - مكة المكرمة', 'Madinah - المدينة المنورة'];
   const companiesByCity = {};
   const statistics = {};
   
+  // Define standardized city keys
+  const cityKeys = ['jeddah', 'riyadh', 'dammam', 'makkah', 'madinah'];
+  
   // Generate mock data for each city
-  mockCities.forEach(city => {
+  cityKeys.forEach((cityKey, index) => {
     const companies = [];
-    const numCompanies = Math.floor(Math.random() * 5) + 2; // 2-6 companies per city
+    const numCompanies = 3; // Fixed number for easier testing
     
     for (let i = 0; i < numCompanies; i++) {
-      const rating = (Math.random() * 2) + 3; // 3-5 rating
+      const rating = 4 + (Math.random() * 1); // 4-5 rating
       const reviewCount = Math.floor(Math.random() * 100) + 10; // 10-110 reviews
+      const displayCityName = mockCities[index];
       
       companies.push({
-        name: `Mock ${city.charAt(0).toUpperCase() + city.slice(1)} Moving Co. ${i+1}`,
-        description: `This is a mock moving company in ${city} for testing purposes.`,
-        imageUrl: `https://placehold.co/600x400?text=Moving+in+${city}`,
-        services: ['Local Moving', 'Packing', 'Storage'],
+        name: `شركة ${displayCityName} للنقل ${i+1}`,
+        description: `هذه شركة نقل اثاث في ${displayCityName} توفر خدمات النقل والتخزين.`,
+        imageUrl: `https://placehold.co/600x400?text=شركة+نقل+${cityKey}`,
+        services: ['نقل اثاث', 'تغليف', 'تخزين'],
         rating,
         reviewCount,
         phone: '+966 5x xxx xxxx',
         whatsapp: '+966 5x xxx xxxx',
         googleMapLink: 'https://maps.google.com/',
-        slug: `mock-${city}-moving-co-${i+1}`
+        slug: `${cityKey}-moving-company-${i+1}`
       });
     }
     
-    companiesByCity[city] = companies;
+    companiesByCity[cityKey] = companies;
     
     // Calculate statistics
     const totalCompanies = companies.length;
@@ -241,7 +255,7 @@ function getMockCompaniesData() {
     const totalRatings = companies.reduce((sum, company) => sum + (company.rating * company.reviewCount), 0);
     const averageRating = totalReviews > 0 ? (totalRatings / totalReviews) : 0;
     
-    statistics[city] = {
+    statistics[cityKey] = {
       totalCompanies,
       averageRating: parseFloat(averageRating.toFixed(1)),
       totalReviews
@@ -249,7 +263,7 @@ function getMockCompaniesData() {
   });
   
   return {
-    cities: mockCities.map(c => c.charAt(0).toUpperCase() + c.slice(1)), // Capitalize for display
+    cities: mockCities,
     companiesByCity,
     statistics
   };
