@@ -18,8 +18,6 @@ const nextConfig = {
     },
     // Only include valid experimental options for Next.js 14.2.23
     optimizePackageImports: ['react-icons', 'framer-motion', 'react-datepicker'],
-    // Add improved hydration options
-    strictHydration: true,
   },
   
   // Enable React strict mode for better error detection
