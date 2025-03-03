@@ -16,17 +16,12 @@ const nextConfig = {
     serverActions: {
       bodySizeLimit: '2mb',
     },
-    // Enable incremental static regeneration for better performance
-    isrMemoryCacheSize: 50,
-    // Use Browserslist to target specific browsers
-    browsersListForSwc: true,
-    // Enable optimized font loading
-    optimizeFonts: true,
-    // Enable runtime optimization
+    // Only include valid experimental options for Next.js 14.2.23
     optimizePackageImports: ['react-icons', 'framer-motion', 'react-datepicker'],
-    // Generate 304 responses for static assets
-    staticGenerationAsyncStorage: true,
   },
+  
+  // Optimize fonts (moved from experimental to root)
+  optimizeFonts: true,
   
   // Disable ESLint during build
   eslint: {
@@ -59,8 +54,7 @@ const nextConfig = {
     ],
     // Format optimization for modern browsers
     formats: ['image/avif', 'image/webp'],
-    // Image optimization quality
-    quality: 80,
+    // Quality is controlled by the default Next.js image optimization
     dangerouslyAllowSVG: true,
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
@@ -82,16 +76,13 @@ const nextConfig = {
       os: false,
     };
     
-    // Enable caching to improve build performance in Vercel
-    config.cache = true;
-    
     return config;
   },
   
   // Enable compression for better performance
   compress: true,
   
-  // Enable gzip compression
+  // Disable Powered by header for security
   poweredByHeader: false,
   
   // Add HTTP headers for better security and performance
