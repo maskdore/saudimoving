@@ -48,23 +48,13 @@ export default function EnhancedBusinessCard({ business, featured = false }: Enh
       return business.photos[0];
     }
     
-    // If the photo is a Google Places photo reference
+    // If the photo has a photo_reference property
     if (business.photos && business.photos.length > 0 && business.photos[0].photo_reference) {
       // If the photo reference is already a full URL or a placeholder
       if (business.photos[0].photo_reference.startsWith('http') || 
           business.photos[0].photo_reference.startsWith('/images/') ||
           business.photos[0].photo_reference.includes('placehold.co')) {
-        // For Google content URLs, use a more reliable format
-        if (business.photos[0].photo_reference.includes('googleusercontent.com')) {
-          // Use a more reliable image size parameter
-          return business.photos[0].photo_reference.split('=')[0] + '=w400-h300-s';
-        }
         return business.photos[0].photo_reference;
-      }
-      
-      // If it's a Google Places photo reference (and not a URL)
-      if (process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY) {
-        return `https://maps.googleapis.com/maps/api/place/photo?maxwidth=400&photoreference=${business.photos[0].photo_reference}&key=${process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY}`;
       }
     }
     

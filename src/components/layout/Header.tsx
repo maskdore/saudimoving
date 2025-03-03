@@ -30,7 +30,7 @@ export default function Header() {
                 alt="سعودي موفينج Logo"
                 width={150}
                 height={40}
-                style={{ height: '40px', width: 'auto' }}
+                priority
               />
             </Link>
           </div>

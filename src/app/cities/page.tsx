@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import { connectToDatabase } from '@/lib/db/mongodb';
+import { getMockCities } from '@/lib/mock-data';
 
 // Generate metadata for the page
 export const metadata: Metadata = {
@@ -10,16 +10,14 @@ export const metadata: Metadata = {
   description: 'تصفح جميع مدن المملكة العربية السعودية واختر المدينة التي تبحث فيها عن خدمات نقل العفش',
 };
 
-// Get all cities from the database
+// Get all cities from mock data
 async function getCities() {
   try {
-    const { db } = await connectToDatabase();
+    // Use mock data directly
+    const cities = getMockCities();
     
-    const cities = await db
-      .collection('cities')
-      .find()
-      .sort({ arabicName: 1 })
-      .toArray();
+    // Sort cities by Arabic name
+    cities.sort((a, b) => a.arabicName.localeCompare(b.arabicName));
     
     return cities;
   } catch (error) {
