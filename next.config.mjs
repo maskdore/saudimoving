@@ -9,13 +9,23 @@ const nextConfig = {
   // Add trailingSlash for consistent URL handling
   trailingSlash: true,
   
-  // Disable static generation for specific routes
+  // Configure for Vercel performance
   experimental: {
     // Using the correct experimental option for Next.js 14.2.23
     disableOptimizedLoading: true,
     serverActions: {
       bodySizeLimit: '2mb',
     },
+    // Enable incremental static regeneration for better performance
+    isrMemoryCacheSize: 50,
+    // Use Browserslist to target specific browsers
+    browsersListForSwc: true,
+    // Enable optimized font loading
+    optimizeFonts: true,
+    // Enable runtime optimization
+    optimizePackageImports: ['react-icons', 'framer-motion', 'react-datepicker'],
+    // Generate 304 responses for static assets
+    staticGenerationAsyncStorage: true,
   },
   
   // Disable ESLint during build
@@ -32,23 +42,13 @@ const nextConfig = {
     ignoreBuildErrors: true,
   },
   
-  // Configure image options
+  // Configure image options for optimized delivery
   images: {
-    domains: ['maps.googleapis.com', 'placehold.co', 'lh3.googleusercontent.com', 'via.placeholder.com'],
+    domains: ['placehold.co', 'via.placeholder.com'],
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'maps.googleapis.com',
-        pathname: '**',
-      },
-      {
-        protocol: 'https',
         hostname: 'placehold.co',
-        pathname: '**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'lh3.googleusercontent.com',
         pathname: '**',
       },
       {
@@ -57,6 +57,10 @@ const nextConfig = {
         pathname: '**',
       },
     ],
+    // Format optimization for modern browsers
+    formats: ['image/avif', 'image/webp'],
+    // Image optimization quality
+    quality: 80,
     dangerouslyAllowSVG: true,
     contentDispositionType: 'attachment',
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
@@ -78,7 +82,86 @@ const nextConfig = {
       os: false,
     };
     
+    // Enable caching to improve build performance in Vercel
+    config.cache = true;
+    
     return config;
+  },
+  
+  // Enable compression for better performance
+  compress: true,
+  
+  // Enable gzip compression
+  poweredByHeader: false,
+  
+  // Add HTTP headers for better security and performance
+  async headers() {
+    return [
+      {
+        // Apply to all routes
+        source: '/:path*',
+        headers: [
+          // Security headers
+          {
+            key: 'X-DNS-Prefetch-Control',
+            value: 'on',
+          },
+          {
+            key: 'X-XSS-Protection',
+            value: '1; mode=block',
+          },
+          {
+            key: 'X-Content-Type-Options',
+            value: 'nosniff',
+          },
+          {
+            key: 'Referrer-Policy',
+            value: 'strict-origin-when-cross-origin',
+          },
+          // Performance headers
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=31536000',
+          },
+        ],
+      },
+      {
+        // Apply caching to static files
+        source: '/static/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        // Apply caching to images
+        source: '/:path(.+\\.(jpg|jpeg|png|webp|avif|svg))',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+    ];
+  },
+  
+  // Configure redirects for SEO
+  async redirects() {
+    return [
+      {
+        source: '/index.html',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/home',
+        destination: '/',
+        permanent: true,
+      },
+    ];
   },
 };
 
