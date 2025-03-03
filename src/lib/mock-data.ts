@@ -3,155 +3,23 @@
  * This file provides mock data when the MongoDB connection fails
  */
 
-// Mock cities data
-export const mockCities = [
-  {
-    _id: '12',
-    arabicName: 'جازان',
-    englishName: 'Jazan',
-    englishSlug: 'jazan',
-    region: 'الجنوبية',
-    population: 600000,
-    coordinates: {
-      lat: 16.8892,
-      lng: 42.5611
-    }
-  },
-  {
-    _id: '11',
-    arabicName: 'الباحة',
-    englishName: 'Al-Baha',
-    englishSlug: 'al-baha',
-    region: 'الغربية',
-    population: 500000,
-    coordinates: {
-      lat: 20.0169,
-      lng: 41.4675
-    }
-  },
-  {
-    _id: '1',
-    arabicName: 'الرياض',
-    englishName: 'Riyadh',
-    englishSlug: 'riyadh',
-    region: 'الوسطى',
-    population: 7000000,
-    coordinates: {
-      lat: 24.7136,
-      lng: 46.6753
-    }
-  },
-  {
-    _id: '2',
-    arabicName: 'جدة',
-    englishName: 'Jeddah',
-    englishSlug: 'jeddah',
-    region: 'الغربية',
-    population: 4000000,
-    coordinates: {
-      lat: 21.4858,
-      lng: 39.1925
-    }
-  },
-  {
-    _id: '3',
-    arabicName: 'مكة المكرمة',
-    englishName: 'Makkah',
-    englishSlug: 'makkah',
-    region: 'الغربية',
-    population: 2000000,
-    coordinates: {
-      lat: 21.3891,
-      lng: 39.8579
-    }
-  },
-  {
-    _id: '4',
-    arabicName: 'المدينة المنورة',
-    englishName: 'Madinah',
-    englishSlug: 'madinah',
-    region: 'الغربية',
-    population: 1500000,
-    coordinates: {
-      lat: 24.5247,
-      lng: 39.5692
-    }
-  },
-  {
-    _id: '5',
-    arabicName: 'الدمام',
-    englishName: 'Dammam',
-    englishSlug: 'dammam',
-    region: 'الشرقية',
-    population: 1200000,
-    coordinates: {
-      lat: 26.4207,
-      lng: 50.0888
-    }
-  },
-  {
-    _id: '6',
-    arabicName: 'الطائف',
-    englishName: 'Taif',
-    englishSlug: 'taif',
-    region: 'الغربية',
-    population: 1000000,
-    coordinates: {
-      lat: 21.2667,
-      lng: 40.4167
-    }
-  },
-  {
-    _id: '7',
-    arabicName: 'الخبر',
-    englishName: 'Khobar',
-    englishSlug: 'khobar',
-    region: 'الشرقية',
-    population: 900000,
-    coordinates: {
-      lat: 26.2794,
-      lng: 50.2083
-    }
-  },
-  {
-    _id: '8',
-    arabicName: 'تبوك',
-    englishName: 'Tabuk',
-    englishSlug: 'tabuk',
-    region: 'الشمالية',
-    population: 800000,
-    coordinates: {
-      lat: 28.3998,
-      lng: 36.5714
-    }
-  },
-  {
-    _id: '9',
-    arabicName: 'بريدة',
-    englishName: 'Buraidah',
-    englishSlug: 'buraidah',
-    region: 'القصيم',
-    population: 700000,
-    coordinates: {
-      lat: 26.3333,
-      lng: 43.9667
-    }
-  },
-  {
-    _id: '10',
-    arabicName: 'الهفوف',
-    englishName: 'Hofuf',
-    englishSlug: 'hofuf',
-    region: 'الشرقية',
-    population: 650000,
-    coordinates: {
-      lat: 25.3647,
-      lng: 49.5885
-    }
-  }
-];
+// Import the complete list of 286 cities
+import { mockCities as allMockCities } from './mock-cities-output.js';
 
-// Mock services data (updated list of 69 services)
+// Export the complete cities list
+export const mockCities = allMockCities;
+
+// Add function to get mock cities
+export function getMockCities() {
+  return mockCities;
+}
+
+// Add function to get city by slug
+export function getMockCityBySlug(slug: string) {
+  return mockCities.find(city => city.englishSlug === slug);
+}
+
+// Mock services data (updated list of 72 services)
 export const mockServices = [
   {
     _id: '1',
@@ -203,7 +71,7 @@ export const mockServices = [
     arabicName: 'نقل شقق',
     englishName: 'Apartment Moving',
     englishSlug: 'apartment-moving',
-    popularity: 88,
+    popularity: 90,
     icon: 'building',
     category: 'moving'
   },
@@ -221,8 +89,8 @@ export const mockServices = [
     arabicName: 'نقل محلات',
     englishName: 'Shop Moving',
     englishSlug: 'shop-moving',
-    popularity: 82,
-    icon: 'store',
+    popularity: 80,
+    icon: 'shopping-cart',
     category: 'moving'
   },
   {
@@ -230,7 +98,7 @@ export const mockServices = [
     arabicName: 'نقل مستودعات',
     englishName: 'Warehouse Moving',
     englishSlug: 'warehouse-moving',
-    popularity: 80,
+    popularity: 75,
     icon: 'warehouse',
     category: 'moving'
   },
@@ -239,7 +107,7 @@ export const mockServices = [
     arabicName: 'نقل شركات',
     englishName: 'Company Moving',
     englishSlug: 'company-moving',
-    popularity: 78,
+    popularity: 75,
     icon: 'building',
     category: 'moving'
   },
@@ -248,7 +116,7 @@ export const mockServices = [
     arabicName: 'نقل فنادق',
     englishName: 'Hotel Moving',
     englishSlug: 'hotel-moving',
-    popularity: 75,
+    popularity: 70,
     icon: 'hotel',
     category: 'moving'
   },
@@ -257,97 +125,97 @@ export const mockServices = [
     arabicName: 'نقل مع التركيب',
     englishName: 'Moving with Assembly',
     englishSlug: 'moving-with-assembly',
-    popularity: 72,
+    popularity: 95,
     icon: 'tools',
-    category: 'moving'
+    category: 'services'
   },
   {
     _id: '13',
     arabicName: 'نقل مع الفك',
     englishName: 'Moving with Disassembly',
     englishSlug: 'moving-with-disassembly',
-    popularity: 70,
+    popularity: 95,
     icon: 'tools',
-    category: 'moving'
+    category: 'services'
   },
   {
     _id: '14',
     arabicName: 'نقل مع التأمين',
     englishName: 'Moving with Insurance',
     englishSlug: 'moving-with-insurance',
-    popularity: 68,
-    icon: 'shield',
-    category: 'moving'
+    popularity: 90,
+    icon: 'shield-alt',
+    category: 'services'
   },
   {
     _id: '15',
     arabicName: 'نقل مع الضمان',
     englishName: 'Moving with Guarantee',
     englishSlug: 'moving-with-guarantee',
-    popularity: 65,
-    icon: 'check-circle',
-    category: 'moving'
+    popularity: 90,
+    icon: 'certificate',
+    category: 'services'
   },
   {
     _id: '16',
     arabicName: 'نقل أثاث ثقيل',
     englishName: 'Heavy Furniture Moving',
     englishSlug: 'heavy-furniture-moving',
-    popularity: 62,
-    icon: 'weight',
-    category: 'moving'
+    popularity: 85,
+    icon: 'weight-hanging',
+    category: 'specialty'
   },
   {
     _id: '17',
     arabicName: 'نقل مع التغليف',
     englishName: 'Moving with Packaging',
     englishSlug: 'moving-with-packaging',
-    popularity: 60,
+    popularity: 95,
     icon: 'box',
-    category: 'moving'
+    category: 'services'
   },
   {
     _id: '18',
     arabicName: 'نقل مع التخزين',
     englishName: 'Moving with Storage',
     englishSlug: 'moving-with-storage',
-    popularity: 58,
-    icon: 'warehouse',
-    category: 'storage'
+    popularity: 90,
+    icon: 'archive',
+    category: 'services'
   },
   {
     _id: '19',
     arabicName: 'نقل مع العمال',
     englishName: 'Moving with Workers',
     englishSlug: 'moving-with-workers',
-    popularity: 55,
-    icon: 'users',
-    category: 'moving'
+    popularity: 95,
+    icon: 'people-carry',
+    category: 'services'
   },
   {
     _id: '20',
     arabicName: 'نقل بالشاحنات',
     englishName: 'Moving with Trucks',
     englishSlug: 'moving-with-trucks',
-    popularity: 52,
-    icon: 'truck',
-    category: 'moving'
+    popularity: 95,
+    icon: 'truck-moving',
+    category: 'services'
   },
   {
     _id: '21',
     arabicName: 'نقل مع التنظيف',
     englishName: 'Moving with Cleaning',
     englishSlug: 'moving-with-cleaning',
-    popularity: 50,
+    popularity: 90,
     icon: 'broom',
-    category: 'moving'
+    category: 'services'
   },
   {
     _id: '22',
     arabicName: 'نقل دولي',
     englishName: 'International Moving',
     englishSlug: 'international-moving',
-    popularity: 48,
+    popularity: 85,
     icon: 'globe',
     category: 'moving'
   },
@@ -356,7 +224,7 @@ export const mockServices = [
     arabicName: 'نقل بين المدن',
     englishName: 'Intercity Moving',
     englishSlug: 'intercity-moving',
-    popularity: 45,
+    popularity: 90,
     icon: 'road',
     category: 'moving'
   },
@@ -365,8 +233,8 @@ export const mockServices = [
     arabicName: 'نقل محلي',
     englishName: 'Local Moving',
     englishSlug: 'local-moving',
-    popularity: 42,
-    icon: 'map-marker',
+    popularity: 95,
+    icon: 'map-marker-alt',
     category: 'moving'
   },
   {
@@ -374,8 +242,8 @@ export const mockServices = [
     arabicName: 'نقل سريع',
     englishName: 'Express Moving',
     englishSlug: 'express-moving',
-    popularity: 40,
-    icon: 'bolt',
+    popularity: 85,
+    icon: 'shipping-fast',
     category: 'moving'
   },
   {
@@ -383,8 +251,8 @@ export const mockServices = [
     arabicName: 'نقل آمن',
     englishName: 'Safe Moving',
     englishSlug: 'safe-moving',
-    popularity: 38,
-    icon: 'lock',
+    popularity: 90,
+    icon: 'shield-alt',
     category: 'moving'
   },
   {
@@ -392,16 +260,16 @@ export const mockServices = [
     arabicName: 'نقل بالونش',
     englishName: 'Crane Moving',
     englishSlug: 'crane-moving',
-    popularity: 35,
-    icon: 'crane',
-    category: 'equipment'
+    popularity: 80,
+    icon: 'truck-loading',
+    category: 'specialty'
   },
   {
     _id: '28',
     arabicName: 'نقل بيانو',
     englishName: 'Piano Moving',
     englishSlug: 'piano-moving',
-    popularity: 32,
+    popularity: 75,
     icon: 'music',
     category: 'specialty'
   },
@@ -410,8 +278,8 @@ export const mockServices = [
     arabicName: 'نقل تحف',
     englishName: 'Antique Moving',
     englishSlug: 'antique-moving',
-    popularity: 30,
-    icon: 'gem',
+    popularity: 75,
+    icon: 'landmark',
     category: 'specialty'
   },
   {
@@ -419,7 +287,7 @@ export const mockServices = [
     arabicName: 'نقل أعمال فنية',
     englishName: 'Art Moving',
     englishSlug: 'art-moving',
-    popularity: 28,
+    popularity: 70,
     icon: 'paint-brush',
     category: 'specialty'
   },
@@ -428,7 +296,7 @@ export const mockServices = [
     arabicName: 'نقل صالات رياضية',
     englishName: 'Gym Moving',
     englishSlug: 'gym-moving',
-    popularity: 25,
+    popularity: 70,
     icon: 'dumbbell',
     category: 'specialty'
   },
@@ -437,8 +305,8 @@ export const mockServices = [
     arabicName: 'نقل طاولات بلياردو',
     englishName: 'Pool Table Moving',
     englishSlug: 'pool-table-moving',
-    popularity: 22,
-    icon: 'table',
+    popularity: 65,
+    icon: 'table-tennis',
     category: 'specialty'
   },
   {
@@ -446,61 +314,61 @@ export const mockServices = [
     arabicName: 'نقل مستشفيات',
     englishName: 'Hospital Moving',
     englishSlug: 'hospital-moving',
-    popularity: 20,
+    popularity: 75,
     icon: 'hospital',
-    category: 'commercial'
+    category: 'specialty'
   },
   {
     _id: '34',
     arabicName: 'نقل مدارس',
     englishName: 'School Moving',
     englishSlug: 'school-moving',
-    popularity: 18,
+    popularity: 75,
     icon: 'school',
-    category: 'commercial'
+    category: 'specialty'
   },
   {
     _id: '35',
     arabicName: 'نقل مطاعم',
     englishName: 'Restaurant Moving',
     englishSlug: 'restaurant-moving',
-    popularity: 15,
+    popularity: 75,
     icon: 'utensils',
-    category: 'commercial'
+    category: 'specialty'
   },
   {
     _id: '36',
     arabicName: 'نقل مولات',
     englishName: 'Mall Moving',
     englishSlug: 'mall-moving',
-    popularity: 12,
-    icon: 'shopping-cart',
-    category: 'commercial'
+    popularity: 70,
+    icon: 'shopping-bag',
+    category: 'specialty'
   },
   {
     _id: '37',
     arabicName: 'نقل مصانع',
     englishName: 'Factory Moving',
     englishSlug: 'factory-moving',
-    popularity: 10,
+    popularity: 70,
     icon: 'industry',
-    category: 'commercial'
+    category: 'specialty'
   },
   {
     _id: '38',
     arabicName: 'نقل مواقع بناء',
     englishName: 'Construction Moving',
     englishSlug: 'construction-moving',
-    popularity: 8,
+    popularity: 70,
     icon: 'hard-hat',
-    category: 'commercial'
+    category: 'specialty'
   },
   {
     _id: '39',
     arabicName: 'نقل حدائق',
     englishName: 'Garden Moving',
     englishSlug: 'garden-moving',
-    popularity: 5,
+    popularity: 65,
     icon: 'leaf',
     category: 'specialty'
   },
@@ -509,7 +377,7 @@ export const mockServices = [
     arabicName: 'نقل مساجد',
     englishName: 'Mosque Moving',
     englishSlug: 'mosque-moving',
-    popularity: 4,
+    popularity: 65,
     icon: 'mosque',
     category: 'specialty'
   },
@@ -518,7 +386,7 @@ export const mockServices = [
     arabicName: 'نقل مكتبات',
     englishName: 'Library Moving',
     englishSlug: 'library-moving',
-    popularity: 3,
+    popularity: 65,
     icon: 'book',
     category: 'specialty'
   },
@@ -527,7 +395,7 @@ export const mockServices = [
     arabicName: 'نقل مختبرات',
     englishName: 'Laboratory Moving',
     englishSlug: 'laboratory-moving',
-    popularity: 2,
+    popularity: 65,
     icon: 'flask',
     category: 'specialty'
   },
@@ -546,7 +414,7 @@ export const mockServices = [
     englishName: 'Furniture Moving in Riyadh',
     englishSlug: 'furniture-moving-riyadh',
     popularity: 94,
-    icon: 'map-pin',
+    icon: 'truck',
     category: 'moving'
   },
   {
@@ -554,7 +422,7 @@ export const mockServices = [
     arabicName: 'نقل عفش 24 ساعة',
     englishName: '24-Hour Furniture Moving',
     englishSlug: '24hour-furniture-moving',
-    popularity: 80,
+    popularity: 85,
     icon: 'clock',
     category: 'moving'
   },
@@ -563,8 +431,8 @@ export const mockServices = [
     arabicName: 'نقل عفش بدون خدش',
     englishName: 'Scratch-Free Furniture Moving',
     englishSlug: 'scratch-free-furniture-moving',
-    popularity: 79,
-    icon: 'shield-alt',
+    popularity: 90,
+    icon: 'check-circle',
     category: 'moving'
   },
   {
@@ -572,7 +440,7 @@ export const mockServices = [
     arabicName: 'شركة نقل عفش مرخصة',
     englishName: 'Licensed Furniture Moving Company',
     englishSlug: 'licensed-furniture-moving-company',
-    popularity: 77,
+    popularity: 95,
     icon: 'certificate',
     category: 'moving'
   },
@@ -581,7 +449,7 @@ export const mockServices = [
     arabicName: 'نقل عفش من الباب للباب',
     englishName: 'Door-to-Door Furniture Moving',
     englishSlug: 'door-to-door-furniture-moving',
-    popularity: 85,
+    popularity: 90,
     icon: 'door-open',
     category: 'moving'
   },
@@ -590,17 +458,17 @@ export const mockServices = [
     arabicName: 'فني فك وتركيب اثاث ايكيا',
     englishName: 'IKEA Furniture Assembly/Disassembly Technician',
     englishSlug: 'ikea-furniture-technician',
-    popularity: 87,
+    popularity: 85,
     icon: 'tools',
-    category: 'specialty'
+    category: 'services'
   },
   {
     _id: '50',
     arabicName: 'نقل عفش داخل وخارج المملكة',
     englishName: 'Furniture Moving Inside and Outside the Kingdom',
     englishSlug: 'furniture-moving-inside-outside-kingdom',
-    popularity: 74,
-    icon: 'globe-americas',
+    popularity: 88,
+    icon: 'globe',
     category: 'moving'
   },
   {
@@ -608,16 +476,16 @@ export const mockServices = [
     arabicName: 'نقل عفش مع تخزين لمدة شهر مجانا',
     englishName: 'Furniture Moving with Free One-Month Storage',
     englishSlug: 'furniture-moving-free-storage',
-    popularity: 76,
-    icon: 'warehouse',
-    category: 'storage'
+    popularity: 90,
+    icon: 'archive',
+    category: 'services'
   },
   {
     _id: '52',
     arabicName: 'نقل عفش مكيفات وأجهزة كهربائية',
     englishName: 'Moving Furniture, Air Conditioners, and Electrical Appliances',
     englishSlug: 'furniture-appliances-moving',
-    popularity: 73,
+    popularity: 85,
     icon: 'plug',
     category: 'specialty'
   },
@@ -626,43 +494,43 @@ export const mockServices = [
     arabicName: 'شراء اثاث مستعمل',
     englishName: 'Buying Used Furniture',
     englishSlug: 'buying-used-furniture',
-    popularity: 88,
+    popularity: 80,
     icon: 'shopping-cart',
-    category: 'specialty'
+    category: 'services'
   },
   {
     _id: '54',
     arabicName: 'كراتين نقل العفش',
     englishName: 'Furniture Moving Boxes',
     englishSlug: 'furniture-moving-boxes',
-    popularity: 72,
+    popularity: 75,
     icon: 'box',
-    category: 'equipment'
+    category: 'supplies'
   },
   {
     _id: '55',
     arabicName: 'اكياس تغليف الملابس للنقل',
     englishName: 'Clothing Packaging Bags for Moving',
     englishSlug: 'clothing-packaging-bags',
-    popularity: 71,
+    popularity: 75,
     icon: 'tshirt',
-    category: 'equipment'
+    category: 'supplies'
   },
   {
     _id: '56',
     arabicName: 'تركيب غرف نوم صيني بعد النقل',
     englishName: 'Chinese Bedroom Furniture Assembly After Moving',
     englishSlug: 'chinese-bedroom-assembly',
-    popularity: 70,
+    popularity: 80,
     icon: 'bed',
-    category: 'specialty'
+    category: 'services'
   },
   {
     _id: '57',
     arabicName: 'نقل بيوت شعر وخيام',
     englishName: 'Moving Tents and Marquees',
     englishSlug: 'moving-tents-marquees',
-    popularity: 69,
+    popularity: 70,
     icon: 'campground',
     category: 'specialty'
   },
@@ -671,7 +539,7 @@ export const mockServices = [
     arabicName: 'نقل اثاث فاخر وراقي',
     englishName: 'Luxury and Elegant Furniture Moving',
     englishSlug: 'luxury-furniture-moving',
-    popularity: 68,
+    popularity: 85,
     icon: 'crown',
     category: 'specialty'
   },
@@ -680,126 +548,138 @@ export const mockServices = [
     arabicName: 'نقل عفش مع تخزين لفترات طويلة',
     englishName: 'Furniture Moving with Long-term Storage',
     englishSlug: 'furniture-moving-long-term-storage',
-    popularity: 67,
+    popularity: 80,
     icon: 'warehouse',
-    category: 'storage'
+    category: 'services'
   },
   {
     _id: '60',
-    arabicName: 'حماية الاثاث من الخدش اثناء النقل',
-    englishName: 'Protecting Furniture from Scratches During Moving',
-    englishSlug: 'protecting-furniture-scratches',
-    popularity: 66,
-    icon: 'shield-alt',
-    category: 'specialty'
+    arabicName: 'خطوات نقل العفش بنجاح',
+    englishName: 'Successful Furniture Moving Steps',
+    englishSlug: 'successful-furniture-moving-steps',
+    popularity: 75,
+    icon: 'tasks',
+    category: 'guides'
   },
   {
     _id: '61',
-    arabicName: 'نقل الاجهزة الدقيقة والحساسة',
-    englishName: 'Moving Delicate and Sensitive Devices',
-    englishSlug: 'moving-delicate-sensitive-devices',
-    popularity: 65,
-    icon: 'microchip',
-    category: 'specialty'
+    arabicName: 'حماية الاثاث من الخدش اثناء النقل',
+    englishName: 'Protecting Furniture from Scratches During Moving',
+    englishSlug: 'protecting-furniture-scratches',
+    popularity: 80,
+    icon: 'shield-alt',
+    category: 'guides'
   },
   {
     _id: '62',
-    arabicName: 'نقل عفش القصور والفلل الفاخرة',
-    englishName: 'Moving Furniture of Palaces and Luxury Villas',
-    englishSlug: 'palaces-luxury-villas-moving',
-    popularity: 64,
-    icon: 'building',
+    arabicName: 'نقل الاجهزة الدقيقة والحساسة',
+    englishName: 'Moving Delicate and Sensitive Devices',
+    englishSlug: 'moving-delicate-sensitive-devices',
+    popularity: 85,
+    icon: 'microscope',
     category: 'specialty'
   },
   {
     _id: '63',
+    arabicName: 'نقل عفش القصور والفلل الفاخرة',
+    englishName: 'Moving Furniture of Palaces and Luxury Villas',
+    englishSlug: 'palaces-luxury-villas-moving',
+    popularity: 75,
+    icon: 'building',
+    category: 'specialty'
+  },
+  {
+    _id: '64',
     arabicName: 'نقل العفش في عطلة نهاية الأسبوع',
     englishName: 'Moving Furniture on Weekends',
     englishSlug: 'weekend-furniture-moving',
-    popularity: 63,
+    popularity: 80,
     icon: 'calendar',
     category: 'moving'
   },
   {
-    _id: '64',
+    _id: '65',
     arabicName: 'كيفية تجهيز العفش للنقل',
     englishName: 'How to Prepare Furniture for Moving',
     englishSlug: 'prepare-furniture-for-moving',
-    popularity: 62,
+    popularity: 85,
     icon: 'clipboard-list',
-    category: 'moving'
+    category: 'guides'
   },
   {
-    _id: '65',
+    _id: '66',
     arabicName: 'افضل شركة نقل اثاث عسكري',
     englishName: 'Best Military Furniture Moving Company',
     englishSlug: 'best-military-furniture-moving',
-    popularity: 61,
+    popularity: 70,
     icon: 'medal',
     category: 'specialty'
   },
   {
-    _id: '66',
+    _id: '67',
     arabicName: 'شركة نقل اثاث VIP',
     englishName: 'VIP Furniture Moving Company',
     englishSlug: 'vip-furniture-moving-company',
-    popularity: 60,
+    popularity: 85,
     icon: 'star',
     category: 'specialty'
   },
   {
-    _id: '67',
+    _id: '68',
     arabicName: 'استشارات نقل العفش',
     englishName: 'Furniture Moving Consultations',
     englishSlug: 'furniture-moving-consultations',
-    popularity: 59,
+    popularity: 75,
     icon: 'comments',
-    category: 'specialty'
-  },
-  {
-    _id: '68',
-    arabicName: 'اسعار نقل العفش',
-    englishName: 'Furniture Moving Prices',
-    englishSlug: 'furniture-moving-prices',
-    popularity: 95,
-    icon: 'tag',
-    category: 'moving'
+    category: 'services'
   },
   {
     _id: '69',
+    arabicName: 'شركة نقل عفش ذوي الاحتياجات الخاصة',
+    englishName: 'Special Needs Furniture Moving Company',
+    englishSlug: 'special-needs-furniture-moving',
+    popularity: 70,
+    icon: 'wheelchair',
+    category: 'specialty'
+  },
+  {
+    _id: '70',
+    arabicName: 'افكار لترتيب العفش بعد النقل',
+    englishName: 'Ideas for Arranging Furniture After Moving',
+    englishSlug: 'furniture-arranging-ideas',
+    popularity: 75,
+    icon: 'lightbulb',
+    category: 'guides'
+  },
+  {
+    _id: '71',
+    arabicName: 'اسعار نقل العفش',
+    englishName: 'Furniture Moving Prices',
+    englishSlug: 'furniture-moving-prices',
+    popularity: 90,
+    icon: 'money-bill',
+    category: 'services'
+  },
+  {
+    _id: '72',
     arabicName: 'عروض وخصومات نقل العفش',
     englishName: 'Furniture Moving Offers and Discounts',
     englishSlug: 'furniture-moving-offers-discounts',
-    popularity: 58,
-    icon: 'percent',
-    category: 'moving'
+    popularity: 85,
+    icon: 'tags',
+    category: 'services'
   }
 ];
 
-// Mock places array (simplified)
-const mockPlaces: any[] = [];
-
-// Function to get mock cities
-export function getMockCities(limit = 100) {
-  return mockCities.slice(0, limit);
+// Add function to get mock services
+export function getMockServices(limit?: number) {
+  if (limit) {
+    return mockServices.slice(0, limit);
+  }
+  return mockServices;
 }
 
-// Function to get a mock city by slug
-export function getMockCityBySlug(slug: string) {
-  return mockCities.find(city => city.englishSlug === slug);
-}
-
-// Function to get mock services
-export function getMockServices(limit = 100) {
-  return mockServices.slice(0, limit);
-}
-
-// Function to get a mock service by slug
+// Add function to get service by slug
 export function getMockServiceBySlug(slug: string) {
   return mockServices.find(service => service.englishSlug === slug);
-}
-
-// Function to get mock places
-export function getMockPlaces(citySlug: string, serviceSlug: string, limit = 10) {
-  return mockPlaces.filter(place => place.citySlug === citySlug && place.serviceSlug === serviceSlug).slice(0, limit);
 }

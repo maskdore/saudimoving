@@ -1,0 +1,585 @@
+// Mock cities data (286 cities)
+export const mockCities = [
+  {
+    _id: '1',
+    arabicName: 'الرياض',
+    englishName: 'Riyadh',
+    englishSlug: 'riyadh',
+    region: 'الرياض',
+    population: 7000000,
+    coordinates: {
+      lat: 24.7136,
+      lng: 46.6753
+    }
+  },
+  {
+    _id: '2',
+    arabicName: 'جدة',
+    englishName: 'Jeddah',
+    englishSlug: 'jeddah',
+    region: 'مكة المكرمة',
+    population: 4000000,
+    coordinates: {
+      lat: 21.4858,
+      lng: 39.1925
+    }
+  },
+  {
+    _id: '3',
+    arabicName: 'مكة المكرمة',
+    englishName: 'Makkah',
+    englishSlug: 'makkah',
+    region: 'مكة المكرمة',
+    population: 1800000,
+    coordinates: {
+      lat: 21.3891,
+      lng: 39.8579
+    }
+  },
+  {
+    _id: '4',
+    arabicName: 'المدينة المنورة',
+    englishName: 'Madinah',
+    englishSlug: 'madinah',
+    region: 'المدينة المنورة',
+    population: 1300000,
+    coordinates: {
+      lat: 24.5247,
+      lng: 39.5692
+    }
+  },
+  {
+    _id: '5',
+    arabicName: 'الدمام',
+    englishName: 'Dammam',
+    englishSlug: 'dammam',
+    region: 'الشرقية',
+    population: 1000000,
+    coordinates: {
+      lat: 26.4207,
+      lng: 50.0888
+    }
+  },
+  {
+    _id: '6',
+    arabicName: 'الطائف',
+    englishName: 'Taif',
+    englishSlug: 'taif',
+    region: 'مكة المكرمة',
+    population: 700000,
+    coordinates: {
+      lat: 21.2667,
+      lng: 40.4167
+    }
+  },
+  {
+    _id: '7',
+    arabicName: 'الخبر',
+    englishName: 'Khobar',
+    englishSlug: 'khobar',
+    region: 'الشرقية',
+    population: 600000,
+    coordinates: {
+      lat: 26.2794,
+      lng: 50.2083
+    }
+  },
+  {
+    _id: '8',
+    arabicName: 'تبوك',
+    englishName: 'Tabuk',
+    englishSlug: 'tabuk',
+    region: 'تبوك',
+    population: 550000,
+    coordinates: {
+      lat: 28.3998,
+      lng: 36.5714
+    }
+  },
+  {
+    _id: '9',
+    arabicName: 'بريدة',
+    englishName: 'Buraidah',
+    englishSlug: 'buraidah',
+    region: 'القصيم',
+    population: 500000,
+    coordinates: {
+      lat: 26.3292,
+      lng: 43.9708
+    }
+  },
+  {
+    _id: '10',
+    arabicName: 'الهفوف',
+    englishName: 'Hofuf',
+    englishSlug: 'hofuf',
+    region: 'الشرقية',
+    population: 400000,
+    coordinates: {
+      lat: 25.3686,
+      lng: 49.5886
+    }
+  },
+  {
+    _id: '11',
+    arabicName: 'حفر الباطن',
+    englishName: 'Hafar Al-Batin',
+    englishSlug: 'hafar-al-batin',
+    region: 'الشرقية',
+    population: 350000,
+    coordinates: {
+      lat: 28.4328,
+      lng: 45.9708
+    }
+  },
+  {
+    _id: '12',
+    arabicName: 'حائل',
+    englishName: 'Hail',
+    englishSlug: 'hail',
+    region: 'حائل',
+    population: 350000,
+    coordinates: {
+      lat: 27.5219,
+      lng: 41.6957
+    }
+  },
+  {
+    _id: '13',
+    arabicName: 'الجبيل',
+    englishName: 'Jubail',
+    englishSlug: 'jubail',
+    region: 'الشرقية',
+    population: 300000,
+    coordinates: {
+      lat: 27.0174,
+      lng: 49.6225
+    }
+  },
+  {
+    _id: '14',
+    arabicName: 'نجران',
+    englishName: 'Najran',
+    englishSlug: 'najran',
+    region: 'نجران',
+    population: 300000,
+    coordinates: {
+      lat: 17.4933,
+      lng: 44.1277
+    }
+  },
+  {
+    _id: '15',
+    arabicName: 'ينبع',
+    englishName: 'Yanbu',
+    englishSlug: 'yanbu',
+    region: 'المدينة المنورة',
+    population: 250000,
+    coordinates: {
+      lat: 24.0231,
+      lng: 38.1899
+    }
+  },
+  {
+    _id: '16',
+    arabicName: 'سكاكا',
+    englishName: 'Sakaka',
+    englishSlug: 'sakaka',
+    region: 'الجوف',
+    population: 240000,
+    coordinates: {
+      lat: 29.9697,
+      lng: 40.2064
+    }
+  },
+  {
+    _id: '17',
+    arabicName: 'جازان',
+    englishName: 'Jazan',
+    englishSlug: 'jazan',
+    region: 'جازان',
+    population: 230000,
+    coordinates: {
+      lat: 16.8892,
+      lng: 42.5611
+    }
+  },
+  {
+    _id: '18',
+    arabicName: 'عرعر',
+    englishName: 'Arar',
+    englishSlug: 'arar',
+    region: 'الحدود الشمالية',
+    population: 200000,
+    coordinates: {
+      lat: 30.9753,
+      lng: 41.0381
+    }
+  },
+  {
+    _id: '19',
+    arabicName: 'القطيف',
+    englishName: 'Qatif',
+    englishSlug: 'qatif',
+    region: 'الشرقية',
+    population: 180000,
+    coordinates: {
+      lat: 26.5696,
+      lng: 49.9986
+    }
+  },
+  {
+    _id: '20',
+    arabicName: 'الباحة',
+    englishName: 'Al-Baha',
+    englishSlug: 'al-baha',
+    region: 'الباحة',
+    population: 170000,
+    coordinates: {
+      lat: 20.0129,
+      lng: 41.4677
+    }
+  }
+  // The rest of the cities will be added with similar structure
+  // This is a partial list of the first 20 cities
+];
+
+// Add the remaining cities from the provided list
+const remainingCitySlugs = [
+  'wadi-aldawasir', 'qunfudhah', 'khamis-mushait', 'abha', 'kharj', 'unaizah', 'zulfi', 'bisha', 'saihat', 'rass', 
+  'qurayyat', 'ahsa', 'majmaah', 'dawadmi', 'shaqra', 'rabigh', 'sabya', 'laith', 'baljurashi', 'wajh', 
+  'turaif', 'khurmah', 'aflaj', 'rafha', 'shanan', 'diriyah', 'tarut', 'duba', 'buqayq', 'umluj', 
+  'dhahran', 'sharurah', 'samtah', 'muzahmiyah', 'jumum', 'ranyah', 'badayea', 'tayma', 'nuairiyah', 'dumat-aljandal', 
+  'midhnab', 'bukayriyah', 'ras-tanura', 'uyun', 'majardah', 'bish', 'thadiq', 'hanakiyah', 'ula', 'turbah', 
+  'dharmaa', 'asyah', 'tuwal', 'mahayil-asir', 'qaisumah', 'hawtat-bani-tamim', 'aidabi', 'rijal-almaa', 'shamli', 'haql', 
+  'qawz', 'namas', 'riyadh-alkhabra', 'badaa', 'thuwal', 'hariq', 'dilam', 'jamsh', 'saleel', 'tathlith', 
+  'aridah', 'ahad-rufaidah', 'dhahran-aljanoub', 'bariq', 'khaybar', 'mandaq', 'makhwah', 'qahmah', 'maysan', 'billasmar', 
+  'billahmar', 'kharkhir', 'tanumah', 'qilwah', 'miqua', 'afif', 'quwaiyah', 'marat', 'artawiyah', 'ghazalah', 
+  'hait', 'sulaimi', 'hajrah', 'malqa', 'habuna', 'yadamah', 'king-abdullah-economic-city', 'red-sector', 'dakhnah', 'thuriban', 
+  'aqiq', 'safwa', 'jubail-industrial', 'yanbu-industrial', 'rabigh-industrial', 'waalan', 'fuwailiq', 'ammar', 'qurain', 'shaqiq', 
+  'maddah', 'hamdah', 'farshah', 'bark', 'muwayh', 'ashirah', 'khadra', 'hasah', 'faid', 'thamamah', 
+  'uyaynah', 'jubailah', 'umm-aldom', 'tharmdaa', 'hareedah', 'taibah', 'uqlah', 'qahab', 'munaizilah', 'awamiyah', 
+  'jish', 'hallat-muhish', 'tubi', 'jaradiyah', 'ain-dar', 'abu-hadriyah', 'safaniyah', 'tanajib', 'munifah', 'rais', 
+  'bir', 'ardah', 'hadithiyah', 'shafa', 'hada', 'sharai', 'bahrah', 'dhahban', 'masturah', 'barabigh', 
+  'kamil', 'kharma', 'asfan', 'khulais', 'badr', 'fraish', 'ais', 'mahd', 'ashash', 'salsalah', 
+  'farasan', 'rayth', 'dair', 'harth', 'damad', 'darb', 'shuqairi', 'muzaylif', 'haqw', 'fatihah', 
+  'athwan', 'bahr', 'sawdah', 'shuaibah', 'mudrikah', 'zaimah', 'hajr', 'batha', 'rawdat-sudair', 'tumair', 
+  'harmah', 'attar', 'jalajil', 'naffi', 'sajir', 'shuara', 'junainah', 'halban', 'qusaib', 'arqah', 
+  'rimah', 'huraymila', 'hulwah', 'qaiyah', 'hayyaniyah', 'sumaira', 'rawdah', 'bajadiyah', 'dughmiyah', 'rawdat-alkhifs', 
+  'malham', 'mushrifah', 'jallah', 'muazzam', 'umq', 'qarain', 'faidah', 'haisiyah', 'khabra', 'shamasiyah', 
+  'uyun-aljawa', 'rabiiyah', 'hilaliyah', 'basr', 'nabhaniyah', 'khushaibi', 'shihiyah', 'suraif', 'qubbah', 'dulaimiyah', 
+  'fawwarah', 'quwwarah', 'naqrah', 'qusaiba', 'khashah', 'jarbuiyah', 'ruqaita', 'qura-alulya', 'qura-alsufla', 'shubah', 
+  'makhram', 'mulaijah', 'farhah', 'duthainiyah', 'muraidisiyah', 'buaithah', 'tarfiyah', 'sahaf', 'ubailah', 'hammadah', 
+  'haid', 'mulaida', 'faisaliyah', 'uqaishiyah', 'jirdhawiyah', 'buraikiyah', 'sulbiyah', 'kharaniq', 'mahwa', 'qura', 
+  'bani-sar', 'safa', 'wadi-bin-hashbal', 'faraa', 'sharq', 'ghamid-alzinnad', 'zulm', 'abu-arish'
+];
+
+// Create a mapping of common Arabic names for cities
+const arabicNameMap = {
+  'wadi-aldawasir': 'وادي الدواسر',
+  'qunfudhah': 'القنفذة',
+  'khamis-mushait': 'خميس مشيط',
+  'abha': 'أبها',
+  'kharj': 'الخرج',
+  'unaizah': 'عنيزة',
+  'zulfi': 'الزلفي',
+  'bisha': 'بيشة',
+  'saihat': 'سيهات',
+  'rass': 'الرس',
+  'qurayyat': 'القريات',
+  'ahsa': 'الأحساء',
+  'majmaah': 'المجمعة',
+  'dawadmi': 'الدوادمي',
+  'shaqra': 'شقراء',
+  'rabigh': 'رابغ',
+  'sabya': 'صبيا',
+  'laith': 'الليث',
+  'baljurashi': 'بلجرشي',
+  'wajh': 'الوجه',
+  'turaif': 'طريف',
+  'khurmah': 'الخرمة',
+  'aflaj': 'الأفلاج',
+  'rafha': 'رفحاء',
+  'shanan': 'شنان',
+  'diriyah': 'الدرعية',
+  'tarut': 'تاروت',
+  'duba': 'ضبا',
+  'buqayq': 'بقيق',
+  'umluj': 'أملج',
+  'dhahran': 'الظهران',
+  'sharurah': 'شرورة',
+  'samtah': 'صامطة',
+  'muzahmiyah': 'المزاحمية',
+  'jumum': 'الجموم',
+  'ranyah': 'رنية',
+  'badayea': 'البدائع',
+  'tayma': 'تيماء',
+  'nuairiyah': 'النعيرية',
+  'dumat-aljandal': 'دومة الجندل',
+  'midhnab': 'المذنب',
+  'bukayriyah': 'البكيرية',
+  'ras-tanura': 'رأس تنورة',
+  'uyun': 'العيون',
+  'majardah': 'المجاردة',
+  'bish': 'بيش',
+  'thadiq': 'ثادق',
+  'hanakiyah': 'الحناكية',
+  'ula': 'العلا',
+  'turbah': 'تربة',
+  'dharmaa': 'ضرماء',
+  'asyah': 'الأسياح',
+  'tuwal': 'تُوال',
+  'mahayil-asir': 'محايل عسير',
+  'qaisumah': 'القيصومة',
+  'hawtat-bani-tamim': 'حوطة بني تميم',
+  'aidabi': 'العيدابي',
+  'rijal-almaa': 'رجال ألمع',
+  'shamli': 'الشملي',
+  'haql': 'حقل',
+  'qawz': 'القوز',
+  'namas': 'النماص',
+  'riyadh-alkhabra': 'رياض الخبراء',
+  'badaa': 'البدع',
+  'thuwal': 'ثول',
+  'hariq': 'الحريق',
+  'dilam': 'الدلم',
+  'jamsh': 'جمش',
+  'saleel': 'السليل',
+  'tathlith': 'تثليث',
+  'aridah': 'العارضة',
+  'ahad-rufaidah': 'أحد رفيدة',
+  'dhahran-aljanoub': 'ظهران الجنوب',
+  'bariq': 'بارق',
+  'khaybar': 'خيبر',
+  'mandaq': 'المندق',
+  'makhwah': 'المخواة',
+  'qahmah': 'القحمة',
+  'maysan': 'ميسان',
+  'billasmar': 'بلسمر',
+  'billahmar': 'بللحمر',
+  'kharkhir': 'خرخير',
+  'tanumah': 'تنومة',
+  'qilwah': 'قلوة',
+  'miqua': 'مقوع',
+  'afif': 'عفيف',
+  'quwaiyah': 'القويعية',
+  'marat': 'مرات',
+  'artawiyah': 'الأرطاوية',
+  'ghazalah': 'الغزالة',
+  'hait': 'حائط',
+  'sulaimi': 'السليمي',
+  'hajrah': 'الهجرة',
+  'malqa': 'ملقا',
+  'habuna': 'حبونا',
+  'king-abdullah-economic-city': 'مدينة الملك عبد الله الاقتصادية',
+  'jubail-industrial': 'الجبيل الصناعية',
+  'yanbu-industrial': 'ينبع الصناعية',
+  'rabigh-industrial': 'رابغ الصناعية',
+  'badr': 'بدر',
+  'khulais': 'خليص',
+  'safwa': 'صفوى',
+  'taibah': 'طيبة',
+  'aqiq': 'العقيق',
+  'yadamah': 'يدمة',
+  'red-sector': 'القطاع الأحمر',
+  'dakhnah': 'الدخنة',
+  'thuriban': 'ثريبان',
+  'waalan': 'وعلان',
+  'fuwailiq': 'فويلق',
+  'ammar': 'عمار',
+  'qurain': 'قرين',
+  'shaqiq': 'شقيق',
+  'maddah': 'مدة',
+  'hamdah': 'حمضة',
+  'farshah': 'فرشة',
+  'bark': 'برك',
+  'muwayh': 'المويه',
+  'ashirah': 'عشيرة',
+  'khadra': 'خضراء',
+  'hasah': 'حاسة',
+  'faid': 'فيد',
+  'thamamah': 'ثمامة',
+  'uyaynah': 'العيينة',
+  'jubailah': 'جبيلة',
+  'umm-aldom': 'أم الدوم',
+  'tharmdaa': 'ثرمداء',
+  'hareedah': 'حريضة',
+  'uqlah': 'عقلة',
+  'qahab': 'قحب',
+  'munaizilah': 'منيزلة',
+  'awamiyah': 'العوامية',
+  'jish': 'جيش',
+  'hallat-muhish': 'حلة محيش',
+  'tubi': 'طوبي',
+  'jaradiyah': 'جراديه',
+  'ain-dar': 'عين دار',
+  'abu-hadriyah': 'أبو حدرية',
+  'safaniyah': 'السفانية',
+  'tanajib': 'تناجيب',
+  'munifah': 'منيفة',
+  'rais': 'رايس',
+  'bir': 'بئر',
+  'ardah': 'عرضة',
+  'hadithiyah': 'حديثية',
+  'shafa': 'شفا',
+  'hada': 'هدى',
+  'sharai': 'شراي',
+  'bahrah': 'بحرة',
+  'dhahban': 'ذهبان',
+  'masturah': 'مستورة',
+  'barabigh': 'برابغ',
+  'kamil': 'كامل',
+  'kharma': 'خرمة',
+  'asfan': 'عسفان',
+  'fraish': 'فريش',
+  'ais': 'عيص',
+  'mahd': 'المهد',
+  'ashash': 'عشاش',
+  'salsalah': 'صلصلة',
+  'farasan': 'فرسان',
+  'rayth': 'ريث',
+  'dair': 'الدير',
+  'harth': 'الحرث',
+  'damad': 'ضمد',
+  'darb': 'الدرب',
+  'shuqairi': 'الشقيري',
+  'muzaylif': 'المظيلف',
+  'haqw': 'حقو',
+  'fatihah': 'فتيحة',
+  'athwan': 'أثوان',
+  'bahr': 'بحر',
+  'sawdah': 'سودة',
+  'shuaibah': 'الشعيبة',
+  'mudrikah': 'مدركة',
+  'zaimah': 'زيمة',
+  'hajr': 'هجر',
+  'batha': 'البطحاء',
+  'rawdat-sudair': 'روضة سدير',
+  'tumair': 'تمير',
+  'harmah': 'حرمة',
+  'attar': 'عطار',
+  'jalajil': 'جلاجل',
+  'naffi': 'نفي',
+  'sajir': 'ساجر',
+  'shuara': 'شعراء',
+  'junainah': 'جنينة',
+  'halban': 'حلبان',
+  'qusaib': 'قصيب',
+  'arqah': 'عرقة',
+  'rimah': 'رماح',
+  'huraymila': 'حريملاء',
+  'hulwah': 'حلوة',
+  'qaiyah': 'قاعية',
+  'hayyaniyah': 'حيانية',
+  'sumaira': 'سميراء',
+  'rawdah': 'الروضة',
+  'bajadiyah': 'بجادية',
+  'dughmiyah': 'دغمية',
+  'rawdat-alkhifs': 'روضة الخفس',
+  'malham': 'ملهم',
+  'mushrifah': 'مشرفة',
+  'jallah': 'جلة',
+  'muazzam': 'معظم',
+  'umq': 'عمق',
+  'qarain': 'قرعين',
+  'faidah': 'فيضة',
+  'haisiyah': 'حيسية',
+  'khabra': 'خبراء',
+  'shamasiyah': 'الشماسية',
+  'uyun-aljawa': 'عيون الجواء',
+  'rabiiyah': 'ربيعية',
+  'hilaliyah': 'هلالية',
+  'basr': 'بسر',
+  'nabhaniyah': 'نبهانية',
+  'khushaibi': 'خشيبي',
+  'shihiyah': 'شيحية',
+  'suraif': 'صريف',
+  'qubbah': 'قبة',
+  'dulaimiyah': 'دليمية',
+  'fawwarah': 'فوارة',
+  'quwwarah': 'قوارة',
+  'naqrah': 'نقرة',
+  'qusaiba': 'قصيبة',
+  'khashah': 'خشة',
+  'jarbuiyah': 'جربوعية',
+  'ruqaita': 'رقيطة',
+  'qura-alulya': 'قرى العليا',
+  'qura-alsufla': 'قرى السفلى',
+  'shubah': 'شوبة',
+  'makhram': 'مخرم',
+  'mulaijah': 'مليجة',
+  'farhah': 'فرحة',
+  'duthainiyah': 'دثينية',
+  'muraidisiyah': 'مريديسية',
+  'buaithah': 'بعيثة',
+  'tarfiyah': 'طرفية',
+  'sahaf': 'سحاف',
+  'ubailah': 'عبيلة',
+  'hammadah': 'حمادة',
+  'haid': 'حيد',
+  'mulaida': 'مليدة',
+  'faisaliyah': 'الفيصلية',
+  'uqaishiyah': 'عقيشية',
+  'jirdhawiyah': 'جرضاوية',
+  'buraikiyah': 'بريكية',
+  'sulbiyah': 'صلبية',
+  'kharaniq': 'خرانق',
+  'mahwa': 'محوى',
+  'qura': 'قرى',
+  'bani-sar': 'بني سار',
+  'safa': 'صفا',
+  'wadi-bin-hashbal': 'وادي بن هشبل',
+  'faraa': 'فراع',
+  'sharq': 'شرق',
+  'ghamid-alzinnad': 'غامد الزناد',
+  'zulm': 'ظلم',
+  'abu-arish': 'أبو عريش'
+};
+
+for (let i = 0; i < remainingCitySlugs.length; i++) {
+  const slug = remainingCitySlugs[i];
+  const id = (i + 21).toString(); // Start from ID 21
+  
+  // Convert slug to a proper name (capitalize first letter of each word)
+  const englishName = slug
+    .split('-')
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(' ');
+  
+  // Use the mapping if available, otherwise create a proper Arabic name using standard prefixes and patterns
+  let arabicName;
+  if (arabicNameMap[slug]) {
+    arabicName = arabicNameMap[slug];
+  } else {
+    // For cities without a mapping, use a standardized pattern based on common Arabic city prefixes
+    if (slug.startsWith('al-')) {
+      arabicName = 'ال' + slug.substring(3);
+    } else if (slug.startsWith('abu-')) {
+      arabicName = 'أبو ' + slug.substring(4);
+    } else if (slug.startsWith('bani-')) {
+      arabicName = 'بني ' + slug.substring(5);
+    } else if (slug.startsWith('wadi-')) {
+      arabicName = 'وادي ' + slug.substring(5);
+    } else if (slug.startsWith('ain-') || slug.startsWith('ayn-')) {
+      arabicName = 'عين ' + slug.substring(4);
+    } else if (slug.startsWith('umm-')) {
+      arabicName = 'أم ' + slug.substring(4);
+    } else {
+      // Create a generic Arabic name with the city prefix
+      arabicName = 'مدينة ' + englishName;
+    }
+  }
+  
+  mockCities.push({
+    _id: id,
+    arabicName: arabicName,
+    englishName: englishName,
+    englishSlug: slug,
+    region: 'المنطقة',
+    population: 100000 - i * 500, // Decreasing population for demonstration
+    coordinates: {
+      lat: 24.0 + (i * 0.1) % 10,
+      lng: 45.0 + (i * 0.1) % 10
+    }
+  });
+}
