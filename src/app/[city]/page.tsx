@@ -2,7 +2,6 @@ import { Metadata, ResolvingMetadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
-import { connectToDatabase } from '@/lib/db/mongodb';
 import { getMockCityBySlug, getMockServices, getMockCities } from '@/lib/mock-data';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
@@ -14,36 +13,16 @@ import SocialShareButtons from '@/components/ui/SocialShareButtons';
 // Generate static params for all cities
 export async function generateStaticParams() {
   try {
-    try {
-      // Try to get data from MongoDB
-      const { db } = await connectToDatabase();
-      
-      // Get all cities
-      const cities = await db.collection('cities').find({}).toArray();
-      
-      console.log(`Generating static params for ${cities.length} cities`);
-      
-      // Generate params for each city
-      const params = cities.map((city: any) => ({
-        city: city.englishSlug,
-      }));
-      
-      console.log(`Generated ${params.length} static params`);
-      return params;
-    } catch (dbError) {
-      console.error('MongoDB connection error, using mock data for static params:', dbError);
-      
-      // Use mock data as fallback
-      const mockCities = getMockCities();
-      
-      // Generate params for each mock city
-      const params = mockCities.map((city: any) => ({
-        city: city.englishSlug,
-      }));
-      
-      console.log(`Generated ${params.length} static params from mock data`);
-      return params;
-    }
+    // Use mock data directly
+    const mockCities = getMockCities();
+    
+    // Generate params for each mock city
+    const params = mockCities.map((city: any) => ({
+      city: city.englishSlug,
+    }));
+    
+    console.log(`Generated ${params.length} static params from mock data`);
+    return params;
   } catch (error) {
     console.error('Error generating static params:', error);
     return [];
@@ -89,24 +68,15 @@ export async function generateMetadata(
 // Get city data from the database
 async function getCityData(citySlug: string) {
   try {
-    try {
-      // Try to get data from MongoDB
-      const { db } = await connectToDatabase();
-      const city = await db.collection('cities').findOne({ englishSlug: citySlug });
-      return city;
-    } catch (dbError) {
-      console.error('MongoDB connection error, using mock data:', dbError);
-      
-      // Use mock data as fallback
-      const mockCity = getMockCityBySlug(citySlug);
-      if (mockCity) {
-        console.log(`Using mock data for city: ${citySlug}`);
-        return mockCity;
-      }
-      
-      // If no mock city found, return null
-      return null;
+    // Use mock data directly
+    const mockCity = getMockCityBySlug(citySlug);
+    if (mockCity) {
+      console.log(`Using mock data for city: ${citySlug}`);
+      return mockCity;
     }
+    
+    // If no mock city found, return null
+    return null;
   } catch (error) {
     console.error('Error fetching city data:', error);
     return null;
@@ -116,26 +86,10 @@ async function getCityData(citySlug: string) {
 // Get top services from the database
 async function getTopServices(limit = 100) {
   try {
-    try {
-      // Try to get data from MongoDB
-      const { db } = await connectToDatabase();
-      
-      const services = await db
-        .collection('services')
-        .find({})
-        .sort({ popularity: -1 }) // Assuming there's a popularity field, or you can use another sorting method
-        .limit(limit)
-        .toArray();
-      
-      return services;
-    } catch (dbError) {
-      console.error('MongoDB connection error, using mock data for services:', dbError);
-      
-      // Use mock data as fallback
-      const mockServices = getMockServices(limit);
-      console.log(`Using mock data for services, found ${mockServices.length} services`);
-      return mockServices;
-    }
+    // Use mock data directly
+    const mockServices = getMockServices(limit);
+    console.log(`Using mock data for services, found ${mockServices.length} services`);
+    return mockServices;
   } catch (error) {
     console.error('Error fetching top services:', error);
     return [];

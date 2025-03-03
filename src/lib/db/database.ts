@@ -1,238 +1,532 @@
-import { connectToDatabase as connectToMongoDB } from './mongodb';
-import * as firestoreDB from './firestore';
-import * as admin from 'firebase-admin';
-
-// Type alias for WhereFilterOp
-type WhereFilterOp = admin.firestore.WhereFilterOp;
-
-// Environment variable to control which database to use
-const USE_FIRESTORE = process.env.USE_FIRESTORE === 'true';
-
 /**
- * Connect to the appropriate database based on configuration
- * @param collectionName Collection name
+ * Database connection module (STUB)
+ * This is a stub file that replaces the actual database connections (MongoDB/Firebase).
+ * It always returns mock data instead of connecting to real databases.
  */
-/**
- * Database connection result
- */
-interface DatabaseConnection {
-  db: any;
-  type: 'mongodb' | 'firestore';
+
+import { getMockCities, getMockServices, getMockCityBySlug, getMockServiceBySlug } from '../mock-data';
+
+// Mock ObjectId generator to replace MongoDB ObjectId
+export class ObjectId {
+  private id: string;
+  
+  constructor(id?: string) {
+    this.id = id || 'mock-id-' + Date.now() + Math.random().toString(36).substring(2, 15);
+  }
+  
+  toString() {
+    return this.id;
+  }
+  
+  toHexString() {
+    return this.id;
+  }
+  
+  equals(otherId: ObjectId) {
+    return this.id === otherId.toString();
+  }
 }
 
-// Cache for database connections to avoid repeated initialization
-let cachedConnection: DatabaseConnection | null = null;
-
-/**
- * Connect to the appropriate database based on configuration
- * @param collectionName Collection name
- */
-export async function connectToDatabase(collectionName?: string): Promise<DatabaseConnection> {
-  // Return cached connection if available
-  if (cachedConnection) {
-    return cachedConnection;
-  }
-
-  try {
-    if (USE_FIRESTORE) {
-      // Use Firestore
-      console.log('Using Firestore database');
-      firestoreDB.initializeFirestore();
-      cachedConnection = { db: firestoreDB, type: 'firestore' };
-      return cachedConnection;
-    } else {
-      // Use MongoDB
-      console.log('Using MongoDB database');
-      const mongoConnection = await connectToMongoDB(collectionName);
-      cachedConnection = { db: mongoConnection.db, type: 'mongodb' };
-      return cachedConnection;
+// Mock reviews data
+function getMockReviews() {
+  return [
+    {
+      _id: 'review-1',
+      company_id: 'sample-company-id',
+      city_id: 'dammam',
+      user_id: 'user-1',
+      rating: 5,
+      title: 'خدمة ممتازة',
+      content: 'تجربة رائعة مع هذه الشركة، عمال محترفين وسرعة في الإنجاز',
+      status: 'approved',
+      created_at: new Date('2023-01-15'),
+      updated_at: new Date('2023-01-15'),
+      reaction_count: 5
+    },
+    {
+      _id: 'review-2',
+      company_id: 'sample-company-id',
+      city_id: 'riyadh',
+      user_id: 'user-2',
+      rating: 4,
+      title: 'خدمة جيدة',
+      content: 'خدمة جيدة ولكن كان هناك بعض التأخير',
+      status: 'approved',
+      created_at: new Date('2023-02-20'),
+      updated_at: new Date('2023-02-20'),
+      reaction_count: 3
+    },
+    {
+      _id: 'review-3',
+      company_id: 'sample-company-id',
+      city_id: 'dammam',
+      user_id: 'user-3',
+      rating: 3,
+      title: 'خدمة متوسطة',
+      content: 'الخدمة كانت متوسطة، هناك مجال للتحسين',
+      status: 'approved',
+      created_at: new Date('2023-03-10'),
+      updated_at: new Date('2023-03-10'),
+      reaction_count: 1
     }
-  } catch (error) {
-    console.error('Database connection error:', error);
-    
-    // If primary database fails, try the other one as fallback
-    try {
-      if (USE_FIRESTORE) {
-        // Fallback to MongoDB
-        console.log('Falling back to MongoDB');
-        const mongoConnection = await connectToMongoDB(collectionName);
-        cachedConnection = { db: mongoConnection.db, type: 'mongodb' };
-        return cachedConnection;
-      } else {
-        // Fallback to Firestore
-        console.log('Falling back to Firestore');
-        firestoreDB.initializeFirestore();
-        cachedConnection = { db: firestoreDB, type: 'firestore' };
-        return cachedConnection;
+  ];
+}
+
+// Mock replies data
+function getMockReplies() {
+  return [
+    {
+      _id: 'reply-1',
+      review_id: 'review-1',
+      user_id: 'company-user-1',
+      content: 'شكراً لتقييمكم الإيجابي، نسعد دائماً بخدمتكم',
+      created_at: new Date('2023-01-16'),
+      updated_at: new Date('2023-01-16')
+    },
+    {
+      _id: 'reply-2',
+      review_id: 'review-2',
+      user_id: 'company-user-1',
+      content: 'نعتذر عن التأخير ونعدكم بتحسين الخدمة',
+      created_at: new Date('2023-02-21'),
+      updated_at: new Date('2023-02-21')
+    }
+  ];
+}
+
+// Mock users data
+function getMockUsers() {
+  return [
+    {
+      _id: 'user-1',
+      name: 'محمد أحمد',
+      email: 'mohammed@example.com',
+      role: 'user',
+      created_at: new Date('2022-12-01'),
+      updated_at: new Date('2022-12-01')
+    },
+    {
+      _id: 'user-2',
+      name: 'سارة خالد',
+      email: 'sarah@example.com',
+      role: 'user',
+      created_at: new Date('2022-12-15'),
+      updated_at: new Date('2022-12-15')
+    },
+    {
+      _id: 'company-user-1',
+      name: 'شركة النقل السريع',
+      email: 'company@example.com',
+      role: 'company',
+      created_at: new Date('2022-11-01'),
+      updated_at: new Date('2022-11-01')
+    }
+  ];
+}
+
+export async function connectToDatabase(collection?: string) {
+  console.log(`Using mock database connection for ${collection || 'all collections'}`);
+  
+  // Create a unified mock database interface that works for both MongoDB and Firestore patterns
+  return {
+    db: {
+      collection: (name: string) => {
+        // Store collection data for query operations
+        let collectionData: any[] = [];
+        
+        if (name === 'cities') {
+          collectionData = getMockCities();
+        } else if (name === 'services') {
+          collectionData = getMockServices();
+        } else if (name === 'reviews') {
+          collectionData = getMockReviews();
+        } else if (name === 'replies') {
+          collectionData = getMockReplies();
+        } else if (name === 'users') {
+          collectionData = getMockUsers();
+        }
+        
+        // Create a query builder to handle both MongoDB and Firestore patterns
+        const createQueryBuilder = (data: any[] = collectionData) => {
+          let filteredData = [...data];
+          let sortField: string | null = null;
+          let sortDirection: 'asc' | 'desc' = 'asc';
+          let limitCount: number | null = null;
+          let skipCount: number | null = null;
+          
+          return {
+            // MongoDB style methods
+            find: (query = {}) => {
+              // Apply filters based on query
+              if (Object.keys(query).length > 0) {
+                filteredData = filteredData.filter(item => {
+                  return Object.entries(query).every(([key, value]) => {
+                    if (key === '$or' && Array.isArray(value)) {
+                      return (value as any[]).some(orCondition => {
+                        return Object.entries(orCondition).some(([orKey, orValue]) => {
+                          if (typeof orValue === 'object' && orValue !== null && '$regex' in orValue) {
+                            const regex = new RegExp(String(orValue.$regex), orValue.$options || '');
+                            return regex.test(String(item[orKey]));
+                          }
+                          return item[orKey] === orValue;
+                        });
+                      });
+                    }
+                    return item[key] === value;
+                  });
+                });
+              }
+              return createQueryBuilder(filteredData);
+            },
+            count: () => {
+              return {
+                get: async () => {
+                  return {
+                    data: () => ({ count: filteredData.length }),
+                    exists: true
+                  };
+                }
+              };
+            },
+            sort: (sortOptions = {}) => {
+              const sortEntries = Object.entries(sortOptions);
+              if (sortEntries.length > 0) {
+                const [field, direction] = sortEntries[0];
+                sortField = field;
+                sortDirection = direction === -1 ? 'desc' : 'asc';
+              }
+              return createQueryBuilder(filteredData);
+            },
+            limit: (limit: number) => {
+              limitCount = limit;
+              return createQueryBuilder(filteredData);
+            },
+            skip: (skip: number) => {
+              skipCount = skip;
+              return createQueryBuilder(filteredData);
+            },
+            toArray: async () => {
+              // Apply sorting if specified
+              if (sortField) {
+                filteredData.sort((a, b) => {
+                  if (a[sortField] < b[sortField]) return sortDirection === 'asc' ? -1 : 1;
+                  if (a[sortField] > b[sortField]) return sortDirection === 'asc' ? 1 : -1;
+                  return 0;
+                });
+              }
+              
+              // Apply pagination
+              let result = filteredData;
+              if (skipCount !== null) {
+                result = result.slice(skipCount);
+              }
+              if (limitCount !== null) {
+                result = result.slice(0, limitCount);
+              }
+              
+              return result;
+            },
+            
+            // Firestore style methods
+            where: (field: string, operator: string, value: any) => {
+              // Filter data based on where condition without modifying the original filteredData
+              const newFilteredData = filteredData.filter(item => {
+                if (operator === '==') return item[field] === value;
+                if (operator === '!=') return item[field] !== value;
+                if (operator === '>') return item[field] > value;
+                if (operator === '>=') return item[field] >= value;
+                if (operator === '<') return item[field] < value;
+                if (operator === '<=') return item[field] <= value;
+                if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
+                if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
+                return false;
+              });
+              return createQueryBuilder(newFilteredData);
+            },
+            orderBy: (field: string, direction: 'asc' | 'desc' = 'asc') => {
+              sortField = field;
+              sortDirection = direction;
+              return createQueryBuilder(filteredData);
+            },
+            offset: (offset: number) => {
+              skipCount = offset;
+              return createQueryBuilder(filteredData);
+            },
+            get: async () => {
+              // Apply sorting if specified
+              if (sortField) {
+                filteredData.sort((a, b) => {
+                  if (a[sortField] < b[sortField]) return sortDirection === 'asc' ? -1 : 1;
+                  if (a[sortField] > b[sortField]) return sortDirection === 'asc' ? 1 : -1;
+                  return 0;
+                });
+              }
+              
+              // Apply pagination
+              let result = filteredData;
+              if (skipCount !== null) {
+                result = result.slice(skipCount);
+              }
+              if (limitCount !== null) {
+                result = result.slice(0, limitCount);
+              }
+              
+              // Format result as Firestore snapshot
+              return {
+                docs: result.map(doc => ({
+                  id: doc._id,
+                  data: () => doc,
+                  exists: true
+                })),
+                empty: result.length === 0,
+                size: result.length,
+                forEach: (callback: Function) => {
+                  result.forEach((doc, index) => {
+                    callback({
+                      id: doc._id,
+                      data: () => doc,
+                      exists: true
+                    }, index);
+                  });
+                }
+              };
+            },
+            onSnapshot: (callback: Function) => {
+              // Simulate a snapshot with the current data
+              const snapshot = {
+                docs: filteredData.map(doc => ({
+                  id: doc._id,
+                  data: () => doc,
+                  exists: true
+                })),
+                empty: filteredData.length === 0,
+                size: filteredData.length,
+                forEach: (cb: Function) => {
+                  filteredData.forEach((doc, index) => {
+                    cb({
+                      id: doc._id,
+                      data: () => doc,
+                      exists: true
+                    }, index);
+                  });
+                }
+              };
+              
+              // Call the callback with the snapshot
+              callback(snapshot);
+              
+              // Return an unsubscribe function
+              return () => {};
+            }
+          };
+        };
+        
+        return {
+          // MongoDB style methods
+          find: (query = {}) => {
+            const queryBuilder = createQueryBuilder().find(query);
+            
+            // Add support for chained MongoDB-style methods
+            queryBuilder.sort = (sortOptions = {}) => {
+              const sortEntries = Object.entries(sortOptions);
+              if (sortEntries.length > 0) {
+                const [field, direction] = sortEntries[0];
+                sortField = field;
+                sortDirection = direction === -1 ? 'desc' : 'asc';
+              }
+              return queryBuilder;
+            };
+            
+            queryBuilder.limit = (limit: number) => {
+              limitCount = limit;
+              return queryBuilder;
+            };
+            
+            return queryBuilder;
+          },
+          findOne: async (query: any) => {
+            if (name === 'cities' && query.englishSlug) {
+              return getMockCityBySlug(query.englishSlug);
+            } else if (name === 'services' && query.englishSlug) {
+              return getMockServiceBySlug(query.englishSlug);
+            } else {
+              const result = collectionData.find(item => {
+                return Object.entries(query).every(([key, value]) => item[key] === value);
+              });
+              return result || null;
+            }
+          },
+          countDocuments: async (query: any = {}) => {
+            if (Object.keys(query).length === 0) {
+              return collectionData.length;
+            }
+            
+            return collectionData.filter(item => {
+              return Object.entries(query).every(([key, value]) => item[key] === value);
+            }).length;
+          },
+          
+          // Firestore style methods
+          where: (field: string, operator: string, value: any) => {
+            // Filter data based on where condition without recursive calls
+            const newFilteredData = collectionData.filter(item => {
+              if (operator === '==') return item[field] === value;
+              if (operator === '!=') return item[field] !== value;
+              if (operator === '>') return item[field] > value;
+              if (operator === '>=') return item[field] >= value;
+              if (operator === '<') return item[field] < value;
+              if (operator === '<=') return item[field] <= value;
+              if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
+              if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
+              return false;
+            });
+            
+            // Create a new query builder with the filtered data
+            const queryBuilder = createQueryBuilder(newFilteredData);
+            
+            // Add count method to the query builder
+            queryBuilder.count = () => {
+              return {
+                get: async () => {
+                  return {
+                    data: () => ({ count: newFilteredData.length }),
+                    exists: true
+                  };
+                },
+                // Support for chained where after count
+                where: (field: string, operator: string, value: any) => {
+                  // Filter the data based on the where condition
+                  const furtherFilteredData = newFilteredData.filter(item => {
+                    if (operator === '==') return item[field] === value;
+                    if (operator === '!=') return item[field] !== value;
+                    if (operator === '>') return item[field] > value;
+                    if (operator === '>=') return item[field] >= value;
+                    if (operator === '<') return item[field] < value;
+                    if (operator === '<=') return item[field] <= value;
+                    if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
+                    if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
+                    return false;
+                  });
+                  
+                  return {
+                    get: async () => {
+                      return {
+                        data: () => ({ count: furtherFilteredData.length }),
+                        exists: true
+                      };
+                    }
+                  };
+                }
+              };
+            };
+            
+            return queryBuilder;
+          },
+          orderBy: (field: string, direction: 'asc' | 'desc' = 'asc') => {
+            const queryBuilder = createQueryBuilder().orderBy(field, direction);
+            return queryBuilder;
+          },
+          limit: (limit: number) => {
+            // Create a new query builder with the limit applied
+            const queryBuilder = createQueryBuilder();
+            limitCount = limit;
+            return queryBuilder;
+          },
+          offset: (offset: number) => {
+            const queryBuilder = createQueryBuilder().offset(offset);
+            return queryBuilder;
+          },
+          count: () => {
+            // Create a count object that returns the collection data length
+            const countObj = {
+              get: async () => {
+                return {
+                  data: () => ({ count: collectionData.length }),
+                  exists: true
+                };
+              }
+            };
+            
+            // Add where method to the count object to support chaining
+            countObj.where = (field: string, operator: string, value: any) => {
+              // Filter the data based on the where condition
+              const newFilteredData = collectionData.filter(item => {
+                if (operator === '==') return item[field] === value;
+                if (operator === '!=') return item[field] !== value;
+                if (operator === '>') return item[field] > value;
+                if (operator === '>=') return item[field] >= value;
+                if (operator === '<') return item[field] < value;
+                if (operator === '<=') return item[field] <= value;
+                if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
+                if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
+                return false;
+              });
+              
+              // Return a new count object with the filtered data and maintain the chain
+              const newCountObj = {
+                get: async () => {
+                  return {
+                    data: () => ({ count: newFilteredData.length }),
+                    exists: true
+                  };
+                },
+                where: function(field: string, operator: string, value: any) {
+                  // Further filter the data
+                  const furtherFilteredData = newFilteredData.filter(item => {
+                    if (operator === '==') return item[field] === value;
+                    if (operator === '!=') return item[field] !== value;
+                    if (operator === '>') return item[field] > value;
+                    if (operator === '>=') return item[field] >= value;
+                    if (operator === '<') return item[field] < value;
+                    if (operator === '<=') return item[field] <= value;
+                    if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
+                    if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
+                    return false;
+                  });
+                  
+                  // Return a new count object with the filtered data
+                  return {
+                    get: async () => {
+                      return {
+                        data: () => ({ count: furtherFilteredData.length }),
+                        exists: true
+                      };
+                    }
+                  };
+                }
+              };
+              
+              return newCountObj;
+            };
+            
+            return countObj;
+          },
+          // Support for chained count method
+          // Removed recursive call that was causing stack overflow
+          doc: (id: string) => ({
+            get: async () => {
+              const doc = collectionData.find(item => item._id === id || item.id === id);
+              return {
+                exists: !!doc,
+                data: () => doc || null,
+                id: id
+              };
+            },
+            set: async (data: any) => {},
+            update: async (data: any) => {},
+            delete: async () => {}
+          }),
+          add: async (data: any) => ({ id: 'mock-id-' + Date.now() })
+        };
       }
-    } catch (fallbackError) {
-      console.error('Fallback database connection error:', fallbackError);
-      throw error; // Throw the original error
-    }
-  }
+    },
+    client: { close: () => {} },
+    // For code that checks the database type
+    type: 'mock'
+  };
 }
 
-/**
- * Find documents in a collection
- * @param collectionName Collection name
- * @param query Query object or conditions
- * @param limit Maximum number of documents to return
- */
-export async function findDocuments(collectionName: string, query: any = {}, limit?: number) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB query
-    const collection = db.collection(collectionName);
-    const cursor = collection.find(query);
-    
-    if (limit) {
-      cursor.limit(limit);
-    }
-    
-    return await cursor.toArray();
-  } else {
-    // Firestore query
-    const queries = Object.entries(query).map(([field, value]) => ({
-      field,
-      operator: '==' as WhereFilterOp,
-      value
-    }));
-    
-    return await firestoreDB.queryDocuments(collectionName, queries, limit);
-  }
-}
-
-/**
- * Find a single document in a collection
- * @param collectionName Collection name
- * @param query Query object or conditions
- */
-export async function findOneDocument(collectionName: string, query: any = {}) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB query
-    const collection = db.collection(collectionName);
-    return await collection.findOne(query);
-  } else {
-    // Firestore query
-    const queries = Object.entries(query).map(([field, value]) => ({
-      field,
-      operator: '==' as WhereFilterOp,
-      value
-    }));
-    
-    const results = await firestoreDB.queryDocuments(collectionName, queries, 1);
-    return results[0] || null;
-  }
-}
-
-/**
- * Insert a document into a collection
- * @param collectionName Collection name
- * @param document Document to insert
- */
-export async function insertDocument(collectionName: string, document: any) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB insert
-    const collection = db.collection(collectionName);
-    const result = await collection.insertOne(document);
-    return { ...document, _id: result.insertedId };
-  } else {
-    // Firestore insert
-    return await firestoreDB.addDocument(collectionName, document);
-  }
-}
-
-/**
- * Update a document in a collection
- * @param collectionName Collection name
- * @param query Query to find the document
- * @param update Update operations
- */
-export async function updateDocument(collectionName: string, query: any, update: any) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB update
-    const collection = db.collection(collectionName);
-    return await collection.updateOne(query, { $set: update });
-  } else {
-    // Firestore update
-    // First find the document
-    const queries = Object.entries(query).map(([field, value]) => ({
-      field,
-      operator: '==' as WhereFilterOp,
-      value
-    }));
-    
-    const results = await firestoreDB.queryDocuments(collectionName, queries, 1);
-    
-    if (results.length === 0) {
-      throw new Error('Document not found');
-    }
-    
-    // Non-null assertion since we've checked results.length > 0
-    return await firestoreDB.updateDocument(collectionName, results[0]!.id, update);
-  }
-}
-
-/**
- * Delete a document from a collection
- * @param collectionName Collection name
- * @param query Query to find the document
- */
-export async function deleteDocument(collectionName: string, query: any) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB delete
-    const collection = db.collection(collectionName);
-    return await collection.deleteOne(query);
-  } else {
-    // Firestore delete
-    // First find the document
-    const queries = Object.entries(query).map(([field, value]) => ({
-      field,
-      operator: '==' as WhereFilterOp,
-      value
-    }));
-    
-    const results = await firestoreDB.queryDocuments(collectionName, queries, 1);
-    
-    if (results.length === 0) {
-      throw new Error('Document not found');
-    }
-    
-    // Non-null assertion since we've checked results.length > 0
-    return await firestoreDB.deleteDocument(collectionName, results[0]!.id);
-  }
-}
-
-/**
- * Count documents in a collection
- * @param collectionName Collection name
- * @param query Query object or conditions
- */
-export async function countDocuments(collectionName: string, query: any = {}) {
-  const { db, type } = await connectToDatabase(collectionName);
-  
-  if (type === 'mongodb') {
-    // MongoDB count
-    const collection = db.collection(collectionName);
-    return await collection.countDocuments(query);
-  } else {
-    // Firestore count (no direct count method, so we need to fetch and count)
-    const queries = Object.entries(query).map(([field, value]) => ({
-      field,
-      operator: '==' as WhereFilterOp,
-      value
-    }));
-    
-    const results = await firestoreDB.queryDocuments(collectionName, queries);
-    return results.length;
-  }
+export function setupTTLIndex() {
+  console.log('Mock TTL index setup (no-op)');
+  return Promise.resolve();
 }

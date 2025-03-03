@@ -1,0 +1,413 @@
+/**
+ * Script to generate an updated list of cities for the mock data
+ * 
+ * This script generates a list of 286 cities for the mock data in the format
+ * required by the mock-cities-output.js file, using the exact city slugs provided.
+ * 
+ * Usage:
+ * node src/scripts/generate-updated-cities.js > src/lib/mock-cities-output.js
+ */
+
+// List of city slugs from user's input
+const citySlugs = [
+  "riyadh",
+  "jeddah",
+  "makkah",
+  "madinah",
+  "dammam",
+  "taif",
+  "khobar",
+  "tabuk",
+  "buraidah",
+  "hofuf",
+  "hafar-al-batin",
+  "hail",
+  "jubail",
+  "najran",
+  "yanbu",
+  "sakaka",
+  "jazan",
+  "arar",
+  "qatif",
+  "al-baha",
+  "wadi-aldawasir",
+  "qunfudhah",
+  "khamis-mushait",
+  "abha",
+  "kharj",
+  "unaizah",
+  "zulfi",
+  "bisha",
+  "saihat",
+  "rass",
+  "qurayyat",
+  "ahsa",
+  "majmaah",
+  "dawadmi",
+  "shaqra",
+  "rabigh",
+  "sabya",
+  "laith",
+  "baljurashi",
+  "wajh",
+  "turaif",
+  "khurmah",
+  "aflaj",
+  "rafha",
+  "shanan",
+  "diriyah",
+  "tarut",
+  "duba",
+  "buqayq",
+  "umluj",
+  "dhahran",
+  "sharurah",
+  "samtah",
+  "muzahmiyah",
+  "jumum",
+  "ranyah",
+  "badayea",
+  "tayma",
+  "nuairiyah",
+  "dumat-aljandal",
+  "midhnab",
+  "bukayriyah",
+  "ras-tanura",
+  "uyun",
+  "majardah",
+  "bish",
+  "thadiq",
+  "hanakiyah",
+  "ula",
+  "turbah",
+  "dharmaa",
+  "asyah",
+  "tuwal",
+  "mahayil-asir",
+  "qaisumah",
+  "hawtat-bani-tamim",
+  "aidabi",
+  "rijal-almaa",
+  "shamli",
+  "haql",
+  "qawz",
+  "namas",
+  "riyadh-alkhabra",
+  "badaa",
+  "thuwal",
+  "hariq",
+  "dilam",
+  "jamsh",
+  "saleel",
+  "tathlith",
+  "aridah",
+  "ahad-rufaidah",
+  "dhahran-aljanoub",
+  "bariq",
+  "khaybar",
+  "mandaq",
+  "makhwah",
+  "qahmah",
+  "maysan",
+  "billasmar",
+  "billahmar",
+  "kharkhir",
+  "tanumah",
+  "qilwah",
+  "miqua",
+  "afif",
+  "quwaiyah",
+  "marat",
+  "artawiyah",
+  "ghazalah",
+  "hait",
+  "sulaimi",
+  "hajrah",
+  "malqa",
+  "habuna",
+  "yadamah",
+  "king-abdullah-economic-city",
+  "red-sector",
+  "dakhnah",
+  "thuriban",
+  "aqiq",
+  "safwa",
+  "jubail-industrial",
+  "yanbu-industrial",
+  "rabigh-industrial",
+  "waalan",
+  "fuwailiq",
+  "ammar",
+  "qurain",
+  "shaqiq",
+  "maddah",
+  "hamdah",
+  "farshah",
+  "bark",
+  "muwayh",
+  "ashirah",
+  "khadra",
+  "hasah",
+  "faid",
+  "thamamah",
+  "uyaynah",
+  "jubailah",
+  "umm-aldom",
+  "tharmdaa",
+  "hareedah",
+  "taibah",
+  "uqlah",
+  "qahab",
+  "munaizilah",
+  "awamiyah",
+  "jish",
+  "hallat-muhish",
+  "tubi",
+  "jaradiyah",
+  "ain-dar",
+  "abu-hadriyah",
+  "safaniyah",
+  "tanajib",
+  "munifah",
+  "rais",
+  "bir",
+  "ardah",
+  "hadithiyah",
+  "shafa",
+  "hada",
+  "sharai",
+  "bahrah",
+  "dhahban",
+  "masturah",
+  "barabigh",
+  "kamil",
+  "kharma",
+  "asfan",
+  "khulais",
+  "badr",
+  "fraish",
+  "ais",
+  "mahd",
+  "ashash",
+  "salsalah",
+  "farasan",
+  "rayth",
+  "dair",
+  "harth",
+  "damad",
+  "darb",
+  "shuqairi",
+  "muzaylif",
+  "haqw",
+  "fatihah",
+  "athwan",
+  "bahr",
+  "sawdah",
+  "shuaibah",
+  "mudrikah",
+  "zaimah",
+  "hajr",
+  "batha",
+  "rawdat-sudair",
+  "tumair",
+  "harmah",
+  "attar",
+  "jalajil",
+  "naffi",
+  "sajir",
+  "shuara",
+  "junainah",
+  "halban",
+  "qusaib",
+  "arqah",
+  "rimah",
+  "huraymila",
+  "hulwah",
+  "qaiyah",
+  "hayyaniyah",
+  "sumaira",
+  "rawdah",
+  "bajadiyah",
+  "dughmiyah",
+  "rawdat-alkhifs",
+  "malham",
+  "mushrifah",
+  "jallah",
+  "muazzam",
+  "umq",
+  "qarain",
+  "faidah",
+  "haisiyah",
+  "khabra",
+  "shamasiyah",
+  "uyun-aljawa",
+  "rabiiyah",
+  "hilaliyah",
+  "basr",
+  "nabhaniyah",
+  "khushaibi",
+  "shihiyah",
+  "suraif",
+  "qubbah",
+  "dulaimiyah",
+  "fawwarah",
+  "quwwarah",
+  "naqrah",
+  "qusaiba",
+  "khashah",
+  "jarbuiyah",
+  "ruqaita",
+  "qura-alulya",
+  "qura-alsufla",
+  "shubah",
+  "makhram",
+  "mulaijah",
+  "farhah",
+  "duthainiyah",
+  "muraidisiyah",
+  "buaithah",
+  "tarfiyah",
+  "sahaf",
+  "ubailah",
+  "hammadah",
+  "haid",
+  "mulaida",
+  "faisaliyah",
+  "uqaishiyah",
+  "jirdhawiyah",
+  "buraikiyah",
+  "sulbiyah",
+  "kharaniq",
+  "mahwa",
+  "qura",
+  "bani-sar",
+  "safa",
+  "wadi-bin-hashbal",
+  "faraa",
+  "sharq",
+  "ghamid-alzinnad",
+  "zulm",
+  "abu-arish"
+];
+
+// Map of English slugs to Arabic names (for the major cities we know)
+const knownArabicNames = {
+  'riyadh': 'الرياض',
+  'jeddah': 'جدة',
+  'makkah': 'مكة المكرمة',
+  'madinah': 'المدينة المنورة',
+  'dammam': 'الدمام',
+  'taif': 'الطائف',
+  'khobar': 'الخبر',
+  'tabuk': 'تبوك',
+  'buraidah': 'بريدة',
+  'hofuf': 'الهفوف',
+  'al-baha': 'الباحة',
+  'jazan': 'جازان',
+  'abha': 'أبها',
+  'hail': 'حائل',
+  'najran': 'نجران',
+  'jubail': 'الجبيل',
+  'yanbu': 'ينبع',
+  'sakaka': 'سكاكا',
+  'arar': 'عرعر',
+  'qatif': 'القطيف',
+  'khamis-mushait': 'خميس مشيط',
+  'hafar-al-batin': 'حفر الباطن',
+  'unaizah': 'عنيزة',
+  'zulfi': 'الزلفي',
+  'bisha': 'بيشة',
+  'kharj': 'الخرج',
+  'qunfudhah': 'القنفذة',
+  'wadi-aldawasir': 'وادي الدواسر',
+  'afif': 'عفيف',
+  'abu-arish': 'أبو عريش'
+};
+
+// Regions in Saudi Arabia
+const regions = [
+  'الوسطى',
+  'الغربية',
+  'الشرقية',
+  'الشمالية',
+  'الجنوبية',
+  'القصيم',
+  'عسير',
+  'حائل',
+  'جازان',
+  'نجران',
+  'الباحة',
+  'الجوف',
+  'تبوك'
+];
+
+// Function to convert slug to Arabic name
+function slugToArabicName(slug) {
+  // If we have a known Arabic name, use it
+  if (knownArabicNames[slug]) {
+    return knownArabicNames[slug];
+  }
+  
+  // Otherwise, generate an Arabic name based on the slug
+  // Convert hyphen to space and capitalize first letter of each word
+  const words = slug.split('-');
+  const capitalizedWords = words.map(word => word.charAt(0).toUpperCase() + word.slice(1));
+  const englishName = capitalizedWords.join(' ');
+  
+  // For simplicity, we'll just use the English name with Arabic prefix
+  return `مدينة ${englishName}`;
+}
+
+// Function to convert slug to English name
+function slugToEnglishName(slug) {
+  // Convert hyphen to space and capitalize first letter of each word
+  const words = slug.split('-');
+  const capitalizedWords = words.map(word => word.charAt(0).toUpperCase() + word.slice(1));
+  return capitalizedWords.join(' ');
+}
+
+// Generate cities array
+const cities = citySlugs.map((slug, index) => {
+  // Generate random coordinates within Saudi Arabia
+  const lat = 18 + Math.random() * 14; // Between 18 and 32
+  const lng = 36 + Math.random() * 20; // Between 36 and 56
+  
+  // Generate random population between 10,000 and 500,000
+  const population = Math.floor(10000 + Math.random() * 490000);
+  
+  // Select a random region
+  const region = regions[Math.floor(Math.random() * regions.length)];
+  
+  return {
+    _id: (index + 1).toString(),
+    arabicName: slugToArabicName(slug),
+    englishName: slugToEnglishName(slug),
+    englishSlug: slug,
+    region,
+    population,
+    coordinates: {
+      lat,
+      lng
+    }
+  };
+});
+
+// Output the cities as a JavaScript array
+console.log('// Mock cities data (286 cities)');
+console.log('export const mockCities = [');
+cities.forEach((city, index) => {
+  const comma = index < cities.length - 1 ? ',' : '';
+  console.log(`  {
+    _id: '${city._id}',
+    arabicName: '${city.arabicName}',
+    englishName: '${city.englishName}',
+    englishSlug: '${city.englishSlug}',
+    region: '${city.region}',
+    population: ${city.population},
+    coordinates: {
+      lat: ${city.coordinates.lat.toFixed(4)},
+      lng: ${city.coordinates.lng.toFixed(4)}
+    }
+  }${comma}`);
+});
+console.log('];');

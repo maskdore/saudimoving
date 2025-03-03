@@ -1,8 +1,7 @@
 import NextAuth, { NextAuthOptions } from 'next-auth';
 import GoogleProvider from 'next-auth/providers/google';
-import { connectToDatabase } from '@/lib/db/database';
 import { User } from '@/models/User';
-import { ObjectId } from 'mongodb';
+// Removed MongoDB imports and using mock functionality instead
 
 // Generate static params for NextAuth route
 export function generateStaticParams() {
@@ -65,43 +64,8 @@ export const authOptions: NextAuthOptions = {
     async signIn({ user, account, profile }) {
       if (account?.provider === 'google') {
         try {
-          const { db } = await connectToDatabase('users');
-          const usersCollection = db.collection('users');
-          
-          // Check if user exists
-          const existingUser = await usersCollection.findOne({ 
-            google_id: profile?.sub || user.id 
-          });
-          
-          if (existingUser) {
-            // Update user information if needed
-            await usersCollection.updateOne(
-              { google_id: profile?.sub || user.id },
-              { 
-                $set: { 
-                  name: user.name,
-                  email: user.email,
-                  image: user.image || undefined,
-                  updatedAt: new Date()
-                } 
-              }
-            );
-          } else {
-            // Create new user
-            const newUser: User = {
-              google_id: profile?.sub || user.id || '',
-              name: user.name || '',
-              email: user.email || '',
-              image: user.image || undefined,
-              role: 'user',
-              is_verified: false,
-              createdAt: new Date(),
-              updatedAt: new Date()
-            };
-            
-            await usersCollection.insertOne(newUser);
-          }
-          
+          // Mock user authentication - always return success
+          console.log('Mock sign in for user:', user.email);
           return true;
         } catch (error) {
           console.error('Error during sign in:', error);
@@ -114,18 +78,14 @@ export const authOptions: NextAuthOptions = {
     async jwt({ token, user, account, profile }) {
       if (user) {
         try {
-          const { db } = await connectToDatabase('users');
-          const usersCollection = db.collection('users');
+          // Mock user data for JWT
+          token.id = user.id || 'mock-user-id';
+          token.role = 'user'; // Default role
+          token.company_id = undefined;
           
-          // Get user from database
-          const dbUser = await usersCollection.findOne({ 
-            google_id: profile?.sub || user.id 
-          });
-          
-          if (dbUser) {
-            token.id = dbUser._id.toString();
-            token.role = dbUser.role;
-            token.company_id = dbUser.company_id ? dbUser.company_id.toString() : undefined;
+          // For testing admin access, you can use a specific email
+          if (user.email === 'admin@example.com') {
+            token.role = 'admin';
           }
         } catch (error) {
           console.error('Error getting user data for JWT:', error);

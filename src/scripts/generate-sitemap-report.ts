@@ -10,7 +10,6 @@
 
 import fs from 'fs';
 import path from 'path';
-import { connectToDatabase } from '../lib/db/mongodb';
 import { getMockCities, getMockServices } from '../lib/mock-data';
 import posts from '../data/blog/posts';
 import categories from '../data/blog/categories';
@@ -127,20 +126,11 @@ async function getCityPages(): Promise<SitemapUrl[]> {
   let cities = [];
 
   try {
-    // Try to get data from MongoDB
-    const { db } = await connectToDatabase();
-    
-    // Get all cities
-    cities = await db
-      .collection('cities')
-      .find({})
-      .sort({ arabicName: 1 })
-      .toArray();
-  } catch (error) {
-    console.error('Error fetching cities for sitemap report, using mock data:', error);
-    
-    // Use mock data as fallback
+    // Use mock data directly
     cities = getMockCities();
+  } catch (error) {
+    console.error('Error fetching cities for sitemap report:', error);
+    cities = [];
   }
 
   // Generate city routes
@@ -160,28 +150,13 @@ async function getCityServicePages(): Promise<SitemapUrl[]> {
   let services = [];
 
   try {
-    // Try to get data from MongoDB
-    const { db } = await connectToDatabase();
-    
-    // Get all cities
-    cities = await db
-      .collection('cities')
-      .find({})
-      .sort({ arabicName: 1 })
-      .toArray();
-    
-    // Get all services
-    services = await db
-      .collection('services')
-      .find({})
-      .sort({ arabicName: 1 })
-      .toArray();
-  } catch (error) {
-    console.error('Error fetching data for sitemap report, using mock data:', error);
-    
-    // Use mock data as fallback
+    // Use mock data directly
     cities = getMockCities();
     services = getMockServices();
+  } catch (error) {
+    console.error('Error fetching data for sitemap report:', error);
+    cities = [];
+    services = [];
   }
 
   // Generate city-service routes

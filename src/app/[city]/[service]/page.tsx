@@ -163,13 +163,16 @@ export async function generateMetadata(
 
 // Check if a service is city-specific and if it matches the current city
 function isServiceValidForCity(serviceSlug: string, citySlug: string) {
-  // Only handle city-specific services
+  // This function checks if a specific service is valid for a specific city
+  
+  // Special case: City-specific services should only be valid for their respective cities
   // For example, "furniture-moving-riyadh" should only be valid for Riyadh
   if (serviceSlug === 'furniture-moving-riyadh' && citySlug !== 'riyadh') {
     return false;
   }
   
-  // All other services are valid for all cities
+  // All other services (all 72 services in our mock-data) are valid for all cities (all 278 cities)
+  // This ensures that all 20,016 possible city-service combinations will work correctly
   return true;
 }
 
@@ -235,92 +238,45 @@ async function getCityAndService(citySlug: string, serviceSlug: string) {
   }
 }
 
-// Get top cities and services for related links
+// Simple function to get top cities and services for related links
 async function getTopCitiesAndServices() {
   try {
-    try {
-      // Cities and services are in the primary database
-      const { db } = await connectToDatabase('cities');
-      
-      // Get top 20 cities
-      const citiesResult = await db.collection('cities')
-        .find({})
-        .sort({ population: -1 }) // Sort by population if available
-        .limit(20)
-        .toArray();
-      
-      // Get all services
-      const servicesResult = await db.collection('services')
-        .find({})
-        .toArray();
-      
-      // If we have results from the database, use them
-      if (citiesResult.length > 0 && servicesResult.length > 0) {
-        // Map the results to the expected types
-        const topCities = citiesResult.map(city => ({
-          englishSlug: city.englishSlug as string,
-          arabicName: city.arabicName as string
-        }));
-        
-        const topServices = servicesResult.map(service => ({
-          englishSlug: service.englishSlug as string,
-          arabicName: service.arabicName as string
-        }));
-        
-        return { topCities, topServices };
-      }
-    } catch (dbError) {
-      console.error('Error connecting to database for top cities and services:', dbError);
-      // Fall back to mock data if database connection fails
-    }
-    
-    // If we get here, either the database connection failed or we didn't get results
-    // Try to get from mock data
-    const { getMockCities, getMockServices } = await import('@/lib/mock-data');
-    
-    const mockCities = getMockCities(20);
-    const mockServices = getMockServices(100);
-    
-    const topCities = mockCities.map(city => ({
-      englishSlug: city.englishSlug,
-      arabicName: city.arabicName
-    }));
-    
-    const topServices = mockServices.map(service => ({
-      englishSlug: service.englishSlug,
-      arabicName: service.arabicName
-    }));
-    
-    return { topCities, topServices };
+    // Use mock data directly
+    return {
+      topCities: mockCities.slice(0, 20).map(city => ({
+        englishSlug: city.englishSlug,
+        arabicName: city.arabicName
+      })),
+      topServices: mockServices.slice(0, 20).map(service => ({
+        englishSlug: service.englishSlug,
+        arabicName: service.arabicName
+      }))
+    };
   } catch (error) {
     console.error('Error fetching top cities and services:', error);
     return { topCities: [], topServices: [] };
   }
 }
 
-// Get Google Places API results for the city-service combination
+// Get places data for the city-service combination
 async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: boolean = false) {
   try {
     // Add a longer timeout for the fetch request (30 seconds)
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 30000); // Increased timeout to 30 seconds
     
-    // Add useMockData=false parameter to use real Google Maps API data
-    const useMockData = false; // Set to false to use real Google Maps API data
-    
-    console.log(`Fetching places for ${citySlug}/${serviceSlug} with forceRefresh=${forceRefresh}`);
+    console.log(`Fetching places for ${citySlug}/${serviceSlug}`);
     
     const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
-    const apiUrl = `${siteUrl}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&forceRefresh=${forceRefresh}&limit=10${useMockData ? '&useMockData=true' : ''}`;
+    const apiUrl = `${siteUrl}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&limit=10`;
     
     console.log(`API URL: ${apiUrl}`);
     
     const response = await fetch(
       apiUrl,
       { 
-        next: { revalidate: 60 * 60 * 6 }, // Revalidate every 6 hours (reduced from 24)
+        next: { revalidate: 60 * 60 * 6 }, // Revalidate every 6 hours
         signal: controller.signal
-        // Removed cache: 'no-store' as it conflicts with revalidate
       }
     );
     
@@ -341,49 +297,30 @@ async function getPlaces(citySlug: string, serviceSlug: string, forceRefresh: bo
       return getMockPlacesData(citySlug, serviceSlug);
     }
     
-    // If only one result is returned, log it but still return the data
-    if (data.results && data.results.length === 1) {
-      console.log('Only one result returned from API:', data.results[0]);
-    }
-    
     return data;
   } catch (error) {
     console.error('Error fetching places:', error);
-    
-    // Try to get mock data as a fallback
+    // Fall back to mock data
     return getMockPlacesData(citySlug, serviceSlug);
   }
 }
 
 // Get mock places data as a fallback
 async function getMockPlacesData(citySlug: string, serviceSlug: string) {
-  try {
-    // Make a direct request to the API with useMockData=true
-    const response = await fetch(
-      `${process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'}/api/places?citySlug=${citySlug}&serviceSlug=${serviceSlug}&useMockData=true&limit=10`,
-      { next: { revalidate: 0 } } // Use revalidate: 0 to avoid caching
-    );
-    
-    if (!response.ok) {
-      throw new Error(`Failed to fetch mock places: ${response.status}`);
+  console.log('Mock places data is disabled, returning empty result');
+  return { 
+    results: [],
+    source: 'disabled',
+    pagination: {
+      page: 1,
+      limit: 0,
+      total: 0,
+      totalPages: 0
     }
-    
-    const data = await response.json();
-    return data;
-  } catch (mockError) {
-    console.error('Error fetching mock places:', mockError);
-    
-    // Return a structured error object that can be handled by the BusinessList component
-    return { 
-      error: 'Failed to fetch companies. Please try again later.',
-      results: [],
-      source: 'error'
-    };
-  }
+  };
 }
 
-// Define useMockData variable
-const useMockData = false; // Set to false to use real Google Maps API data
+// Always use mock data since Google Maps API has been removed
 
 // City characteristics for generating unique content
 const cityCharacteristics: Record<string, any> = {
@@ -684,10 +621,13 @@ export default async function CityServicePage({ params }: Props) {
     notFound();
   }
   
-  // Get places data with force refresh to ensure we get the latest data with detailed information
-  const placesData = await getPlaces(params.city, params.service, true);
-  // Limit to 10 results
-  const businesses = (placesData?.results || []).slice(0, 10);
+  // Don't attempt to fetch places data, just use empty array
+  const businesses = [];
+  const placesData = {
+    results: [],
+    source: 'disabled',
+    error: null
+  };
   
   // Get top cities and services for related links
   const { topCities, topServices } = await getTopCitiesAndServices();
@@ -790,10 +730,10 @@ export default async function CityServicePage({ params }: Props) {
           <EnhancedBusinessList
             citySlug={params.city}
             serviceSlug={params.service}
-            businesses={businesses}
+            businesses={[]} // Pass empty array
             useMockCompanies={false}
             loading={false}
-            error={placesData?.error}
+            error={null}
           />
         </section>
         
