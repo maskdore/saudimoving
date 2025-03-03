@@ -4,6 +4,12 @@ import { fetchCompaniesData, randomizeCompaniesByCity } from '@/lib/google-sheet
 // Set cache control for revalidation (15 minutes)
 export const revalidate = 900;
 
+// Helper function to normalize city name for query parameter
+function normalizeCityParam(cityName: string | null): string | null {
+  if (!cityName) return null;
+  return cityName.toLowerCase().trim();
+}
+
 export async function GET(request: Request) {
   try {
     // Get data from Google Sheets
@@ -11,7 +17,7 @@ export async function GET(request: Request) {
     
     // Get city parameter from query string
     const { searchParams } = new URL(request.url);
-    const city = searchParams.get('city');
+    const cityParam = normalizeCityParam(searchParams.get('city'));
     
     // Randomize companies for each city
     const randomizedCompaniesByCity = randomizeCompaniesByCity(data.companiesByCity);
@@ -23,15 +29,30 @@ export async function GET(request: Request) {
     };
     
     // If city is provided, return only data for that city
-    if (city) {
-      const cityData = result.companiesByCity[city] || [];
-      const cityStat = result.statistics[city] || {};
+    if (cityParam) {
+      // Find the matching city key (case insensitive)
+      const cityKey = Object.keys(result.companiesByCity).find(
+        key => key.toLowerCase() === cityParam
+      );
       
-      return NextResponse.json({
-        city,
-        companies: cityData,
-        statistics: cityStat
-      });
+      if (cityKey) {
+        const cityData = result.companiesByCity[cityKey] || [];
+        const cityStat = result.statistics[cityKey] || {};
+        
+        return NextResponse.json({
+          city: cityKey,
+          companies: cityData,
+          statistics: cityStat
+        });
+      } else {
+        // City not found, return empty data
+        console.log(`City not found: ${cityParam}. Available cities: ${Object.keys(result.companiesByCity).join(', ')}`);
+        return NextResponse.json({
+          city: cityParam,
+          companies: [],
+          statistics: {}
+        });
+      }
     }
     
     return NextResponse.json(result);
