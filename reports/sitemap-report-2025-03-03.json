@@ -1,0 +1,190 @@
+{
+  "generatedAt": "2025-03-03T00:39:25.171Z",
+  "summary": {
+    "totalUrls": 20182,
+    "staticPages": 12,
+    "cityPages": 287,
+    "cityServicePages": 19803,
+    "blogPages": 75,
+    "apiPages": 5,
+    "otherPages": 0
+  },
+  "urlsByPriority": {
+    "1": 1,
+    "0.8": 300,
+    "0.9": 2,
+    "0.7": 19856,
+    "0.6": 18,
+    "0.5": 4,
+    "0.4": 1
+  },
+  "urlsByChangeFrequency": {
+    "daily": 3,
+    "monthly": 71,
+    "weekly": 20105,
+    "yearly": 2,
+    "hourly": 1
+  },
+  "sampleUrls": {
+    "staticPages": [
+      {
+        "url": "https://saudimoving.com",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "daily",
+        "priority": 1
+      },
+      {
+        "url": "https://saudimoving.com/about",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "monthly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/services",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.9
+      },
+      {
+        "url": "https://saudimoving.com/cities",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.9
+      },
+      {
+        "url": "https://saudimoving.com/calculator",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "monthly",
+        "priority": 0.7
+      }
+    ],
+    "cityPages": [
+      {
+        "url": "https://saudimoving.com/riyadh",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/jeddah",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/makkah",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/dammam",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/khobar",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.8
+      }
+    ],
+    "cityServicePages": [
+      {
+        "url": "https://saudimoving.com/riyadh/furniture-moving",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/riyadh/furniture-moving-company",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/riyadh/furniture-storage",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/riyadh/furniture-packaging",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/riyadh/service-5",
+        "lastModified": "2025-03-03T00:39:25.157Z",
+        "changeFrequency": "weekly",
+        "priority": 0.7
+      }
+    ],
+    "blogPages": [
+      {
+        "url": "https://saudimoving.com/blog/moving-tips",
+        "lastModified": "2023-01-01T00:00:00.000Z",
+        "changeFrequency": "monthly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/blog/furniture-care",
+        "lastModified": "2023-02-01T00:00:00.000Z",
+        "changeFrequency": "monthly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/blog/packing-guide",
+        "lastModified": "2023-03-01T00:00:00.000Z",
+        "changeFrequency": "monthly",
+        "priority": 0.8
+      },
+      {
+        "url": "https://saudimoving.com/blog/blog-post-4",
+        "lastModified": "2023-04-01T00:00:00.000Z",
+        "changeFrequency": "monthly",
+        "priority": 0.7
+      },
+      {
+        "url": "https://saudimoving.com/blog/blog-post-5",
+        "lastModified": "2023-05-01T00:00:00.000Z",
+        "changeFrequency": "monthly",
+        "priority": 0.7
+      }
+    ],
+    "apiPages": [
+      {
+        "url": "https://saudimoving.com/api/cities",
+        "lastModified": "2025-03-03T00:39:25.165Z",
+        "changeFrequency": "weekly",
+        "priority": 0.5
+      },
+      {
+        "url": "https://saudimoving.com/api/services",
+        "lastModified": "2025-03-03T00:39:25.165Z",
+        "changeFrequency": "weekly",
+        "priority": 0.5
+      },
+      {
+        "url": "https://saudimoving.com/api/places",
+        "lastModified": "2025-03-03T00:39:25.165Z",
+        "changeFrequency": "daily",
+        "priority": 0.6
+      },
+      {
+        "url": "https://saudimoving.com/api/reviews",
+        "lastModified": "2025-03-03T00:39:25.165Z",
+        "changeFrequency": "daily",
+        "priority": 0.6
+      },
+      {
+        "url": "https://saudimoving.com/api/auth/session",
+        "lastModified": "2025-03-03T00:39:25.165Z",
+        "changeFrequency": "hourly",
+        "priority": 0.4
+      }
+    ]
+  }
+}

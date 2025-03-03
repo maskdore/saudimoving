@@ -1,77 +1,55 @@
 import { MetadataRoute } from 'next';
-import { connectToDatabase } from '@/lib/db/mongodb';
 import { getMockCities, getMockServices } from '@/lib/mock-data';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://saudimoving.com'; // Replace with your actual domain
+  const currentDate = new Date();
 
-  // Get all cities and services
-  let cities = [];
-  let services = [];
-
-  try {
-    // Try to get data from MongoDB
-    const { db } = await connectToDatabase();
-    
-    // Get all cities
-    cities = await db
-      .collection('cities')
-      .find({})
-      .sort({ arabicName: 1 })
-      .toArray();
-    
-    // Get all services
-    services = await db
-      .collection('services')
-      .find({})
-      .sort({ arabicName: 1 })
-      .toArray();
-  } catch (error) {
-    console.error('Error fetching data for sitemap, using mock data:', error);
-    
-    // Use mock data as fallback
-    cities = getMockCities();
-    services = getMockServices();
-  }
-
-  // Generate city-service routes - part 5 of 20
-  const cityServiceRoutes = [];
-  const totalCombinations = cities.length * services.length;
-  const combinationsPerFile = Math.ceil(totalCombinations / 20);
-  const startIndex = 4 * combinationsPerFile;
-  const endIndex = 5 * combinationsPerFile;
-  let count = 0;
-  let included = 0;
+  // Get all cities and services from mock data
+  const cities = getMockCities();
+  const services = getMockServices();
   
-  // Loop through all combinations
+  // Calculate total combinations and how many per file
+  const totalCombinations = cities.length * services.length;
+  const combinationsPerFile = 1000;
+  const totalFiles = Math.ceil(totalCombinations / combinationsPerFile);
+  
+  console.log(`Generating sitemap-city-services-5 with total combinations: ${totalCombinations}, files needed: ${totalFiles}`);
+
+  // Generate city-service combinations for this file (first 1000)
+  // For the first file (index 1), we get combinations 0 to 999
+  const startIndex = 4000;
+  const endIndex = Math.min(startIndex + combinationsPerFile, totalCombinations);
+  
+  const cityServiceRoutes = [];
+  let combinationIndex = 0;
+  
+  // Generate all combinations in a specific range
   for (const city of cities) {
     for (const service of services) {
       // Only include combinations in the current range
-      if (count >= startIndex && count < endIndex) {
+      if (combinationIndex >= startIndex && combinationIndex < endIndex) {
         cityServiceRoutes.push({
           url: `${baseUrl}/${city.englishSlug}/${service.englishSlug}`,
-          lastModified: new Date(),
+          lastModified: currentDate,
           changeFrequency: 'weekly' as const,
           priority: 0.7,
         });
-        included++;
       }
       
-      count++;
+      combinationIndex++;
       
-      // Stop once we've reached the end index
-      if (count >= endIndex) {
+      // Stop once we've reached the end index for this file
+      if (combinationIndex >= endIndex) {
         break;
       }
     }
     
-    // If we've already reached the end index, break out of the outer loop too
-    if (count >= endIndex) {
+    // Also stop the outer loop if we've reached the end index
+    if (combinationIndex >= endIndex) {
       break;
     }
   }
 
-  console.log(`Sitemap city-services-5: Included ${included} combinations out of ${totalCombinations} total`);
-  
   return cityServiceRoutes;
-}
+} 
