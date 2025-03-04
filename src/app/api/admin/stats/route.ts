@@ -32,16 +32,26 @@ export async function GET(req: NextRequest) {
     if (type === 'mongodb') {
       // MongoDB implementation
       
-      // Users statistics
-      const totalUsers = await db.collection('users').countDocuments();
-      const verifiedUsers = await db.collection('users').countDocuments({ emailVerified: { $ne: null } });
-      const companyUsers = await db.collection('users').countDocuments({ role: 'company' });
+      // Safely execute countDocuments with error handling
+      async function safeCount(collection, query = {}) {
+        try {
+          return await db.collection(collection).countDocuments(query);
+        } catch (error) {
+          console.error(`Error counting ${collection}:`, error);
+          return 0;
+        }
+      }
       
-      // Reviews statistics
-      const totalReviews = await db.collection('reviews').countDocuments();
-      const pendingReviews = await db.collection('reviews').countDocuments({ status: 'pending' });
-      const approvedReviews = await db.collection('reviews').countDocuments({ status: 'approved' });
-      const rejectedReviews = await db.collection('reviews').countDocuments({ status: 'rejected' });
+      // User stats
+      const totalUsers = await safeCount('users');
+      const verifiedUsers = await safeCount('users', { emailVerified: { $ne: null } });
+      const companyUsers = await safeCount('users', { role: 'company' });
+      
+      // Review stats
+      const totalReviews = await safeCount('reviews');
+      const pendingReviews = await safeCount('reviews', { status: 'pending' });
+      const approvedReviews = await safeCount('reviews', { status: 'approved' });
+      const rejectedReviews = await safeCount('reviews', { status: 'rejected' });
       
       // Calculate average rating
       const ratingAggregation = await db.collection('reviews')
@@ -53,15 +63,15 @@ export async function GET(req: NextRequest) {
       
       const avgRating = ratingAggregation.length > 0 ? ratingAggregation[0].avgRating : 0;
       
-      // Replies statistics
-      const totalReplies = await db.collection('replies').countDocuments();
-      const pendingReplies = await db.collection('replies').countDocuments({ status: 'pending' });
-      const companyReplies = await db.collection('replies').countDocuments({ is_company_reply: true });
+      // Reply stats
+      const totalReplies = await safeCount('replies');
+      const pendingReplies = await safeCount('replies', { status: 'pending' });
+      const companyReplies = await safeCount('replies', { is_company_reply: true });
       
-      // Reactions statistics
-      const totalReactions = await db.collection('reactions').countDocuments();
-      const likeReactions = await db.collection('reactions').countDocuments({ type: 'like' });
-      const dislikeReactions = await db.collection('reactions').countDocuments({ type: 'dislike' });
+      // Reaction stats
+      const totalReactions = await safeCount('reactions');
+      const likeReactions = await safeCount('reactions', { type: 'like' });
+      const dislikeReactions = await safeCount('reactions', { type: 'dislike' });
       
       return NextResponse.json({
         users: {

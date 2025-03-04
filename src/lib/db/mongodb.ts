@@ -41,6 +41,18 @@ export async function connectToDatabase() {
             return cities.find(city => city.englishSlug === query.englishSlug) || null;
           }
           return null;
+        },
+        countDocuments: async (query: any = {}) => {
+          if (name === 'cities') {
+            return getMockCities().length;
+          } else if (name === 'services') {
+            return getMockServices().length;
+          } else if (name === 'places') {
+            return Math.floor(Math.random() * 10) + 1;
+          } else if (name === 'reviews' || name === 'reactions' || name === 'replies') {
+            return Math.floor(Math.random() * 50);
+          }
+          return 0;
         }
       })
     },

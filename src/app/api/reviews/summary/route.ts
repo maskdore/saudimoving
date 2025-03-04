@@ -34,8 +34,14 @@ export async function GET(req: NextRequest) {
         filter.city_id = cityId;
       }
       
-      // Count total reviews
-      const totalReviews = await db.collection('reviews').countDocuments(filter);
+      // Count total number of reviews matching the filter
+      let totalReviews = 0;
+      try {
+        totalReviews = await db.collection('reviews').countDocuments(filter);
+      } catch (error) {
+        console.error('Error counting reviews:', error);
+        // Fallback to 0 if countDocuments fails
+      }
       
       // Calculate average rating
       let averageRating = 0;

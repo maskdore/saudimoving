@@ -1,6 +1,8 @@
-import mongoose, { Schema, Document } from 'mongoose';
-
-export interface IService extends Document {
+/**
+ * Service model interface
+ */
+export interface IService {
+  _id?: string;
   arabicName: string;
   englishSlug: string;
   description?: string;
@@ -8,24 +10,11 @@ export interface IService extends Document {
   metaDescription?: string;
   category?: string;
   icon?: string;
-  createdAt: Date;
-  updatedAt: Date;
+  createdAt?: Date;
+  updatedAt?: Date;
 }
 
-const ServiceSchema: Schema = new Schema(
-  {
-    arabicName: { type: String, required: true, index: true },
-    englishSlug: { type: String, required: true, unique: true, index: true },
-    description: { type: String },
-    metaTitle: { type: String },
-    metaDescription: { type: String },
-    category: { type: String },
-    icon: { type: String },
-  },
-  { timestamps: true }
-);
-
-// Create the model if it doesn't exist, otherwise use the existing one
-export const Service = mongoose.models.Service || mongoose.model<IService>('Service', ServiceSchema);
+// Type export without MongoDB dependency
+export const Service = {} as { [key: string]: unknown };
 
 export default Service;

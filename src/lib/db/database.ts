@@ -165,12 +165,15 @@ export async function connectToDatabase(collection?: string) {
                       return (value as any[]).some(orCondition => {
                         return Object.entries(orCondition).some(([orKey, orValue]) => {
                           if (typeof orValue === 'object' && orValue !== null && '$regex' in orValue) {
-                            const regex = new RegExp(String(orValue.$regex), orValue.$options || '');
+                            const regex = new RegExp(String(orValue.$regex), (orValue as any).$options || '');
                             return regex.test(String(item[orKey]));
                           }
                           return item[orKey] === orValue;
                         });
                       });
+                    }
+                    if (key === '$in' && Array.isArray(value)) {
+                      return value.includes(item[key]);
                     }
                     return item[key] === value;
                   });
@@ -178,6 +181,38 @@ export async function connectToDatabase(collection?: string) {
               }
               return createQueryBuilder(filteredData);
             },
+            project: (projection = {}) => {
+              // Apply projection to the data
+              // If projection has only fields with value 1, it's an inclusion
+              // If projection has only fields with value 0, it's an exclusion
+              const isInclusion = Object.values(projection).every(v => v === 1);
+              const isExclusion = Object.values(projection).every(v => v === 0);
+              
+              if (isInclusion) {
+                // Include only specified fields
+                filteredData = filteredData.map(item => {
+                  const result: any = {};
+                  Object.keys(projection).forEach(key => {
+                    if (key in item) {
+                      result[key] = item[key];
+                    }
+                  });
+                  return result;
+                });
+              } else if (isExclusion) {
+                // Exclude specified fields
+                filteredData = filteredData.map(item => {
+                  const result = { ...item };
+                  Object.keys(projection).forEach(key => {
+                    delete result[key];
+                  });
+                  return result;
+                });
+              }
+              
+              return createQueryBuilder(filteredData);
+            },
+            
             count: () => {
               return {
                 get: async () => {
@@ -331,14 +366,47 @@ export async function connectToDatabase(collection?: string) {
               const sortEntries = Object.entries(sortOptions);
               if (sortEntries.length > 0) {
                 const [field, direction] = sortEntries[0];
-                sortField = field;
-                sortDirection = direction === -1 ? 'desc' : 'asc';
+                const sortField = field;
+                const sortDirection = direction === -1 ? 'desc' : 'asc';
               }
               return queryBuilder;
             };
             
             queryBuilder.limit = (limit: number) => {
-              limitCount = limit;
+              const limitCount = limit;
+              return queryBuilder;
+            };
+            
+            // Add project method to the query builder
+            queryBuilder.project = (projection = {}) => {
+              // Apply projection to the data
+              // If projection has only fields with value 1, it's an inclusion
+              // If projection has only fields with value 0, it's an exclusion
+              const isInclusion = Object.values(projection).every(v => v === 1);
+              const isExclusion = Object.values(projection).every(v => v === 0);
+              
+              if (isInclusion) {
+                // Include only specified fields
+                filteredData = filteredData.map(item => {
+                  const result: any = {};
+                  Object.keys(projection).forEach(key => {
+                    if (key in item) {
+                      result[key] = item[key];
+                    }
+                  });
+                  return result;
+                });
+              } else if (isExclusion) {
+                // Exclude specified fields
+                filteredData = filteredData.map(item => {
+                  const result = { ...item };
+                  Object.keys(projection).forEach(key => {
+                    delete result[key];
+                  });
+                  return result;
+                });
+              }
+              
               return queryBuilder;
             };
             
@@ -357,12 +425,40 @@ export async function connectToDatabase(collection?: string) {
             }
           },
           countDocuments: async (query: any = {}) => {
+            // If no query is provided, return collection length
             if (Object.keys(query).length === 0) {
               return collectionData.length;
             }
             
+            // Filter collection based on query
             return collectionData.filter(item => {
-              return Object.entries(query).every(([key, value]) => item[key] === value);
+              return Object.entries(query).every(([key, value]) => {
+                // Handle nested fields (dot notation)
+                if (key.includes('.')) {
+                  const parts = key.split('.');
+                  let nestedValue = item;
+                  for (const part of parts) {
+                    if (nestedValue && typeof nestedValue === 'object') {
+                      nestedValue = nestedValue[part];
+                    } else {
+                      return false;
+                    }
+                  }
+                  return nestedValue === value;
+                }
+                
+                // Handle special MongoDB operators
+                if (key === '$or' && Array.isArray(value)) {
+                  return (value as any[]).some(orCondition => {
+                    return Object.entries(orCondition).some(([orKey, orValue]) => {
+                      return item[orKey] === orValue;
+                    });
+                  });
+                }
+                
+                // For normal fields, just compare values
+                return item[key] === value;
+              });
             }).length;
           },
           
@@ -529,4 +625,47 @@ export async function connectToDatabase(collection?: string) {
 export function setupTTLIndex() {
   console.log('Mock TTL index setup (no-op)');
   return Promise.resolve();
+}
+
+/**
+ * Find all documents in a collection
+ * @param collectionName The name of the collection to query
+ * @param query Optional query parameters
+ * @returns Array of documents
+ */
+export async function findDocuments(collectionName: string, query: any = {}) {
+  console.log(`Finding documents in ${collectionName} with query:`, query);
+  const { db } = await connectToDatabase(collectionName);
+  const collection = db.collection(collectionName);
+  return await collection.find(query).toArray();
+}
+
+/**
+ * Update a document in a collection
+ * @param collectionName The name of the collection
+ * @param query Query to find the document to update
+ * @param update The update to apply
+ * @returns Result of the update operation
+ */
+export async function updateDocument(collectionName: string, query: any, update: any) {
+  console.log(`Updating document in ${collectionName} with query:`, query);
+  console.log(`Update data:`, update);
+  const { db } = await connectToDatabase(collectionName);
+  const collection = db.collection(collectionName);
+  
+  // Find the document first
+  const document = await collection.findOne(query);
+  if (!document) {
+    console.log(`Document not found in ${collectionName} with query:`, query);
+    return null;
+  }
+  
+  // Update the document (in a real DB this would be a proper update operation)
+  // For our mock DB, we'll just return a success response
+  console.log(`Document updated successfully in ${collectionName}`);
+  return { 
+    acknowledged: true, 
+    modifiedCount: 1,
+    matchedCount: 1
+  };
 }

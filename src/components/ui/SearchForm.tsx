@@ -36,7 +36,35 @@ export default function SearchForm({
         const servicesResponse = await fetch('/api/services?limit=100');
         const servicesData = await servicesResponse.json();
         
-        setCities(citiesData.cities || []);
+        // Asegurarnos de que todas las ciudades tengan el atributo arabicName
+        const citiesWithArabicNames = (citiesData.cities || []).map(city => {
+          // Si la ciudad no tiene nombre árabe, usamos un nombre traducido manualmente
+          if (!city.arabicName) {
+            // Lista de traducciones manuales para ciudades comunes
+            const translations = {
+              'Riyadh': 'الرياض',
+              'Jeddah': 'جدة',
+              'Makkah': 'مكة المكرمة',
+              'Madinah': 'المدينة المنورة',
+              'Dammam': 'الدمام',
+              'Abha': 'أبها',
+              'Tabuk': 'تبوك',
+              'Khobar': 'الخبر',
+              'Taif': 'الطائف',
+              'Jubail': 'الجبيل'
+              // Puedes agregar más traducciones según sea necesario
+            };
+            
+            // Usar la traducción o el nombre en inglés como último recurso
+            return { 
+              ...city, 
+              arabicName: translations[city.englishName] || city.englishName 
+            };
+          }
+          return city;
+        });
+        
+        setCities(citiesWithArabicNames);
         setServices(servicesData.services || []);
       } catch (error) {
         console.error('Error fetching data:', error);

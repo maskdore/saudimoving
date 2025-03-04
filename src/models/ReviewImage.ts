@@ -1,8 +1,9 @@
-import { ObjectId } from 'mongodb';
-
+/**
+ * Review image model interface
+ */
 export interface ReviewImage {
-  _id?: string | ObjectId;
-  review_id: string | ObjectId;
+  _id?: string;
+  review_id: string;
   url: string;
   thumbnail_url: string;
   status: 'pending' | 'approved' | 'rejected';

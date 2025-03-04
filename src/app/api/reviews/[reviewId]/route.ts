@@ -60,14 +60,26 @@ export async function GET(
     
     // Get reply count
     const repliesCollection = db.collection('replies');
-    const replyCount = await repliesCollection.countDocuments({ review_id: reviewId });
-    
+    let replyCount = 0;
+    let reactionCount = 0;
+
+    try {
+      replyCount = await repliesCollection.countDocuments({ review_id: reviewId });
+    } catch (error) {
+      console.error(`Error counting replies for review ${reviewId}:`, error);
+    }
+
     // Get reaction count
     const reactionsCollection = db.collection('reactions');
-    const reactionCount = await reactionsCollection.countDocuments({ 
-      content_id: reviewId,
-      content_type: 'review'
-    });
+
+    try {
+      reactionCount = await reactionsCollection.countDocuments({
+        content_id: reviewId,
+        content_type: 'review'
+      });
+    } catch (error) {
+      console.error(`Error counting reactions for review ${reviewId}:`, error);
+    }
     
     // Get review images
     const reviewImagesCollection = db.collection('review_images');

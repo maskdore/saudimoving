@@ -57,10 +57,17 @@ export async function GET(
     
     // Get places count for each service in this city
     const placesCountPromises = services.map(async (service: { englishSlug: string, [key: string]: any }) => {
-      const count = await db.collection('places').countDocuments({
-        citySlug: slug,
-        serviceSlug: service.englishSlug,
-      });
+      let count = 0;
+      try {
+        count = await db.collection('places').countDocuments({
+          citySlug: slug,
+          serviceSlug: service.englishSlug,
+        });
+      } catch (error) {
+        console.error(`Error counting places for service ${service.englishSlug}:`, error);
+        // Fallback to zero if countDocuments fails
+        count = 0;
+      }
       
       return {
         ...service,

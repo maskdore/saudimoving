@@ -9,8 +9,9 @@ import FaqSection from '@/components/city-service/FaqSection';
 import RelatedLinks from '@/components/city-service/RelatedLinks';
 import SearchForm from '@/components/ui/SearchForm';
 import FreePricingForm from '@/components/ui/FreePricingForm';
+import FloatingPricingButton from '@/components/ui/FloatingPricingButton';
 import SocialShareButtons from '@/components/ui/SocialShareButtons';
-import ReviewSection from '@/components/reviews/ReviewSection';
+import RandomReviewsSection from '@/components/reviews/RandomReviewsSection';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { mockCities, mockServices } from '@/lib/mock-data';
 
@@ -726,6 +727,18 @@ export default async function CityServicePage({ params }: Props) {
             </p>
           </div>
           
+          {/* Floating Pricing Button */}
+          <FloatingPricingButton />
+          
+          <div className="bg-yellow-50 border border-yellow-200 p-4 rounded-md text-center mb-6">
+            <p className="text-yellow-800 font-bold text-lg">
+              نقدم لكم أفضل شركات نقل العفش المعتمدة في {city.arabicName} بأسعار تنافسية وخدمة ممتازة
+            </p>
+            <p className="text-yellow-700 mt-2">
+              احصل على عروض أسعار مجانية من خلال نموذج التسعير أدناه
+            </p>
+          </div>
+          
           {/* Use EnhancedBusinessList for all cities */}
           <EnhancedBusinessList
             citySlug={params.city}
@@ -841,10 +854,8 @@ export default async function CityServicePage({ params }: Props) {
         
         {/* Reviews Section */}
         <section className="py-8">
-          <ReviewSection
-            companyId={businesses[0]?.place_id || 'sample-company-id'}
-            cityId={params.city}
-            companyName={businesses[0]?.name || `شركة ${service.arabicName}`}
+          <RandomReviewsSection
+            citySlug={params.city}
             cityName={city.arabicName}
           />
         </section>

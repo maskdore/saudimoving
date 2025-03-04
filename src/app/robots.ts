@@ -7,12 +7,19 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: '*',
-        allow: '/',
+        allow: [
+          '/',
+          '/sitemap.xml',
+          '/sitemap-*.xml',
+        ],
         disallow: [
           '/api/', 
           '/admin/',
           '/*?*', // Prevent crawling of URLs with query parameters
           '/*/amp/', // Prevent crawling of AMP pages if they exist
+          '/auth/',
+          '/_next/',
+          '/static/images/loading.gif',
         ],
       },
       {
@@ -20,8 +27,45 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: ['/api/', '/admin/'],
       },
+      {
+        userAgent: 'Googlebot-Image',
+        allow: [
+          '/images/',
+          '/public/images/',
+          '/*.jpg',
+          '/*.jpeg',
+          '/*.png',
+          '/*.gif',
+          '/*.webp',
+        ],
+      },
+      {
+        userAgent: 'Bingbot',
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
+      {
+        userAgent: 'Slurp', // Yahoo bot
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
+      {
+        userAgent: 'DuckDuckBot',
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
+      {
+        userAgent: 'Baiduspider',
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
+      {
+        userAgent: 'YandexBot',
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
-    host: baseUrl,
+    // host property removed as requested
   };
 }

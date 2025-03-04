@@ -60,10 +60,15 @@ export async function GET(
     
     // Get reaction count
     const reactionsCollection = db.collection('reactions');
-    const reactionCount = await reactionsCollection.countDocuments({ 
-      content_id: replyId,
-      content_type: 'reply'
-    });
+    let reactionCount = 0;
+    try {
+      reactionCount = await reactionsCollection.countDocuments({
+        content_id: replyId,
+        content_type: 'reply'
+      });
+    } catch (error) {
+      console.error(`Error counting reactions for reply ${replyId}:`, error);
+    }
     
     // Combine data
     const replyWithDetails = {

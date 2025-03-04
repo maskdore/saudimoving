@@ -1,5 +1,6 @@
-import { ObjectId } from 'mongodb';
-
+/**
+ * Admin log model interface
+ */
 export type AdminActionType = 
   | 'review_approve'
   | 'review_reject'
@@ -13,13 +14,13 @@ export type AdminActionType =
   | 'content_edit';
 
 export interface AdminLog {
-  _id?: string | ObjectId;
+  _id?: string;
   admin_id: string;
   action_type: AdminActionType;
-  content_id: string | ObjectId; // ID of the content being acted upon
+  content_id: string; // ID of the content being acted upon
   content_type: 'review' | 'reply' | 'user' | 'company';
   reason?: string;
-  previous_state?: any; // For tracking changes
-  new_state?: any; // For tracking changes
+  previous_state?: unknown; // For tracking changes
+  new_state?: unknown; // For tracking changes
   createdAt: Date;
 }

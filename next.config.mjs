@@ -42,7 +42,7 @@ const nextConfig = {
   
   // Configure image options for optimized delivery
   images: {
-    domains: ['placehold.co', 'via.placeholder.com'],
+    domains: ['placehold.co', 'via.placeholder.com', 'randomuser.me'],
     remotePatterns: [
       {
         protocol: 'https',
@@ -52,6 +52,11 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'via.placeholder.com',
+        pathname: '**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'randomuser.me',
         pathname: '**',
       },
     ],

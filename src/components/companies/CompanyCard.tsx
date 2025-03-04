@@ -1,120 +1,75 @@
-import Image from 'next/image';
-import { StarIcon, PhoneIcon } from '@heroicons/react/24/solid';
-import { MapPinIcon, ChatBubbleLeftRightIcon } from '@heroicons/react/24/outline';
+'use client';
 
-type CompanyProps = {
+import Image from 'next/image';
+import Link from 'next/link';
+import { StarIcon } from '@heroicons/react/24/solid';
+
+interface Company {
+  id: string;
   name: string;
-  description: string;
+  location: string;
+  rating: number;
   imageUrl: string;
   services: string[];
-  rating: number;
-  reviewCount: number;
-  phone: string;
-  whatsapp: string;
-  googleMapLink: string;
-  slug: string;
-};
+  contactNumber: string;
+  website?: string;
+}
 
-export default function CompanyCard({
-  name,
-  description,
-  imageUrl,
-  services,
-  rating,
-  reviewCount,
-  phone,
-  whatsapp,
-  googleMapLink,
-}: CompanyProps) {
-  // Generate stars based on rating
-  const stars = Array.from({ length: 5 }).map((_, i) => (
-    <StarIcon
-      key={i}
-      className={`h-5 w-5 ${i < Math.round(rating) ? 'text-yellow-400' : 'text-gray-300'}`}
-      aria-hidden="true"
-    />
-  ));
-
+export default function CompanyCard({ company }: { company: Company }) {
   return (
-    <div className="bg-white rounded-lg shadow-md overflow-hidden transition hover:shadow-lg">
-      <div className="relative h-48">
-        {imageUrl ? (
-          <Image
-            src={imageUrl}
-            alt={name}
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          />
-        ) : (
-          <div className="w-full h-full bg-gray-200 flex items-center justify-center">
-            <span className="text-gray-500">No image available</span>
-          </div>
-        )}
+    <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300">
+      <div className="relative h-48 w-full">
+        <Image 
+          src={company.imageUrl || '/images/placeholder-company.jpg'} 
+          alt={company.name}
+          fill
+          className="object-cover"
+        />
       </div>
       
       <div className="p-4">
-        <h3 className="text-xl font-bold text-gray-900 mb-2 line-clamp-2">{name}</h3>
+        <h3 className="text-xl font-bold text-primary mb-2">{company.name}</h3>
         
-        <div className="flex items-center mb-3">
-          <div className="flex">{stars}</div>
-          <p className="text-sm text-gray-600 mr-2 mx-2">
-            {rating.toFixed(1)} ({reviewCount} reviews)
-          </p>
+        <div className="flex items-center mb-2">
+          <span className="text-gray-600 text-sm mr-2">{company.location}</span>
         </div>
         
-        <p className="text-gray-700 mb-4 line-clamp-3">{description}</p>
-        
-        {services.length > 0 && (
-          <div className="mb-4">
-            <p className="font-semibold text-gray-900 mb-1">Services:</p>
-            <div className="flex flex-wrap gap-1">
-              {services.map((service, index) => (
-                <span
-                  key={index}
-                  className="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full"
-                >
-                  {service}
-                </span>
-              ))}
-            </div>
+        <div className="flex items-center mb-3">
+          <div className="flex text-yellow-400">
+            {[...Array(5)].map((_, i) => (
+              <StarIcon 
+                key={i} 
+                className={`h-5 w-5 ${i < Math.round(company.rating) ? 'text-yellow-400' : 'text-gray-200'}`} 
+              />
+            ))}
           </div>
-        )}
+          <span className="text-sm text-gray-600 mr-1">{company.rating.toFixed(1)}</span>
+        </div>
         
-        <div className="border-t border-gray-200 pt-3 space-y-2">
-          {phone && (
-            <a
-              href={`tel:${phone}`}
-              className="flex items-center text-green-600 hover:text-green-800"
-            >
-              <PhoneIcon className="h-5 w-5 mr-2" />
-              <span>{phone}</span>
-            </a>
-          )}
+        <div className="mb-3">
+          <h4 className="text-sm font-semibold text-primary mb-1">الخدمات:</h4>
+          <div className="flex flex-wrap gap-1">
+            {company.services.slice(0, 3).map((service, index) => (
+              <span key={index} className="bg-gray-100 text-xs px-2 py-1 rounded-full">
+                {service}
+              </span>
+            ))}
+            {company.services.length > 3 && (
+              <span className="bg-gray-100 text-xs px-2 py-1 rounded-full">
+                +{company.services.length - 3}
+              </span>
+            )}
+          </div>
+        </div>
+        
+        <div className="flex flex-wrap justify-between mt-4">
+          <Link href={`/company/${company.id}`} className="btn btn-primary text-sm">
+            عرض التفاصيل
+          </Link>
           
-          {whatsapp && (
-            <a
-              href={`https://wa.me/${whatsapp.replace(/[^0-9]/g, '')}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center text-green-600 hover:text-green-800"
-            >
-              <ChatBubbleLeftRightIcon className="h-5 w-5 mr-2" />
-              <span>WhatsApp</span>
-            </a>
-          )}
-          
-          {googleMapLink && (
-            <a
-              href={googleMapLink}
-              target="_blank"
-              rel="noopener noreferrer" 
-              className="flex items-center text-blue-600 hover:text-blue-800"
-            >
-              <MapPinIcon className="h-5 w-5 mr-2" />
-              <span>View on Map</span>
-            </a>
-          )}
+          <a href={`tel:${company.contactNumber}`} className="btn btn-secondary text-sm">
+            اتصل الآن
+          </a>
         </div>
       </div>
     </div>

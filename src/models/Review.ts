@@ -1,7 +1,8 @@
-import { ObjectId } from 'mongodb';
-
+/**
+ * Review model interface
+ */
 export interface Review {
-  _id?: string | ObjectId;
+  _id?: string;
   user_id: string;
   company_id: string;
   city_id: string;

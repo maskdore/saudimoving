@@ -1,8 +1,9 @@
-import { ObjectId } from 'mongodb';
-
+/**
+ * Reply model interface
+ */
 export interface Reply {
-  _id?: string | ObjectId;
-  review_id: string | ObjectId;
+  _id?: string;
+  review_id: string;
   user_id: string;
   content: string;
   is_company_reply: boolean;

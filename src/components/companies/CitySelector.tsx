@@ -1,57 +1,38 @@
-import { useState, useEffect } from 'react';
-import { useRouter, usePathname, useSearchParams } from 'next/navigation';
-import { MapPinIcon } from '@heroicons/react/24/solid';
+'use client';
 
-type CitySelectorProps = {
-  cities: string[];
-  selectedCity?: string;
-};
+interface CitySelectorProps {
+  selectedCity: string;
+  onCityChange: (city: string) => void;
+}
 
-export default function CitySelector({ cities, selectedCity }: CitySelectorProps) {
-  const router = useRouter();
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
-  const [localSelectedCity, setLocalSelectedCity] = useState(selectedCity || '');
-
-  useEffect(() => {
-    setLocalSelectedCity(selectedCity || '');
-  }, [selectedCity]);
-
-  const handleCityChange = (city: string) => {
-    setLocalSelectedCity(city);
-    
-    // Create new search params
-    const params = new URLSearchParams(searchParams);
-    params.set('city', city);
-    
-    // Navigate to new URL with selected city
-    router.push(`${pathname}?${params.toString()}`);
-  };
-
-  // If no cities are available, don't render the component
-  if (!cities || cities.length === 0) {
-    return null;
-  }
+export default function CitySelector({ selectedCity, onCityChange }: CitySelectorProps) {
+  const popularCities = [
+    { value: 'all', label: 'جميع المدن' },
+    { value: 'riyadh', label: 'الرياض' },
+    { value: 'jeddah', label: 'جدة' },
+    { value: 'makkah', label: 'مكة المكرمة' },
+    { value: 'madinah', label: 'المدينة المنورة' },
+    { value: 'dammam', label: 'الدمام' },
+    { value: 'khobar', label: 'الخبر' },
+    { value: 'taif', label: 'الطائف' },
+  ];
 
   return (
-    <div className="w-full bg-white rounded-lg shadow-md p-4 mb-6">
-      <div className="flex items-center mb-3">
-        <MapPinIcon className="h-5 w-5 text-blue-600 mr-2" />
-        <h3 className="text-lg font-semibold text-gray-800">Select a City</h3>
-      </div>
+    <div className="bg-white rounded-lg shadow-sm p-4 border">
+      <h3 className="text-lg font-semibold text-primary mb-3">تصفية حسب المدينة</h3>
       
       <div className="flex flex-wrap gap-2">
-        {cities.map((city) => (
+        {popularCities.map(city => (
           <button
-            key={city}
-            onClick={() => handleCityChange(city)}
-            className={`px-4 py-2 rounded-full text-sm font-medium transition-colors ${
-              localSelectedCity === city
-                ? 'bg-blue-600 text-white'
-                : 'bg-gray-100 text-gray-800 hover:bg-gray-200'
+            key={city.value}
+            onClick={() => onCityChange(city.value)}
+            className={`px-4 py-2 rounded-full text-sm transition-colors ${
+              selectedCity === city.value
+                ? 'bg-primary text-white'
+                : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
             }`}
           >
-            {city}
+            {city.label}
           </button>
         ))}
       </div>
