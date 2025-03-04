@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
-import MovingCompaniesDisplay from '@/components/companies/MovingCompaniesDisplay';
+import ClientMovingCompaniesWrapper from '@/components/companies/ClientMovingCompaniesWrapper';
 
 // Generate metadata for the page
 export const metadata: Metadata = {
@@ -97,7 +97,7 @@ export default async function MovingCompaniesPage() {
         </div>
         
         {/* Companies Display */}
-        <MovingCompaniesDisplay initialCompanies={companies} />
+        <ClientMovingCompaniesWrapper companies={companies} />
         
         {/* SEO Content */}
         <div className="mt-12 bg-gray-50 p-6 rounded-lg">
