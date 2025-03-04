@@ -105,8 +105,8 @@ function generateMockBusinesses(citySlug: string, serviceSlug: string, limit: nu
     return [];
   }
   
-  const cityName = cityData.name;
-  const serviceName = serviceData.name;
+  const cityName = cityData.arabicName;
+  const serviceName = serviceData.arabicName;
   
   // Get business names for this service type or use default
   const businessNames = businessNamesByService[serviceSlug] || businessNamesByService.default;
@@ -134,7 +134,7 @@ function generateMockBusinesses(citySlug: string, serviceSlug: string, limit: nu
       id: `mock-business-${citySlug}-${serviceSlug}-${i + 1}`,
       name: businessName,
       description: `${description} في ${cityName} وضواحيها لخدمات ${serviceName}.`,
-      address: `${cityName}، حي ${getRandomElement(cityData.neighborhoods || ['الوسط', 'الشمال', 'الجنوب'])}`,
+      address: `${cityName}، حي ${getRandomElement(['الوسط', 'الشمال', 'الجنوب', 'الشرق', 'الغرب'])}`,
       phone: `05${getRandomNumber(10000000, 59999999)}`,
       whatsapp: `966${getRandomNumber(500000000, 599999999)}`,
       website: 'https://www.example.com',
