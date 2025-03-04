@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { connectToDatabase } from '@/lib/db/database';
+import { connectToDatabase, ObjectId } from '@/lib/db/database';
 import { getCurrentUser, requireAuth, moderateContent, hasPermission } from '@/lib/auth-utils';
-import { ObjectId } from 'mongodb';
 
 // Generate static params for all review IDs
 export async function generateStaticParams() {

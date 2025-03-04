@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { connectToDatabase } from '@/lib/db/database';
+import { connectToDatabase, ObjectId } from '@/lib/db/database';
 import { getCurrentUser, requireAuth } from '@/lib/auth-utils';
-import { ObjectId } from 'mongodb';
 
 // GET /api/admin/replies - Get replies for admin management
 export async function GET(req: NextRequest) {

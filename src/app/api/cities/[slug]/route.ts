@@ -2,7 +2,12 @@ import { NextRequest, NextResponse } from 'next/server';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { getMockCities } from '@/lib/mock-data';
 import { IService } from '@/models/Service';
-import { Document, WithId } from 'mongodb';
+
+// Define interfaces to replace MongoDB Document types
+interface WithId<T> {
+  _id: string;
+  [key: string]: any;
+}
 
 export async function generateStaticParams() {
   try {
