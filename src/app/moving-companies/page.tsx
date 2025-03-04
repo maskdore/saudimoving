@@ -1,5 +1,3 @@
-'use client';
-
 import { Metadata } from 'next';
 import MainLayout from '@/components/layout/MainLayout';
 import Breadcrumbs from '@/components/ui/Breadcrumbs';
@@ -120,4 +118,4 @@ export default async function MovingCompaniesPage() {
       </div>
     </MainLayout>
   );
-} 
+}

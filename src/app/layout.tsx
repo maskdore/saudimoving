@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
 import SessionProvider from "@/components/auth/SessionProvider";
-import FloatingPricingButton from "@/components/ui/FloatingPricingButton";
+// import FloatingPricingButton from "@/components/ui/FloatingPricingButton";
+// تعطيل استيراد المكون مؤقتًا حتى يتم إنشاؤه
 import SimplePricingPopup from "@/components/ui/SimplePricingPopup";
 
 // This helps Next.js understand how to statically generate pages
@@ -90,7 +91,7 @@ export default function RootLayout({
 
         <SessionProvider>
           {children}
-          <FloatingPricingButton />
+          {/* <FloatingPricingButton /> */}
           <SimplePricingPopup forceShow={true} />
         </SessionProvider>
         
