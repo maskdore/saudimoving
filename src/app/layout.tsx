@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
 import SessionProvider from "@/components/auth/SessionProvider";
+import FloatingPricingButton from "@/components/ui/FloatingPricingButton";
+import SimplePricingPopup from "@/components/ui/SimplePricingPopup";
 
 // This helps Next.js understand how to statically generate pages
 export function generateStaticParams() {
@@ -49,10 +51,10 @@ export const metadata: Metadata = {
     canonical: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.saudimoving.com',
   },
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION,
-    yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION,
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION || '',
+    yandex: process.env.NEXT_PUBLIC_YANDEX_VERIFICATION || '',
     other: {
-      'baidu-site-verification': process.env.NEXT_PUBLIC_BAIDU_VERIFICATION,
+      'baidu-site-verification': process.env.NEXT_PUBLIC_BAIDU_VERIFICATION || '',
     },
   },
   category: 'Business',
@@ -88,7 +90,23 @@ export default function RootLayout({
 
         <SessionProvider>
           {children}
+          <FloatingPricingButton />
+          <SimplePricingPopup forceShow={true} />
         </SessionProvider>
+        
+        {/* Initialize SheetDB API */}
+        <Script
+          id="init-sheetdb"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              fetch('/api/init-sheet')
+                .then(response => response.json())
+                .then(data => console.log('SheetDB initialization:', data))
+                .catch(error => console.error('Error initializing SheetDB:', error));
+            `,
+          }}
+        />
         
         {/* Google Analytics - Load based on user consent */}
         <Script

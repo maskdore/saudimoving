@@ -1,90 +1,50 @@
 import { NextResponse } from 'next/server';
-import { fetchCompaniesData, randomizeCompaniesByCity } from '@/lib/google-sheets';
 
-// Set cache control for revalidation (15 minutes)
-export const revalidate = 900;
-
-// Helper function to normalize city name for query parameter
-function normalizeCityParam(cityName: string | null): string | null {
-  if (!cityName) return null;
-  return cityName.toLowerCase().trim();
-}
+// Mock data for moving companies
+const mockCompanies = [
+  {
+    id: '1',
+    name: 'شركة النقل السريع',
+    location: 'الرياض',
+    rating: 4.8,
+    imageUrl: '/images/moving-companies/company1.jpg',
+    services: ['نقل أثاث', 'فك وتركيب', 'تغليف'],
+    contactNumber: '0555555555',
+    website: 'https://example.com'
+  },
+  {
+    id: '2',
+    name: 'مؤسسة النقل الآمن',
+    location: 'جدة',
+    rating: 4.6,
+    imageUrl: '/images/moving-companies/company2.jpg',
+    services: ['نقل أثاث', 'تخزين', 'تغليف'],
+    contactNumber: '0566666666'
+  },
+  // Add more mock companies as needed
+];
 
 export async function GET(request: Request) {
   try {
-    // Get data from Google Sheets (or mock data if enabled)
-    const data = await fetchCompaniesData();
-    
-    // Get city parameter from query string
     const { searchParams } = new URL(request.url);
-    const cityParam = normalizeCityParam(searchParams.get('city'));
+    const city = searchParams.get('city');
     
-    // Randomize companies for each city
-    const randomizedCompaniesByCity = randomizeCompaniesByCity(data.companiesByCity);
+    let filteredCompanies = [...mockCompanies];
     
-    // Replace the original data with randomized data
-    const result = {
-      ...data,
-      companiesByCity: randomizedCompaniesByCity
-    };
-    
-    // Debug log of available cities
-    console.log('Available cities:', Object.keys(result.companiesByCity).join(', '));
-    
-    // If city is provided, return only data for that city
-    if (cityParam) {
-      // Find the matching city key (case insensitive)
-      const cityKey = Object.keys(result.companiesByCity).find(
-        key => key.toLowerCase() === cityParam
+    if (city && city !== 'all') {
+      filteredCompanies = mockCompanies.filter(
+        company => company.location.toLowerCase() === city.toLowerCase()
       );
-      
-      console.log(`City parameter: ${cityParam}, Matched city key: ${cityKey || 'not found'}`);
-      
-      if (cityKey) {
-        const cityData = result.companiesByCity[cityKey] || [];
-        const cityStat = result.statistics[cityKey] || {};
-        
-        // Debug log of city data
-        console.log(`Returning ${cityData.length} companies for ${cityKey}`);
-        
-        return NextResponse.json({
-          city: cityKey,
-          companies: cityData,
-          statistics: cityStat
-        });
-      } else {
-        // City not found, return empty data
-        console.log(`City not found: ${cityParam}. Available cities: ${Object.keys(result.companiesByCity).join(', ')}`);
-        
-        // Check if we can find a partial match instead
-        const possibleMatches = Object.keys(result.companiesByCity).filter(
-          key => key.toLowerCase().includes(cityParam) || cityParam.includes(key.toLowerCase())
-        );
-        
-        if (possibleMatches.length > 0) {
-          const bestMatch = possibleMatches[0];
-          console.log(`Using partial match: ${bestMatch} for ${cityParam}`);
-          
-          return NextResponse.json({
-            city: bestMatch,
-            companies: result.companiesByCity[bestMatch] || [],
-            statistics: result.statistics[bestMatch] || {}
-          });
-        }
-        
-        return NextResponse.json({
-          city: cityParam,
-          companies: [],
-          statistics: {}
-        });
-      }
     }
     
-    return NextResponse.json(result);
+    return NextResponse.json({
+      success: true,
+      data: filteredCompanies
+    });
   } catch (error) {
-    console.error('API error:', error);
+    console.error('Error fetching companies:', error);
     return NextResponse.json(
-      { error: 'Failed to fetch moving companies data' },
+      { success: false, message: 'Failed to fetch companies' },
       { status: 500 }
     );
   }
