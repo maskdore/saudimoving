@@ -92,7 +92,7 @@ export default function RootLayout({
         <SessionProvider>
           {children}
           {/* <FloatingPricingButton /> */}
-          <SimplePricingPopup forceShow={true} />
+          <SimplePricingPopup />
         </SessionProvider>
         
         {/* Initialize SheetDB API */}

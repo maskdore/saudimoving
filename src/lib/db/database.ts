@@ -1,12 +1,12 @@
 /**
- * Database connection module (STUB)
- * This is a stub file that replaces the actual database connections (MongoDB/Firebase).
- * It always returns mock data instead of connecting to real databases.
+ * Unified Database Stub Module
+ * This is a standalone file that provides mock data implementations.
+ * It does not rely on any external database connections.
  */
 
 import { getMockCities, getMockServices, getMockCityBySlug, getMockServiceBySlug } from '../mock-data';
 
-// Mock ObjectId generator to replace MongoDB ObjectId
+// ObjectId implementation for ID handling
 export class ObjectId {
   private id: string;
   
@@ -27,126 +27,155 @@ export class ObjectId {
   }
 }
 
-// Mock reviews data
+// Document and WithId type definitions
+export interface Document {
+  _id?: string | ObjectId;
+  [key: string]: any;
+}
+
+export interface WithId<T> {
+  _id: string | ObjectId;
+  [key: string]: any;
+}
+
+// Mock data store for various collections
+const mockCollections: Record<string, any[]> = {
+  'cities': getMockCities(),
+  'services': getMockServices(),
+  'reviews': [],
+  'replies': [],
+  'users': [],
+  'places': [],
+  'reactions': [],
+  'notifications': []
+};
+
+// Mock reviews data - adding to collections
 function getMockReviews() {
-  return [
-    {
-      _id: 'review-1',
-      company_id: 'sample-company-id',
-      city_id: 'dammam',
-      user_id: 'user-1',
-      rating: 5,
-      title: 'خدمة ممتازة',
-      content: 'تجربة رائعة مع هذه الشركة، عمال محترفين وسرعة في الإنجاز',
-      status: 'approved',
-      created_at: new Date('2023-01-15'),
-      updated_at: new Date('2023-01-15'),
-      reaction_count: 5
-    },
-    {
-      _id: 'review-2',
-      company_id: 'sample-company-id',
-      city_id: 'riyadh',
-      user_id: 'user-2',
-      rating: 4,
-      title: 'خدمة جيدة',
-      content: 'خدمة جيدة ولكن كان هناك بعض التأخير',
-      status: 'approved',
-      created_at: new Date('2023-02-20'),
-      updated_at: new Date('2023-02-20'),
-      reaction_count: 3
-    },
-    {
-      _id: 'review-3',
-      company_id: 'sample-company-id',
-      city_id: 'dammam',
-      user_id: 'user-3',
-      rating: 3,
-      title: 'خدمة متوسطة',
-      content: 'الخدمة كانت متوسطة، هناك مجال للتحسين',
-      status: 'approved',
-      created_at: new Date('2023-03-10'),
-      updated_at: new Date('2023-03-10'),
-      reaction_count: 1
-    }
-  ];
+  if (mockCollections.reviews.length === 0) {
+    // Initialize with some mock data
+    mockCollections.reviews = [
+      {
+        _id: new ObjectId('review-1'),
+        company_id: 'sample-company-id',
+        city_id: 'dammam',
+        user_id: 'user-1',
+        rating: 5,
+        title: 'خدمة ممتازة',
+        content: 'تجربة رائعة مع هذه الشركة، عمال محترفين وسرعة في الإنجاز',
+        status: 'approved',
+        created_at: new Date('2023-01-15'),
+        updated_at: new Date('2023-01-15'),
+        reaction_count: 5
+      },
+      {
+        _id: new ObjectId('review-2'),
+        company_id: 'sample-company-id',
+        city_id: 'riyadh',
+        user_id: 'user-2',
+        rating: 4,
+        title: 'خدمة جيدة',
+        content: 'خدمة جيدة ولكن كان هناك بعض التأخير',
+        status: 'approved',
+        created_at: new Date('2023-02-20'),
+        updated_at: new Date('2023-02-20'),
+        reaction_count: 3
+      },
+      {
+        _id: new ObjectId('review-3'),
+        company_id: 'sample-company-id',
+        city_id: 'dammam',
+        user_id: 'user-3',
+        rating: 3,
+        title: 'خدمة متوسطة',
+        content: 'الخدمة كانت متوسطة، هناك مجال للتحسين',
+        status: 'approved',
+        created_at: new Date('2023-03-10'),
+        updated_at: new Date('2023-03-10'),
+        reaction_count: 1
+      }
+    ];
+  }
+  return mockCollections.reviews;
 }
 
-// Mock replies data
+// Mock replies data - adding to collections
 function getMockReplies() {
-  return [
-    {
-      _id: 'reply-1',
-      review_id: 'review-1',
-      user_id: 'company-user-1',
-      content: 'شكراً لتقييمكم الإيجابي، نسعد دائماً بخدمتكم',
-      created_at: new Date('2023-01-16'),
-      updated_at: new Date('2023-01-16')
-    },
-    {
-      _id: 'reply-2',
-      review_id: 'review-2',
-      user_id: 'company-user-1',
-      content: 'نعتذر عن التأخير ونعدكم بتحسين الخدمة',
-      created_at: new Date('2023-02-21'),
-      updated_at: new Date('2023-02-21')
-    }
-  ];
+  if (mockCollections.replies.length === 0) {
+    mockCollections.replies = [
+      {
+        _id: new ObjectId('reply-1'),
+        review_id: 'review-1',
+        user_id: 'company-user-1',
+        content: 'شكراً لتقييمكم الإيجابي، نسعد دائماً بخدمتكم',
+        created_at: new Date('2023-01-16'),
+        updated_at: new Date('2023-01-16')
+      },
+      {
+        _id: new ObjectId('reply-2'),
+        review_id: 'review-2',
+        user_id: 'company-user-1',
+        content: 'نعتذر عن التأخير ونعدكم بتحسين الخدمة',
+        created_at: new Date('2023-02-21'),
+        updated_at: new Date('2023-02-21')
+      }
+    ];
+  }
+  return mockCollections.replies;
 }
 
-// Mock users data
+// Mock users data - adding to collections
 function getMockUsers() {
-  return [
-    {
-      _id: 'user-1',
-      name: 'محمد أحمد',
-      email: 'mohammed@example.com',
-      role: 'user',
-      created_at: new Date('2022-12-01'),
-      updated_at: new Date('2022-12-01')
-    },
-    {
-      _id: 'user-2',
-      name: 'سارة خالد',
-      email: 'sarah@example.com',
-      role: 'user',
-      created_at: new Date('2022-12-15'),
-      updated_at: new Date('2022-12-15')
-    },
-    {
-      _id: 'company-user-1',
-      name: 'شركة النقل السريع',
-      email: 'company@example.com',
-      role: 'company',
-      created_at: new Date('2022-11-01'),
-      updated_at: new Date('2022-11-01')
-    }
-  ];
+  if (mockCollections.users.length === 0) {
+    mockCollections.users = [
+      {
+        _id: new ObjectId('user-1'),
+        name: 'محمد أحمد',
+        email: 'mohammed@example.com',
+        role: 'user',
+        created_at: new Date('2022-12-01'),
+        updated_at: new Date('2022-12-01')
+      },
+      {
+        _id: new ObjectId('user-2'),
+        name: 'سارة خالد',
+        email: 'sarah@example.com',
+        role: 'user',
+        created_at: new Date('2022-12-15'),
+        updated_at: new Date('2022-12-15')
+      },
+      {
+        _id: new ObjectId('company-user-1'),
+        name: 'شركة النقل السريع',
+        email: 'company@example.com',
+        role: 'company',
+        created_at: new Date('2022-11-01'),
+        updated_at: new Date('2022-11-01')
+      }
+    ];
+  }
+  return mockCollections.users;
 }
 
+// Initialize additional mock data
+getMockReviews();
+getMockReplies();
+getMockUsers();
+
+/**
+ * Main database connection function - returns a stub implementation
+ * that provides consistent interface for all database operations
+ */
 export async function connectToDatabase(collection?: string) {
   console.log(`Using mock database connection for ${collection || 'all collections'}`);
   
-  // Create a unified mock database interface that works for both MongoDB and Firestore patterns
   return {
     db: {
       collection: (name: string) => {
-        // Store collection data for query operations
-        let collectionData: any[] = [];
+        // Get the appropriate collection data
+        let collectionData = mockCollections[name] || [];
         
-        if (name === 'cities') {
-          collectionData = getMockCities();
-        } else if (name === 'services') {
-          collectionData = getMockServices();
-        } else if (name === 'reviews') {
-          collectionData = getMockReviews();
-        } else if (name === 'replies') {
-          collectionData = getMockReplies();
-        } else if (name === 'users') {
-          collectionData = getMockUsers();
-        }
-        
-        // Create a query builder to handle both MongoDB and Firestore patterns
+        // Create a query builder to handle database query operations
         const createQueryBuilder = (data: any[] = collectionData) => {
           let filteredData = [...data];
           let sortField: string | null = null;
@@ -154,8 +183,8 @@ export async function connectToDatabase(collection?: string) {
           let limitCount: number | null = null;
           let skipCount: number | null = null;
           
-          return {
-            // MongoDB style methods
+          const queryBuilder = {
+            // Query methods
             find: (query = {}) => {
               // Apply filters based on query
               if (Object.keys(query).length > 0) {
@@ -179,8 +208,9 @@ export async function connectToDatabase(collection?: string) {
                   });
                 });
               }
-              return createQueryBuilder(filteredData);
+              return queryBuilder;
             },
+            
             project: (projection = {}) => {
               // Apply projection to the data
               // If projection has only fields with value 1, it's an inclusion
@@ -210,19 +240,10 @@ export async function connectToDatabase(collection?: string) {
                 });
               }
               
-              return createQueryBuilder(filteredData);
+              return queryBuilder;
             },
             
-            count: () => {
-              return {
-                get: async () => {
-                  return {
-                    data: () => ({ count: filteredData.length }),
-                    exists: true
-                  };
-                }
-              };
-            },
+            // Sorting, limit, and pagination
             sort: (sortOptions = {}) => {
               const sortEntries = Object.entries(sortOptions);
               if (sortEntries.length > 0) {
@@ -230,16 +251,20 @@ export async function connectToDatabase(collection?: string) {
                 sortField = field;
                 sortDirection = direction === -1 ? 'desc' : 'asc';
               }
-              return createQueryBuilder(filteredData);
+              return queryBuilder;
             },
+            
             limit: (limit: number) => {
               limitCount = limit;
-              return createQueryBuilder(filteredData);
+              return queryBuilder;
             },
+            
             skip: (skip: number) => {
               skipCount = skip;
-              return createQueryBuilder(filteredData);
+              return queryBuilder;
             },
+            
+            // Result retrieval
             toArray: async () => {
               // Apply sorting if specified
               if (sortField) {
@@ -260,158 +285,16 @@ export async function connectToDatabase(collection?: string) {
               }
               
               return result;
-            },
-            
-            // Firestore style methods
-            where: (field: string, operator: string, value: any) => {
-              // Filter data based on where condition without modifying the original filteredData
-              const newFilteredData = filteredData.filter(item => {
-                if (operator === '==') return item[field] === value;
-                if (operator === '!=') return item[field] !== value;
-                if (operator === '>') return item[field] > value;
-                if (operator === '>=') return item[field] >= value;
-                if (operator === '<') return item[field] < value;
-                if (operator === '<=') return item[field] <= value;
-                if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
-                if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
-                return false;
-              });
-              return createQueryBuilder(newFilteredData);
-            },
-            orderBy: (field: string, direction: 'asc' | 'desc' = 'asc') => {
-              sortField = field;
-              sortDirection = direction;
-              return createQueryBuilder(filteredData);
-            },
-            offset: (offset: number) => {
-              skipCount = offset;
-              return createQueryBuilder(filteredData);
-            },
-            get: async () => {
-              // Apply sorting if specified
-              if (sortField) {
-                filteredData.sort((a, b) => {
-                  if (a[sortField] < b[sortField]) return sortDirection === 'asc' ? -1 : 1;
-                  if (a[sortField] > b[sortField]) return sortDirection === 'asc' ? 1 : -1;
-                  return 0;
-                });
-              }
-              
-              // Apply pagination
-              let result = filteredData;
-              if (skipCount !== null) {
-                result = result.slice(skipCount);
-              }
-              if (limitCount !== null) {
-                result = result.slice(0, limitCount);
-              }
-              
-              // Format result as Firestore snapshot
-              return {
-                docs: result.map(doc => ({
-                  id: doc._id,
-                  data: () => doc,
-                  exists: true
-                })),
-                empty: result.length === 0,
-                size: result.length,
-                forEach: (callback: Function) => {
-                  result.forEach((doc, index) => {
-                    callback({
-                      id: doc._id,
-                      data: () => doc,
-                      exists: true
-                    }, index);
-                  });
-                }
-              };
-            },
-            onSnapshot: (callback: Function) => {
-              // Simulate a snapshot with the current data
-              const snapshot = {
-                docs: filteredData.map(doc => ({
-                  id: doc._id,
-                  data: () => doc,
-                  exists: true
-                })),
-                empty: filteredData.length === 0,
-                size: filteredData.length,
-                forEach: (cb: Function) => {
-                  filteredData.forEach((doc, index) => {
-                    cb({
-                      id: doc._id,
-                      data: () => doc,
-                      exists: true
-                    }, index);
-                  });
-                }
-              };
-              
-              // Call the callback with the snapshot
-              callback(snapshot);
-              
-              // Return an unsubscribe function
-              return () => {};
             }
           };
+          
+          return queryBuilder;
         };
         
+        // Return collection operations
         return {
-          // MongoDB style methods
-          find: (query = {}) => {
-            const queryBuilder = createQueryBuilder().find(query);
-            
-            // Add support for chained MongoDB-style methods
-            queryBuilder.sort = (sortOptions = {}) => {
-              const sortEntries = Object.entries(sortOptions);
-              if (sortEntries.length > 0) {
-                const [field, direction] = sortEntries[0];
-                const sortField = field;
-                const sortDirection = direction === -1 ? 'desc' : 'asc';
-              }
-              return queryBuilder;
-            };
-            
-            queryBuilder.limit = (limit: number) => {
-              const limitCount = limit;
-              return queryBuilder;
-            };
-            
-            // Add project method to the query builder
-            queryBuilder.project = (projection = {}) => {
-              // Apply projection to the data
-              // If projection has only fields with value 1, it's an inclusion
-              // If projection has only fields with value 0, it's an exclusion
-              const isInclusion = Object.values(projection).every(v => v === 1);
-              const isExclusion = Object.values(projection).every(v => v === 0);
-              
-              if (isInclusion) {
-                // Include only specified fields
-                filteredData = filteredData.map(item => {
-                  const result: any = {};
-                  Object.keys(projection).forEach(key => {
-                    if (key in item) {
-                      result[key] = item[key];
-                    }
-                  });
-                  return result;
-                });
-              } else if (isExclusion) {
-                // Exclude specified fields
-                filteredData = filteredData.map(item => {
-                  const result = { ...item };
-                  Object.keys(projection).forEach(key => {
-                    delete result[key];
-                  });
-                  return result;
-                });
-              }
-              
-              return queryBuilder;
-            };
-            
-            return queryBuilder;
-          },
+          find: (query = {}) => createQueryBuilder().find(query),
+          
           findOne: async (query: any) => {
             if (name === 'cities' && query.englishSlug) {
               return getMockCityBySlug(query.englishSlug);
@@ -424,6 +307,147 @@ export async function connectToDatabase(collection?: string) {
               return result || null;
             }
           },
+          
+          insertOne: async (doc: any) => {
+            // Add _id if not present
+            if (!doc._id) {
+              doc._id = new ObjectId();
+            }
+            
+            // Add timestamps
+            doc.created_at = doc.created_at || new Date();
+            doc.updated_at = doc.updated_at || new Date();
+            
+            // Add to collection
+            collectionData.push(doc);
+            
+            return {
+              insertedId: doc._id,
+              acknowledged: true
+            };
+          },
+          
+          insertMany: async (docs: any[]) => {
+            // Process each document
+            const insertedIds = docs.map(doc => {
+              // Add _id if not present
+              if (!doc._id) {
+                doc._id = new ObjectId();
+              }
+              
+              // Add timestamps
+              doc.created_at = doc.created_at || new Date();
+              doc.updated_at = doc.updated_at || new Date();
+              
+              // Add to collection
+              collectionData.push(doc);
+              
+              return doc._id;
+            });
+            
+            return {
+              insertedIds,
+              insertedCount: docs.length,
+              acknowledged: true
+            };
+          },
+          
+          updateOne: async (filter: any, update: any) => {
+            // Find the document to update
+            const index = collectionData.findIndex(item => {
+              return Object.entries(filter).every(([key, value]) => item[key] === value);
+            });
+            
+            if (index === -1) {
+              return {
+                matchedCount: 0,
+                modifiedCount: 0,
+                acknowledged: true
+              };
+            }
+            
+            // Apply the update
+            const doc = collectionData[index];
+            
+            // Handle $set operator
+            if (update.$set) {
+              Object.entries(update.$set).forEach(([key, value]) => {
+                doc[key] = value;
+              });
+            }
+            
+            // Handle $inc operator
+            if (update.$inc) {
+              Object.entries(update.$inc).forEach(([key, value]) => {
+                doc[key] = (doc[key] || 0) + (value as number);
+              });
+            }
+            
+            // Handle $push operator
+            if (update.$push) {
+              Object.entries(update.$push).forEach(([key, value]) => {
+                if (!Array.isArray(doc[key])) {
+                  doc[key] = [];
+                }
+                doc[key].push(value);
+              });
+            }
+            
+            // Update timestamp
+            doc.updated_at = new Date();
+            
+            // Update the document in the collection
+            collectionData[index] = doc;
+            
+            return {
+              matchedCount: 1,
+              modifiedCount: 1,
+              acknowledged: true
+            };
+          },
+          
+          deleteOne: async (filter: any) => {
+            // Find the document to delete
+            const index = collectionData.findIndex(item => {
+              return Object.entries(filter).every(([key, value]) => item[key] === value);
+            });
+            
+            if (index === -1) {
+              return {
+                deletedCount: 0,
+                acknowledged: true
+              };
+            }
+            
+            // Remove the document
+            collectionData.splice(index, 1);
+            
+            return {
+              deletedCount: 1,
+              acknowledged: true
+            };
+          },
+          
+          deleteMany: async (filter: any) => {
+            // Find all documents to delete
+            const initialLength = collectionData.length;
+            
+            // Remove matching documents
+            const newCollectionData = collectionData.filter(item => {
+              return !Object.entries(filter).every(([key, value]) => item[key] === value);
+            });
+            
+            // Update the collection
+            const deletedCount = initialLength - newCollectionData.length;
+            collectionData.length = 0;
+            collectionData.push(...newCollectionData);
+            
+            return {
+              deletedCount,
+              acknowledged: true
+            };
+          },
+          
           countDocuments: async (query: any = {}) => {
             // If no query is provided, return collection length
             if (Object.keys(query).length === 0) {
@@ -447,7 +471,7 @@ export async function connectToDatabase(collection?: string) {
                   return nestedValue === value;
                 }
                 
-                // Handle special MongoDB operators
+                // Handle special operators
                 if (key === '$or' && Array.isArray(value)) {
                   return (value as any[]).some(orCondition => {
                     return Object.entries(orCondition).some(([orKey, orValue]) => {
@@ -462,210 +486,136 @@ export async function connectToDatabase(collection?: string) {
             }).length;
           },
           
-          // Firestore style methods
-          where: (field: string, operator: string, value: any) => {
-            // Filter data based on where condition without recursive calls
-            const newFilteredData = collectionData.filter(item => {
-              if (operator === '==') return item[field] === value;
-              if (operator === '!=') return item[field] !== value;
-              if (operator === '>') return item[field] > value;
-              if (operator === '>=') return item[field] >= value;
-              if (operator === '<') return item[field] < value;
-              if (operator === '<=') return item[field] <= value;
-              if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
-              if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
-              return false;
-            });
+          aggregate: (pipeline: any[]) => {
+            // Simplified aggregation implementation
+            let result = [...collectionData];
             
-            // Create a new query builder with the filtered data
-            const queryBuilder = createQueryBuilder(newFilteredData);
-            
-            // Add count method to the query builder
-            queryBuilder.count = () => {
-              return {
-                get: async () => {
-                  return {
-                    data: () => ({ count: newFilteredData.length }),
-                    exists: true
-                  };
-                },
-                // Support for chained where after count
-                where: (field: string, operator: string, value: any) => {
-                  // Filter the data based on the where condition
-                  const furtherFilteredData = newFilteredData.filter(item => {
-                    if (operator === '==') return item[field] === value;
-                    if (operator === '!=') return item[field] !== value;
-                    if (operator === '>') return item[field] > value;
-                    if (operator === '>=') return item[field] >= value;
-                    if (operator === '<') return item[field] < value;
-                    if (operator === '<=') return item[field] <= value;
-                    if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
-                    if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
-                    return false;
+            // Process each pipeline stage
+            for (const stage of pipeline) {
+              if (stage.$match) {
+                // Match stage - filter documents
+                result = result.filter(item => {
+                  return Object.entries(stage.$match).every(([key, value]) => {
+                    return item[key] === value;
                   });
+                });
+              } else if (stage.$group) {
+                // Group stage - simplified implementation
+                const groups: Record<string, any> = {};
+                const id = stage.$group._id;
+                
+                // Group documents
+                result.forEach(item => {
+                  let groupKey;
+                  if (typeof id === 'string' && id.startsWith('$')) {
+                    // Group by a single field
+                    groupKey = String(item[id.substring(1)]);
+                  } else {
+                    // Default grouping
+                    groupKey = 'all';
+                  }
                   
-                  return {
-                    get: async () => {
-                      return {
-                        data: () => ({ count: furtherFilteredData.length }),
-                        exists: true
-                      };
+                  // Initialize group if not exists
+                  if (!groups[groupKey]) {
+                    groups[groupKey] = { _id: groupKey };
+                    
+                    // Initialize accumulators
+                    Object.entries(stage.$group).forEach(([key, value]) => {
+                      if (key !== '_id') {
+                        if (typeof value === 'object' && value !== null) {
+                          if ('$sum' in value) {
+                            groups[groupKey][key] = 0;
+                          } else if ('$avg' in value) {
+                            groups[groupKey][key] = { sum: 0, count: 0 };
+                          } else if ('$min' in value) {
+                            groups[groupKey][key] = Infinity;
+                          } else if ('$max' in value) {
+                            groups[groupKey][key] = -Infinity;
+                          } else if ('$push' in value) {
+                            groups[groupKey][key] = [];
+                          }
+                        }
+                      }
+                    });
+                  }
+                  
+                  // Update accumulators
+                  Object.entries(stage.$group).forEach(([key, value]) => {
+                    if (key !== '_id') {
+                      if (typeof value === 'object' && value !== null) {
+                        if ('$sum' in value) {
+                          const fieldToSum = String(value.$sum).startsWith('$')
+                            ? item[String(value.$sum).substring(1)] || 0
+                            : Number(value.$sum);
+                          groups[groupKey][key] += fieldToSum;
+                        } else if ('$avg' in value) {
+                          const fieldToAvg = String(value.$avg).startsWith('$')
+                            ? item[String(value.$avg).substring(1)] || 0
+                            : Number(value.$avg);
+                          groups[groupKey][key].sum += fieldToAvg;
+                          groups[groupKey][key].count += 1;
+                        } else if ('$min' in value) {
+                          const fieldToMin = String(value.$min).startsWith('$')
+                            ? item[String(value.$min).substring(1)] || 0
+                            : Number(value.$min);
+                          groups[groupKey][key] = Math.min(groups[groupKey][key], fieldToMin);
+                        } else if ('$max' in value) {
+                          const fieldToMax = String(value.$max).startsWith('$')
+                            ? item[String(value.$max).substring(1)] || 0
+                            : Number(value.$max);
+                          groups[groupKey][key] = Math.max(groups[groupKey][key], fieldToMax);
+                        } else if ('$push' in value) {
+                          const fieldToPush = String(value.$push).startsWith('$')
+                            ? item[String(value.$push).substring(1)]
+                            : value.$push;
+                          groups[groupKey][key].push(fieldToPush);
+                        }
+                      }
                     }
-                  };
-                }
-              };
-            };
-            
-            return queryBuilder;
-          },
-          orderBy: (field: string, direction: 'asc' | 'desc' = 'asc') => {
-            const queryBuilder = createQueryBuilder().orderBy(field, direction);
-            return queryBuilder;
-          },
-          limit: (limit: number) => {
-            // Create a new query builder with the limit applied
-            const queryBuilder = createQueryBuilder();
-            limitCount = limit;
-            return queryBuilder;
-          },
-          offset: (offset: number) => {
-            const queryBuilder = createQueryBuilder().offset(offset);
-            return queryBuilder;
-          },
-          count: () => {
-            // Create a count object that returns the collection data length
-            const countObj = {
-              get: async () => {
-                return {
-                  data: () => ({ count: collectionData.length }),
-                  exists: true
-                };
+                  });
+                });
+                
+                // Convert accumulators to final values
+                Object.values(groups).forEach(group => {
+                  Object.entries(group).forEach(([key, value]) => {
+                    if (key !== '_id' && typeof value === 'object' && value !== null && 'sum' in value && 'count' in value) {
+                      group[key] = value.count > 0 ? value.sum / value.count : 0;
+                    }
+                  });
+                });
+                
+                // Convert groups to array
+                result = Object.values(groups);
               }
-            };
+            }
             
-            // Add where method to the count object to support chaining
-            countObj.where = (field: string, operator: string, value: any) => {
-              // Filter the data based on the where condition
-              const newFilteredData = collectionData.filter(item => {
-                if (operator === '==') return item[field] === value;
-                if (operator === '!=') return item[field] !== value;
-                if (operator === '>') return item[field] > value;
-                if (operator === '>=') return item[field] >= value;
-                if (operator === '<') return item[field] < value;
-                if (operator === '<=') return item[field] <= value;
-                if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
-                if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
-                return false;
-              });
-              
-              // Return a new count object with the filtered data and maintain the chain
-              const newCountObj = {
-                get: async () => {
-                  return {
-                    data: () => ({ count: newFilteredData.length }),
-                    exists: true
-                  };
-                },
-                where: function(field: string, operator: string, value: any) {
-                  // Further filter the data
-                  const furtherFilteredData = newFilteredData.filter(item => {
-                    if (operator === '==') return item[field] === value;
-                    if (operator === '!=') return item[field] !== value;
-                    if (operator === '>') return item[field] > value;
-                    if (operator === '>=') return item[field] >= value;
-                    if (operator === '<') return item[field] < value;
-                    if (operator === '<=') return item[field] <= value;
-                    if (operator === 'in' && Array.isArray(value)) return value.includes(item[field]);
-                    if (operator === 'not-in' && Array.isArray(value)) return !value.includes(item[field]);
-                    return false;
-                  });
-                  
-                  // Return a new count object with the filtered data
-                  return {
-                    get: async () => {
-                      return {
-                        data: () => ({ count: furtherFilteredData.length }),
-                        exists: true
-                      };
-                    }
-                  };
-                }
-              };
-              
-              return newCountObj;
+            return {
+              toArray: async () => result
             };
-            
-            return countObj;
-          },
-          // Support for chained count method
-          // Removed recursive call that was causing stack overflow
-          doc: (id: string) => ({
-            get: async () => {
-              const doc = collectionData.find(item => item._id === id || item.id === id);
-              return {
-                exists: !!doc,
-                data: () => doc || null,
-                id: id
-              };
-            },
-            set: async (data: any) => {},
-            update: async (data: any) => {},
-            delete: async () => {}
-          }),
-          add: async (data: any) => ({ id: 'mock-id-' + Date.now() })
+          }
         };
       }
     },
-    client: { close: () => {} },
-    // For code that checks the database type
-    type: 'mock'
+    client: {
+      close: () => Promise.resolve() // No-op for mock implementation
+    }
   };
 }
 
+// TTL index setup - no-op for mock implementation
 export function setupTTLIndex() {
   console.log('Mock TTL index setup (no-op)');
   return Promise.resolve();
 }
 
-/**
- * Find all documents in a collection
- * @param collectionName The name of the collection to query
- * @param query Optional query parameters
- * @returns Array of documents
- */
+// Document finder utility function
 export async function findDocuments(collectionName: string, query: any = {}) {
-  console.log(`Finding documents in ${collectionName} with query:`, query);
-  const { db } = await connectToDatabase(collectionName);
-  const collection = db.collection(collectionName);
-  return await collection.find(query).toArray();
+  const { db } = await connectToDatabase();
+  return db.collection(collectionName).find(query).toArray();
 }
 
-/**
- * Update a document in a collection
- * @param collectionName The name of the collection
- * @param query Query to find the document to update
- * @param update The update to apply
- * @returns Result of the update operation
- */
+// Document update utility function
 export async function updateDocument(collectionName: string, query: any, update: any) {
-  console.log(`Updating document in ${collectionName} with query:`, query);
-  console.log(`Update data:`, update);
-  const { db } = await connectToDatabase(collectionName);
-  const collection = db.collection(collectionName);
-  
-  // Find the document first
-  const document = await collection.findOne(query);
-  if (!document) {
-    console.log(`Document not found in ${collectionName} with query:`, query);
-    return null;
-  }
-  
-  // Update the document (in a real DB this would be a proper update operation)
-  // For our mock DB, we'll just return a success response
-  console.log(`Document updated successfully in ${collectionName}`);
-  return { 
-    acknowledged: true, 
-    modifiedCount: 1,
-    matchedCount: 1
-  };
+  const { db } = await connectToDatabase();
+  return db.collection(collectionName).updateOne(query, update);
 }

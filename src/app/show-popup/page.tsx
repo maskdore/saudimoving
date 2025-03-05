@@ -1,6 +1,6 @@
 'use client';
 
-import SimplePricingPopup from '@/components/ui/SimplePricingPopup';
+import ImmediatePricingPopup from '@/components/ui/ImmediatePricingPopup';
 
 export default function ShowPopupPage() {
   return (
@@ -21,7 +21,7 @@ export default function ShowPopupPage() {
           إظهار نافذة التسعير
         </button>
       </div>
-      <SimplePricingPopup forceShow={true} />
+      <ImmediatePricingPopup />
     </div>
   );
 }

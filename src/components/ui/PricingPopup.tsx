@@ -7,17 +7,24 @@ export default function PricingPopup() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
-    // عرض البوب أب بعد 10 ثوانٍ بغض النظر عن أي شيء آخر
-    const timer = setTimeout(() => {
-      console.log('Attempting to show popup');
-      setIsVisible(true);
-    }, 10000);
-
-    return () => clearTimeout(timer);
+    // التحقق مما إذا كان المستخدم قد أغلق البوب أب من قبل
+    const hasClosedPopup = localStorage.getItem('hasClosedPricingPopup');
+    
+    // عرض البوب أب بعد 30 ثانية فقط إذا لم يغلقه المستخدم من قبل
+    if (!hasClosedPopup) {
+      const timer = setTimeout(() => {
+        console.log('Attempting to show popup');
+        setIsVisible(true);
+      }, 30000); // 30 seconds
+      
+      return () => clearTimeout(timer);
+    }
   }, []);
 
   const handleClose = () => {
     setIsVisible(false);
+    // تخزين حالة إغلاق البوب أب في localStorage
+    localStorage.setItem('hasClosedPricingPopup', 'true');
   };
 
   // دائمًا قم بتقديم المكون، ولكن مع تنسيق مختلف بناءً على حالة الرؤية
