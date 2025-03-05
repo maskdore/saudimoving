@@ -3,43 +3,60 @@
 import { useState, useEffect } from 'react';
 import FreePricingForm from './FreePricingForm';
 
-interface SimplePricingPopupProps {
-  forceShow?: boolean;
-}
-
-export default function SimplePricingPopup({ forceShow = false }: SimplePricingPopupProps) {
-  const [isVisible, setIsVisible] = useState(true); // تعيين القيمة الافتراضية إلى true لإظهار البوب أب فورًا
-  const [exitIntent, setExitIntent] = useState(false);
+export default function SimplePricingPopup() {
+  const [isVisible, setIsVisible] = useState(false); // تعيين القيمة الافتراضية إلى false لعدم إظهار البوب أب فورًا
   const [hasClosedBefore, setHasClosedBefore] = useState(false);
 
-  // تحقق من حالة الإغلاق المخزنة في localStorage
+  // تحقق من حالة الإغلاق المخزنة في localStorage وإعداد المؤقت
   useEffect(() => {
-    // إذا كانت خاصية forceShow مفعلة، تجاوز التحقق من localStorage
-    if (forceShow) {
-      setIsVisible(true);
-      setHasClosedBefore(false);
-      return;
-    }
-    
     // تحقق من localStorage عند تحميل المكون
     const hasClosedBeforeValue = localStorage.getItem('pricingPopupClosed');
+    console.log('Initial pricingPopupClosed value:', hasClosedBeforeValue);
+    
     if (hasClosedBeforeValue === 'true') {
+      console.log('Popup was closed before, not showing again');
       setHasClosedBefore(true);
-      setIsVisible(false); // إخفاء البوب أب إذا تم إغلاقه من قبل
+      return; // لا تظهر البوب أب إذا تم إغلاقه من قبل
     }
     
     // تحقق من حالة إرسال النموذج
     const formSubmitted = localStorage.getItem('pricingFormSubmitted');
+    console.log('Form submitted value:', formSubmitted);
+    
     if (formSubmitted === 'true') {
-      setIsVisible(false); // إخفاء البوب أب إذا تم إرسال النموذج بنجاح
+      console.log('Form was submitted before, not showing popup');
+      return; // لا تظهر البوب أب إذا تم إرسال النموذج بنجاح
     }
-  }, [forceShow]);
+    
+    console.log('Setting up timer to show popup after 30 seconds');
+    // إظهار البوب أب بعد 30 ثانية فقط إذا لم يغلقه المستخدم من قبل
+    const timer = setTimeout(() => {
+      console.log('Showing pricing popup after 30 seconds');
+      // تحقق مرة أخرى من localStorage قبل إظهار البوب أب
+      // هذا للتأكد من أن المستخدم لم يقم بإغلاق البوب أب في نافذة أخرى
+      const currentClosedValue = localStorage.getItem('pricingPopupClosed');
+      const currentSubmittedValue = localStorage.getItem('pricingFormSubmitted');
+      
+      if (currentClosedValue !== 'true' && currentSubmittedValue !== 'true') {
+        setIsVisible(true);
+      } else {
+        console.log('Not showing popup because it was closed or form was submitted in another tab/window');
+      }
+    }, 30000); // 30 seconds
+    
+    return () => {
+      console.log('Clearing popup timer');
+      clearTimeout(timer);
+    };
+  }, []);
 
   // دالة لإغلاق البوب أب وتخزين حالة الإغلاق
   const handleClose = () => {
+    console.log('Closing popup and setting localStorage');
     setIsVisible(false);
     setHasClosedBefore(true);
     localStorage.setItem('pricingPopupClosed', 'true');
+    console.log('Popup closed, localStorage updated');
   };
 
   // إذا تم إغلاق البوب أب من قبل، لا تظهره مرة أخرى
