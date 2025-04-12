@@ -2,6 +2,11 @@
 
 import CompanyPromoCard from '../ui/CompanyPromoCard';
 
-export default function TopCompanies() {
+interface TopCompaniesProps {
+  citySlug?: string;
+  cityName?: string;
+}
+
+export default function TopCompanies({ citySlug, cityName }: TopCompaniesProps) {
   return <CompanyPromoCard />;
 }
