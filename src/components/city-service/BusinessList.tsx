@@ -4,11 +4,20 @@ import React from 'react';
 import CompanyPromoCard from '../ui/CompanyPromoCard';
 
 interface BusinessListProps {
+  businesses?: any[];
+  citySlug?: string;
+  serviceSlug?: string;
   loading?: boolean;
-  error?: string;
+  error?: string | null;
 }
 
-export default function BusinessList({ loading, error }: BusinessListProps) {
+export default function BusinessList({ 
+  businesses, // ignored
+  citySlug, // ignored
+  serviceSlug, // ignored
+  loading, 
+  error 
+}: BusinessListProps) {
   if (loading) {
     return (
       <div className="flex justify-center items-center py-12">

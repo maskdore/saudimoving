@@ -4,13 +4,21 @@ import React from 'react';
 import CompanyPromoCard from '../ui/CompanyPromoCard';
 
 interface EnhancedBusinessListProps {
+  businesses?: any[];
+  citySlug?: string;
+  serviceSlug?: string;
   loading?: boolean;
-  error?: string;
+  error?: string | null;
+  useMockCompanies?: boolean;
 }
 
 export default function EnhancedBusinessList({ 
+  businesses, // ignored
+  citySlug, // ignored
+  serviceSlug, // ignored
   loading = false, 
-  error
+  error,
+  useMockCompanies // ignored
 }: EnhancedBusinessListProps) {
   // Use CompanyPromoCard instead of business listings
   
