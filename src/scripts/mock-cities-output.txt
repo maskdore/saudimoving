@@ -1,0 +1,3447 @@
+// Mock cities data (287 cities)
+export const mockCities = [
+  {
+    _id: '12',
+    arabicName: 'جازان',
+    englishName: 'Jazan',
+    englishSlug: 'jazan',
+    region: 'الجنوبية',
+    population: 600000,
+    coordinates: {
+      lat: 16.8892,
+      lng: 42.5611
+    }
+  },
+  {
+    _id: '11',
+    arabicName: 'الباحة',
+    englishName: 'Al-Baha',
+    englishSlug: 'al-baha',
+    region: 'الغربية',
+    population: 500000,
+    coordinates: {
+      lat: 20.0169,
+      lng: 41.4675
+    }
+  },
+  {
+    _id: '1',
+    arabicName: 'الرياض',
+    englishName: 'Riyadh',
+    englishSlug: 'riyadh',
+    region: 'الوسطى',
+    population: 7000000,
+    coordinates: {
+      lat: 24.7136,
+      lng: 46.6753
+    }
+  },
+  {
+    _id: '2',
+    arabicName: 'جدة',
+    englishName: 'Jeddah',
+    englishSlug: 'jeddah',
+    region: 'الغربية',
+    population: 4000000,
+    coordinates: {
+      lat: 21.4858,
+      lng: 39.1925
+    }
+  },
+  {
+    _id: '3',
+    arabicName: 'مكة المكرمة',
+    englishName: 'Makkah',
+    englishSlug: 'makkah',
+    region: 'الغربية',
+    population: 2000000,
+    coordinates: {
+      lat: 21.3891,
+      lng: 39.8579
+    }
+  },
+  {
+    _id: '4',
+    arabicName: 'المدينة المنورة',
+    englishName: 'Madinah',
+    englishSlug: 'madinah',
+    region: 'الغربية',
+    population: 1500000,
+    coordinates: {
+      lat: 24.5247,
+      lng: 39.5692
+    }
+  },
+  {
+    _id: '5',
+    arabicName: 'الدمام',
+    englishName: 'Dammam',
+    englishSlug: 'dammam',
+    region: 'الشرقية',
+    population: 1200000,
+    coordinates: {
+      lat: 26.4207,
+      lng: 50.0888
+    }
+  },
+  {
+    _id: '6',
+    arabicName: 'الطائف',
+    englishName: 'Taif',
+    englishSlug: 'taif',
+    region: 'الغربية',
+    population: 1000000,
+    coordinates: {
+      lat: 21.2667,
+      lng: 40.4167
+    }
+  },
+  {
+    _id: '7',
+    arabicName: 'الخبر',
+    englishName: 'Khobar',
+    englishSlug: 'khobar',
+    region: 'الشرقية',
+    population: 900000,
+    coordinates: {
+      lat: 26.2794,
+      lng: 50.2083
+    }
+  },
+  {
+    _id: '8',
+    arabicName: 'تبوك',
+    englishName: 'Tabuk',
+    englishSlug: 'tabuk',
+    region: 'الشمالية',
+    population: 800000,
+    coordinates: {
+      lat: 28.3998,
+      lng: 36.5714
+    }
+  },
+  {
+    _id: '9',
+    arabicName: 'بريدة',
+    englishName: 'Buraidah',
+    englishSlug: 'buraidah',
+    region: 'القصيم',
+    population: 700000,
+    coordinates: {
+      lat: 26.3333,
+      lng: 43.9667
+    }
+  },
+  {
+    _id: '10',
+    arabicName: 'الهفوف',
+    englishName: 'Hofuf',
+    englishSlug: 'hofuf',
+    region: 'الشرقية',
+    population: 650000,
+    coordinates: {
+      lat: 25.3647,
+      lng: 49.5885
+    }
+  },
+  {
+    _id: '13',
+    arabicName: 'مدينة 13',
+    englishName: 'City 13',
+    englishSlug: 'city-13',
+    region: 'عسير',
+    population: 222999,
+    coordinates: {
+      lat: 24.0840,
+      lng: 47.2064
+    }
+  },
+  {
+    _id: '14',
+    arabicName: 'مدينة 14',
+    englishName: 'City 14',
+    englishSlug: 'city-14',
+    region: 'الشمالية',
+    population: 462850,
+    coordinates: {
+      lat: 25.7189,
+      lng: 40.1222
+    }
+  },
+  {
+    _id: '15',
+    arabicName: 'مدينة 15',
+    englishName: 'City 15',
+    englishSlug: 'city-15',
+    region: 'الجنوبية',
+    population: 92612,
+    coordinates: {
+      lat: 24.1439,
+      lng: 40.1390
+    }
+  },
+  {
+    _id: '16',
+    arabicName: 'مدينة 16',
+    englishName: 'City 16',
+    englishSlug: 'city-16',
+    region: 'جازان',
+    population: 409222,
+    coordinates: {
+      lat: 18.3345,
+      lng: 47.2621
+    }
+  },
+  {
+    _id: '17',
+    arabicName: 'مدينة 17',
+    englishName: 'City 17',
+    englishSlug: 'city-17',
+    region: 'الوسطى',
+    population: 487634,
+    coordinates: {
+      lat: 27.0311,
+      lng: 50.4995
+    }
+  },
+  {
+    _id: '18',
+    arabicName: 'مدينة 18',
+    englishName: 'City 18',
+    englishSlug: 'city-18',
+    region: 'الوسطى',
+    population: 479249,
+    coordinates: {
+      lat: 30.5830,
+      lng: 47.9829
+    }
+  },
+  {
+    _id: '19',
+    arabicName: 'مدينة 19',
+    englishName: 'City 19',
+    englishSlug: 'city-19',
+    region: 'نجران',
+    population: 60166,
+    coordinates: {
+      lat: 24.9177,
+      lng: 38.7404
+    }
+  },
+  {
+    _id: '20',
+    arabicName: 'مدينة 20',
+    englishName: 'City 20',
+    englishSlug: 'city-20',
+    region: 'تبوك',
+    population: 464707,
+    coordinates: {
+      lat: 31.5825,
+      lng: 48.2103
+    }
+  },
+  {
+    _id: '21',
+    arabicName: 'مدينة 21',
+    englishName: 'City 21',
+    englishSlug: 'city-21',
+    region: 'تبوك',
+    population: 82942,
+    coordinates: {
+      lat: 27.2655,
+      lng: 50.9068
+    }
+  },
+  {
+    _id: '22',
+    arabicName: 'مدينة 22',
+    englishName: 'City 22',
+    englishSlug: 'city-22',
+    region: 'الغربية',
+    population: 65088,
+    coordinates: {
+      lat: 26.9982,
+      lng: 47.8593
+    }
+  },
+  {
+    _id: '23',
+    arabicName: 'مدينة 23',
+    englishName: 'City 23',
+    englishSlug: 'city-23',
+    region: 'الجوف',
+    population: 87383,
+    coordinates: {
+      lat: 18.5948,
+      lng: 39.0424
+    }
+  },
+  {
+    _id: '24',
+    arabicName: 'مدينة 24',
+    englishName: 'City 24',
+    englishSlug: 'city-24',
+    region: 'الغربية',
+    population: 199622,
+    coordinates: {
+      lat: 31.3698,
+      lng: 51.3349
+    }
+  },
+  {
+    _id: '25',
+    arabicName: 'مدينة 25',
+    englishName: 'City 25',
+    englishSlug: 'city-25',
+    region: 'الشرقية',
+    population: 462278,
+    coordinates: {
+      lat: 19.0566,
+      lng: 47.3349
+    }
+  },
+  {
+    _id: '26',
+    arabicName: 'مدينة 26',
+    englishName: 'City 26',
+    englishSlug: 'city-26',
+    region: 'جازان',
+    population: 86138,
+    coordinates: {
+      lat: 24.7760,
+      lng: 51.7697
+    }
+  },
+  {
+    _id: '27',
+    arabicName: 'مدينة 27',
+    englishName: 'City 27',
+    englishSlug: 'city-27',
+    region: 'عسير',
+    population: 214696,
+    coordinates: {
+      lat: 23.3972,
+      lng: 45.4012
+    }
+  },
+  {
+    _id: '28',
+    arabicName: 'مدينة 28',
+    englishName: 'City 28',
+    englishSlug: 'city-28',
+    region: 'جازان',
+    population: 482531,
+    coordinates: {
+      lat: 29.3498,
+      lng: 43.0185
+    }
+  },
+  {
+    _id: '29',
+    arabicName: 'مدينة 29',
+    englishName: 'City 29',
+    englishSlug: 'city-29',
+    region: 'الباحة',
+    population: 145312,
+    coordinates: {
+      lat: 18.9125,
+      lng: 37.3448
+    }
+  },
+  {
+    _id: '30',
+    arabicName: 'مدينة 30',
+    englishName: 'City 30',
+    englishSlug: 'city-30',
+    region: 'الوسطى',
+    population: 498751,
+    coordinates: {
+      lat: 22.3553,
+      lng: 37.3828
+    }
+  },
+  {
+    _id: '31',
+    arabicName: 'مدينة 31',
+    englishName: 'City 31',
+    englishSlug: 'city-31',
+    region: 'الجوف',
+    population: 88936,
+    coordinates: {
+      lat: 22.3841,
+      lng: 39.3938
+    }
+  },
+  {
+    _id: '32',
+    arabicName: 'مدينة 32',
+    englishName: 'City 32',
+    englishSlug: 'city-32',
+    region: 'جازان',
+    population: 278173,
+    coordinates: {
+      lat: 30.6518,
+      lng: 55.3480
+    }
+  },
+  {
+    _id: '33',
+    arabicName: 'مدينة 33',
+    englishName: 'City 33',
+    englishSlug: 'city-33',
+    region: 'الشرقية',
+    population: 60057,
+    coordinates: {
+      lat: 22.4118,
+      lng: 55.0880
+    }
+  },
+  {
+    _id: '34',
+    arabicName: 'مدينة 34',
+    englishName: 'City 34',
+    englishSlug: 'city-34',
+    region: 'الغربية',
+    population: 10311,
+    coordinates: {
+      lat: 28.1039,
+      lng: 52.3333
+    }
+  },
+  {
+    _id: '35',
+    arabicName: 'مدينة 35',
+    englishName: 'City 35',
+    englishSlug: 'city-35',
+    region: 'الباحة',
+    population: 397450,
+    coordinates: {
+      lat: 24.3482,
+      lng: 44.3947
+    }
+  },
+  {
+    _id: '36',
+    arabicName: 'مدينة 36',
+    englishName: 'City 36',
+    englishSlug: 'city-36',
+    region: 'الشرقية',
+    population: 372210,
+    coordinates: {
+      lat: 20.2259,
+      lng: 52.6498
+    }
+  },
+  {
+    _id: '37',
+    arabicName: 'مدينة 37',
+    englishName: 'City 37',
+    englishSlug: 'city-37',
+    region: 'الجنوبية',
+    population: 31900,
+    coordinates: {
+      lat: 30.5509,
+      lng: 49.4401
+    }
+  },
+  {
+    _id: '38',
+    arabicName: 'مدينة 38',
+    englishName: 'City 38',
+    englishSlug: 'city-38',
+    region: 'الباحة',
+    population: 327111,
+    coordinates: {
+      lat: 18.6725,
+      lng: 51.6605
+    }
+  },
+  {
+    _id: '39',
+    arabicName: 'مدينة 39',
+    englishName: 'City 39',
+    englishSlug: 'city-39',
+    region: 'الشمالية',
+    population: 396676,
+    coordinates: {
+      lat: 21.1732,
+      lng: 55.9970
+    }
+  },
+  {
+    _id: '40',
+    arabicName: 'مدينة 40',
+    englishName: 'City 40',
+    englishSlug: 'city-40',
+    region: 'الشمالية',
+    population: 489760,
+    coordinates: {
+      lat: 20.8206,
+      lng: 46.0294
+    }
+  },
+  {
+    _id: '41',
+    arabicName: 'مدينة 41',
+    englishName: 'City 41',
+    englishSlug: 'city-41',
+    region: 'نجران',
+    population: 397501,
+    coordinates: {
+      lat: 24.9115,
+      lng: 39.4306
+    }
+  },
+  {
+    _id: '42',
+    arabicName: 'مدينة 42',
+    englishName: 'City 42',
+    englishSlug: 'city-42',
+    region: 'الغربية',
+    population: 358951,
+    coordinates: {
+      lat: 31.7864,
+      lng: 43.1957
+    }
+  },
+  {
+    _id: '43',
+    arabicName: 'مدينة 43',
+    englishName: 'City 43',
+    englishSlug: 'city-43',
+    region: 'الشمالية',
+    population: 217652,
+    coordinates: {
+      lat: 23.1453,
+      lng: 36.3597
+    }
+  },
+  {
+    _id: '44',
+    arabicName: 'مدينة 44',
+    englishName: 'City 44',
+    englishSlug: 'city-44',
+    region: 'الغربية',
+    population: 20461,
+    coordinates: {
+      lat: 22.6066,
+      lng: 52.2162
+    }
+  },
+  {
+    _id: '45',
+    arabicName: 'مدينة 45',
+    englishName: 'City 45',
+    englishSlug: 'city-45',
+    region: 'حائل',
+    population: 163510,
+    coordinates: {
+      lat: 24.9189,
+      lng: 37.9416
+    }
+  },
+  {
+    _id: '46',
+    arabicName: 'مدينة 46',
+    englishName: 'City 46',
+    englishSlug: 'city-46',
+    region: 'الجوف',
+    population: 90337,
+    coordinates: {
+      lat: 29.0591,
+      lng: 47.3755
+    }
+  },
+  {
+    _id: '47',
+    arabicName: 'مدينة 47',
+    englishName: 'City 47',
+    englishSlug: 'city-47',
+    region: 'الباحة',
+    population: 340007,
+    coordinates: {
+      lat: 21.3728,
+      lng: 46.4838
+    }
+  },
+  {
+    _id: '48',
+    arabicName: 'مدينة 48',
+    englishName: 'City 48',
+    englishSlug: 'city-48',
+    region: 'الشرقية',
+    population: 31766,
+    coordinates: {
+      lat: 23.4318,
+      lng: 44.8230
+    }
+  },
+  {
+    _id: '49',
+    arabicName: 'مدينة 49',
+    englishName: 'City 49',
+    englishSlug: 'city-49',
+    region: 'حائل',
+    population: 345566,
+    coordinates: {
+      lat: 21.8157,
+      lng: 55.5909
+    }
+  },
+  {
+    _id: '50',
+    arabicName: 'مدينة 50',
+    englishName: 'City 50',
+    englishSlug: 'city-50',
+    region: 'الجوف',
+    population: 280609,
+    coordinates: {
+      lat: 31.1789,
+      lng: 54.1382
+    }
+  },
+  {
+    _id: '51',
+    arabicName: 'مدينة 51',
+    englishName: 'City 51',
+    englishSlug: 'city-51',
+    region: 'نجران',
+    population: 219494,
+    coordinates: {
+      lat: 25.4583,
+      lng: 55.2402
+    }
+  },
+  {
+    _id: '52',
+    arabicName: 'مدينة 52',
+    englishName: 'City 52',
+    englishSlug: 'city-52',
+    region: 'الجوف',
+    population: 90798,
+    coordinates: {
+      lat: 31.3464,
+      lng: 42.3043
+    }
+  },
+  {
+    _id: '53',
+    arabicName: 'مدينة 53',
+    englishName: 'City 53',
+    englishSlug: 'city-53',
+    region: 'الوسطى',
+    population: 180925,
+    coordinates: {
+      lat: 23.9879,
+      lng: 36.9059
+    }
+  },
+  {
+    _id: '54',
+    arabicName: 'مدينة 54',
+    englishName: 'City 54',
+    englishSlug: 'city-54',
+    region: 'الجنوبية',
+    population: 168152,
+    coordinates: {
+      lat: 25.2113,
+      lng: 54.5902
+    }
+  },
+  {
+    _id: '55',
+    arabicName: 'مدينة 55',
+    englishName: 'City 55',
+    englishSlug: 'city-55',
+    region: 'نجران',
+    population: 327972,
+    coordinates: {
+      lat: 27.2986,
+      lng: 44.5363
+    }
+  },
+  {
+    _id: '56',
+    arabicName: 'مدينة 56',
+    englishName: 'City 56',
+    englishSlug: 'city-56',
+    region: 'الشرقية',
+    population: 79018,
+    coordinates: {
+      lat: 28.6564,
+      lng: 54.2385
+    }
+  },
+  {
+    _id: '57',
+    arabicName: 'مدينة 57',
+    englishName: 'City 57',
+    englishSlug: 'city-57',
+    region: 'الجنوبية',
+    population: 105150,
+    coordinates: {
+      lat: 23.5758,
+      lng: 54.3625
+    }
+  },
+  {
+    _id: '58',
+    arabicName: 'مدينة 58',
+    englishName: 'City 58',
+    englishSlug: 'city-58',
+    region: 'القصيم',
+    population: 135351,
+    coordinates: {
+      lat: 24.2482,
+      lng: 45.3652
+    }
+  },
+  {
+    _id: '59',
+    arabicName: 'مدينة 59',
+    englishName: 'City 59',
+    englishSlug: 'city-59',
+    region: 'الشرقية',
+    population: 200902,
+    coordinates: {
+      lat: 19.5541,
+      lng: 50.0939
+    }
+  },
+  {
+    _id: '60',
+    arabicName: 'مدينة 60',
+    englishName: 'City 60',
+    englishSlug: 'city-60',
+    region: 'الجنوبية',
+    population: 181527,
+    coordinates: {
+      lat: 26.2155,
+      lng: 48.8618
+    }
+  },
+  {
+    _id: '61',
+    arabicName: 'مدينة 61',
+    englishName: 'City 61',
+    englishSlug: 'city-61',
+    region: 'تبوك',
+    population: 241467,
+    coordinates: {
+      lat: 20.5656,
+      lng: 48.8214
+    }
+  },
+  {
+    _id: '62',
+    arabicName: 'مدينة 62',
+    englishName: 'City 62',
+    englishSlug: 'city-62',
+    region: 'الشرقية',
+    population: 447513,
+    coordinates: {
+      lat: 26.3291,
+      lng: 50.4089
+    }
+  },
+  {
+    _id: '63',
+    arabicName: 'مدينة 63',
+    englishName: 'City 63',
+    englishSlug: 'city-63',
+    region: 'عسير',
+    population: 384119,
+    coordinates: {
+      lat: 26.9633,
+      lng: 38.6426
+    }
+  },
+  {
+    _id: '64',
+    arabicName: 'مدينة 64',
+    englishName: 'City 64',
+    englishSlug: 'city-64',
+    region: 'الباحة',
+    population: 282333,
+    coordinates: {
+      lat: 28.9216,
+      lng: 47.3680
+    }
+  },
+  {
+    _id: '65',
+    arabicName: 'مدينة 65',
+    englishName: 'City 65',
+    englishSlug: 'city-65',
+    region: 'حائل',
+    population: 258929,
+    coordinates: {
+      lat: 26.0015,
+      lng: 51.3875
+    }
+  },
+  {
+    _id: '66',
+    arabicName: 'مدينة 66',
+    englishName: 'City 66',
+    englishSlug: 'city-66',
+    region: 'نجران',
+    population: 407873,
+    coordinates: {
+      lat: 20.4098,
+      lng: 55.3030
+    }
+  },
+  {
+    _id: '67',
+    arabicName: 'مدينة 67',
+    englishName: 'City 67',
+    englishSlug: 'city-67',
+    region: 'الوسطى',
+    population: 327170,
+    coordinates: {
+      lat: 22.3954,
+      lng: 50.7291
+    }
+  },
+  {
+    _id: '68',
+    arabicName: 'مدينة 68',
+    englishName: 'City 68',
+    englishSlug: 'city-68',
+    region: 'الشمالية',
+    population: 200919,
+    coordinates: {
+      lat: 28.3206,
+      lng: 48.9422
+    }
+  },
+  {
+    _id: '69',
+    arabicName: 'مدينة 69',
+    englishName: 'City 69',
+    englishSlug: 'city-69',
+    region: 'الباحة',
+    population: 252279,
+    coordinates: {
+      lat: 30.9344,
+      lng: 41.8969
+    }
+  },
+  {
+    _id: '70',
+    arabicName: 'مدينة 70',
+    englishName: 'City 70',
+    englishSlug: 'city-70',
+    region: 'جازان',
+    population: 499748,
+    coordinates: {
+      lat: 18.9305,
+      lng: 43.2834
+    }
+  },
+  {
+    _id: '71',
+    arabicName: 'مدينة 71',
+    englishName: 'City 71',
+    englishSlug: 'city-71',
+    region: 'القصيم',
+    population: 282946,
+    coordinates: {
+      lat: 25.2844,
+      lng: 39.7294
+    }
+  },
+  {
+    _id: '72',
+    arabicName: 'مدينة 72',
+    englishName: 'City 72',
+    englishSlug: 'city-72',
+    region: 'الشرقية',
+    population: 29407,
+    coordinates: {
+      lat: 19.1035,
+      lng: 50.2224
+    }
+  },
+  {
+    _id: '73',
+    arabicName: 'مدينة 73',
+    englishName: 'City 73',
+    englishSlug: 'city-73',
+    region: 'الوسطى',
+    population: 40886,
+    coordinates: {
+      lat: 22.7423,
+      lng: 37.7927
+    }
+  },
+  {
+    _id: '74',
+    arabicName: 'مدينة 74',
+    englishName: 'City 74',
+    englishSlug: 'city-74',
+    region: 'تبوك',
+    population: 365105,
+    coordinates: {
+      lat: 28.4625,
+      lng: 38.0380
+    }
+  },
+  {
+    _id: '75',
+    arabicName: 'مدينة 75',
+    englishName: 'City 75',
+    englishSlug: 'city-75',
+    region: 'الوسطى',
+    population: 23614,
+    coordinates: {
+      lat: 27.7210,
+      lng: 41.2541
+    }
+  },
+  {
+    _id: '76',
+    arabicName: 'مدينة 76',
+    englishName: 'City 76',
+    englishSlug: 'city-76',
+    region: 'الباحة',
+    population: 237355,
+    coordinates: {
+      lat: 28.3623,
+      lng: 44.9422
+    }
+  },
+  {
+    _id: '77',
+    arabicName: 'مدينة 77',
+    englishName: 'City 77',
+    englishSlug: 'city-77',
+    region: 'الباحة',
+    population: 232112,
+    coordinates: {
+      lat: 31.5437,
+      lng: 54.4493
+    }
+  },
+  {
+    _id: '78',
+    arabicName: 'مدينة 78',
+    englishName: 'City 78',
+    englishSlug: 'city-78',
+    region: 'الشرقية',
+    population: 487313,
+    coordinates: {
+      lat: 20.4130,
+      lng: 45.0895
+    }
+  },
+  {
+    _id: '79',
+    arabicName: 'مدينة 79',
+    englishName: 'City 79',
+    englishSlug: 'city-79',
+    region: 'الباحة',
+    population: 486063,
+    coordinates: {
+      lat: 30.7373,
+      lng: 44.2173
+    }
+  },
+  {
+    _id: '80',
+    arabicName: 'مدينة 80',
+    englishName: 'City 80',
+    englishSlug: 'city-80',
+    region: 'جازان',
+    population: 36715,
+    coordinates: {
+      lat: 28.7365,
+      lng: 38.8823
+    }
+  },
+  {
+    _id: '81',
+    arabicName: 'مدينة 81',
+    englishName: 'City 81',
+    englishSlug: 'city-81',
+    region: 'الباحة',
+    population: 24232,
+    coordinates: {
+      lat: 27.8571,
+      lng: 50.9977
+    }
+  },
+  {
+    _id: '82',
+    arabicName: 'مدينة 82',
+    englishName: 'City 82',
+    englishSlug: 'city-82',
+    region: 'الجنوبية',
+    population: 379306,
+    coordinates: {
+      lat: 27.7439,
+      lng: 43.3255
+    }
+  },
+  {
+    _id: '83',
+    arabicName: 'مدينة 83',
+    englishName: 'City 83',
+    englishSlug: 'city-83',
+    region: 'الشمالية',
+    population: 403686,
+    coordinates: {
+      lat: 28.5573,
+      lng: 41.3758
+    }
+  },
+  {
+    _id: '84',
+    arabicName: 'مدينة 84',
+    englishName: 'City 84',
+    englishSlug: 'city-84',
+    region: 'القصيم',
+    population: 457142,
+    coordinates: {
+      lat: 23.7700,
+      lng: 52.8908
+    }
+  },
+  {
+    _id: '85',
+    arabicName: 'مدينة 85',
+    englishName: 'City 85',
+    englishSlug: 'city-85',
+    region: 'الجوف',
+    population: 258206,
+    coordinates: {
+      lat: 31.5578,
+      lng: 39.3984
+    }
+  },
+  {
+    _id: '86',
+    arabicName: 'مدينة 86',
+    englishName: 'City 86',
+    englishSlug: 'city-86',
+    region: 'الباحة',
+    population: 171058,
+    coordinates: {
+      lat: 24.0073,
+      lng: 41.6718
+    }
+  },
+  {
+    _id: '87',
+    arabicName: 'مدينة 87',
+    englishName: 'City 87',
+    englishSlug: 'city-87',
+    region: 'الوسطى',
+    population: 154366,
+    coordinates: {
+      lat: 20.9636,
+      lng: 49.4947
+    }
+  },
+  {
+    _id: '88',
+    arabicName: 'مدينة 88',
+    englishName: 'City 88',
+    englishSlug: 'city-88',
+    region: 'الغربية',
+    population: 37886,
+    coordinates: {
+      lat: 30.8934,
+      lng: 44.1308
+    }
+  },
+  {
+    _id: '89',
+    arabicName: 'مدينة 89',
+    englishName: 'City 89',
+    englishSlug: 'city-89',
+    region: 'تبوك',
+    population: 258878,
+    coordinates: {
+      lat: 19.6458,
+      lng: 50.8787
+    }
+  },
+  {
+    _id: '90',
+    arabicName: 'مدينة 90',
+    englishName: 'City 90',
+    englishSlug: 'city-90',
+    region: 'الوسطى',
+    population: 280162,
+    coordinates: {
+      lat: 28.9953,
+      lng: 38.6538
+    }
+  },
+  {
+    _id: '91',
+    arabicName: 'مدينة 91',
+    englishName: 'City 91',
+    englishSlug: 'city-91',
+    region: 'الشمالية',
+    population: 75308,
+    coordinates: {
+      lat: 28.0999,
+      lng: 45.6124
+    }
+  },
+  {
+    _id: '92',
+    arabicName: 'مدينة 92',
+    englishName: 'City 92',
+    englishSlug: 'city-92',
+    region: 'الوسطى',
+    population: 473103,
+    coordinates: {
+      lat: 24.1845,
+      lng: 48.6074
+    }
+  },
+  {
+    _id: '93',
+    arabicName: 'مدينة 93',
+    englishName: 'City 93',
+    englishSlug: 'city-93',
+    region: 'عسير',
+    population: 69097,
+    coordinates: {
+      lat: 27.0079,
+      lng: 36.4559
+    }
+  },
+  {
+    _id: '94',
+    arabicName: 'مدينة 94',
+    englishName: 'City 94',
+    englishSlug: 'city-94',
+    region: 'الجوف',
+    population: 126636,
+    coordinates: {
+      lat: 24.2568,
+      lng: 40.1532
+    }
+  },
+  {
+    _id: '95',
+    arabicName: 'مدينة 95',
+    englishName: 'City 95',
+    englishSlug: 'city-95',
+    region: 'الشرقية',
+    population: 305376,
+    coordinates: {
+      lat: 19.2008,
+      lng: 46.0731
+    }
+  },
+  {
+    _id: '96',
+    arabicName: 'مدينة 96',
+    englishName: 'City 96',
+    englishSlug: 'city-96',
+    region: 'الوسطى',
+    population: 105846,
+    coordinates: {
+      lat: 19.4112,
+      lng: 36.7988
+    }
+  },
+  {
+    _id: '97',
+    arabicName: 'مدينة 97',
+    englishName: 'City 97',
+    englishSlug: 'city-97',
+    region: 'حائل',
+    population: 77390,
+    coordinates: {
+      lat: 20.3213,
+      lng: 43.6889
+    }
+  },
+  {
+    _id: '98',
+    arabicName: 'مدينة 98',
+    englishName: 'City 98',
+    englishSlug: 'city-98',
+    region: 'تبوك',
+    population: 435483,
+    coordinates: {
+      lat: 29.6265,
+      lng: 48.8197
+    }
+  },
+  {
+    _id: '99',
+    arabicName: 'مدينة 99',
+    englishName: 'City 99',
+    englishSlug: 'city-99',
+    region: 'الباحة',
+    population: 105312,
+    coordinates: {
+      lat: 23.9553,
+      lng: 42.9218
+    }
+  },
+  {
+    _id: '100',
+    arabicName: 'مدينة 100',
+    englishName: 'City 100',
+    englishSlug: 'city-100',
+    region: 'الوسطى',
+    population: 261561,
+    coordinates: {
+      lat: 27.7946,
+      lng: 40.4573
+    }
+  },
+  {
+    _id: '101',
+    arabicName: 'مدينة 101',
+    englishName: 'City 101',
+    englishSlug: 'city-101',
+    region: 'الجنوبية',
+    population: 47114,
+    coordinates: {
+      lat: 23.5984,
+      lng: 51.7652
+    }
+  },
+  {
+    _id: '102',
+    arabicName: 'مدينة 102',
+    englishName: 'City 102',
+    englishSlug: 'city-102',
+    region: 'الباحة',
+    population: 408924,
+    coordinates: {
+      lat: 31.9849,
+      lng: 46.3973
+    }
+  },
+  {
+    _id: '103',
+    arabicName: 'مدينة 103',
+    englishName: 'City 103',
+    englishSlug: 'city-103',
+    region: 'جازان',
+    population: 129542,
+    coordinates: {
+      lat: 20.0740,
+      lng: 36.2360
+    }
+  },
+  {
+    _id: '104',
+    arabicName: 'مدينة 104',
+    englishName: 'City 104',
+    englishSlug: 'city-104',
+    region: 'القصيم',
+    population: 113264,
+    coordinates: {
+      lat: 25.8212,
+      lng: 42.7978
+    }
+  },
+  {
+    _id: '105',
+    arabicName: 'مدينة 105',
+    englishName: 'City 105',
+    englishSlug: 'city-105',
+    region: 'عسير',
+    population: 110420,
+    coordinates: {
+      lat: 27.8724,
+      lng: 41.1065
+    }
+  },
+  {
+    _id: '106',
+    arabicName: 'مدينة 106',
+    englishName: 'City 106',
+    englishSlug: 'city-106',
+    region: 'تبوك',
+    population: 315812,
+    coordinates: {
+      lat: 25.2748,
+      lng: 38.0154
+    }
+  },
+  {
+    _id: '107',
+    arabicName: 'مدينة 107',
+    englishName: 'City 107',
+    englishSlug: 'city-107',
+    region: 'تبوك',
+    population: 269722,
+    coordinates: {
+      lat: 26.0345,
+      lng: 36.0991
+    }
+  },
+  {
+    _id: '108',
+    arabicName: 'مدينة 108',
+    englishName: 'City 108',
+    englishSlug: 'city-108',
+    region: 'الشرقية',
+    population: 243458,
+    coordinates: {
+      lat: 21.3720,
+      lng: 45.8986
+    }
+  },
+  {
+    _id: '109',
+    arabicName: 'مدينة 109',
+    englishName: 'City 109',
+    englishSlug: 'city-109',
+    region: 'الغربية',
+    population: 197691,
+    coordinates: {
+      lat: 24.0233,
+      lng: 51.7691
+    }
+  },
+  {
+    _id: '110',
+    arabicName: 'مدينة 110',
+    englishName: 'City 110',
+    englishSlug: 'city-110',
+    region: 'الباحة',
+    population: 214535,
+    coordinates: {
+      lat: 30.6689,
+      lng: 43.6489
+    }
+  },
+  {
+    _id: '111',
+    arabicName: 'مدينة 111',
+    englishName: 'City 111',
+    englishSlug: 'city-111',
+    region: 'القصيم',
+    population: 44577,
+    coordinates: {
+      lat: 26.2329,
+      lng: 44.8691
+    }
+  },
+  {
+    _id: '112',
+    arabicName: 'مدينة 112',
+    englishName: 'City 112',
+    englishSlug: 'city-112',
+    region: 'الوسطى',
+    population: 42347,
+    coordinates: {
+      lat: 21.6370,
+      lng: 46.4234
+    }
+  },
+  {
+    _id: '113',
+    arabicName: 'مدينة 113',
+    englishName: 'City 113',
+    englishSlug: 'city-113',
+    region: 'الشرقية',
+    population: 332225,
+    coordinates: {
+      lat: 23.6963,
+      lng: 38.2249
+    }
+  },
+  {
+    _id: '114',
+    arabicName: 'مدينة 114',
+    englishName: 'City 114',
+    englishSlug: 'city-114',
+    region: 'الغربية',
+    population: 375916,
+    coordinates: {
+      lat: 20.1727,
+      lng: 52.7601
+    }
+  },
+  {
+    _id: '115',
+    arabicName: 'مدينة 115',
+    englishName: 'City 115',
+    englishSlug: 'city-115',
+    region: 'الباحة',
+    population: 260321,
+    coordinates: {
+      lat: 24.5287,
+      lng: 41.4304
+    }
+  },
+  {
+    _id: '116',
+    arabicName: 'مدينة 116',
+    englishName: 'City 116',
+    englishSlug: 'city-116',
+    region: 'الجنوبية',
+    population: 337645,
+    coordinates: {
+      lat: 23.8146,
+      lng: 42.4238
+    }
+  },
+  {
+    _id: '117',
+    arabicName: 'مدينة 117',
+    englishName: 'City 117',
+    englishSlug: 'city-117',
+    region: 'القصيم',
+    population: 102760,
+    coordinates: {
+      lat: 29.4274,
+      lng: 51.9517
+    }
+  },
+  {
+    _id: '118',
+    arabicName: 'مدينة 118',
+    englishName: 'City 118',
+    englishSlug: 'city-118',
+    region: 'الجنوبية',
+    population: 211006,
+    coordinates: {
+      lat: 25.4720,
+      lng: 48.8085
+    }
+  },
+  {
+    _id: '119',
+    arabicName: 'مدينة 119',
+    englishName: 'City 119',
+    englishSlug: 'city-119',
+    region: 'الوسطى',
+    population: 405911,
+    coordinates: {
+      lat: 24.9528,
+      lng: 43.2240
+    }
+  },
+  {
+    _id: '120',
+    arabicName: 'مدينة 120',
+    englishName: 'City 120',
+    englishSlug: 'city-120',
+    region: 'الوسطى',
+    population: 433385,
+    coordinates: {
+      lat: 30.5295,
+      lng: 52.2958
+    }
+  },
+  {
+    _id: '121',
+    arabicName: 'مدينة 121',
+    englishName: 'City 121',
+    englishSlug: 'city-121',
+    region: 'عسير',
+    population: 336651,
+    coordinates: {
+      lat: 23.2140,
+      lng: 49.0772
+    }
+  },
+  {
+    _id: '122',
+    arabicName: 'مدينة 122',
+    englishName: 'City 122',
+    englishSlug: 'city-122',
+    region: 'عسير',
+    population: 230688,
+    coordinates: {
+      lat: 30.9310,
+      lng: 48.1676
+    }
+  },
+  {
+    _id: '123',
+    arabicName: 'مدينة 123',
+    englishName: 'City 123',
+    englishSlug: 'city-123',
+    region: 'حائل',
+    population: 68813,
+    coordinates: {
+      lat: 18.5361,
+      lng: 39.7318
+    }
+  },
+  {
+    _id: '124',
+    arabicName: 'مدينة 124',
+    englishName: 'City 124',
+    englishSlug: 'city-124',
+    region: 'عسير',
+    population: 216522,
+    coordinates: {
+      lat: 21.7112,
+      lng: 36.1551
+    }
+  },
+  {
+    _id: '125',
+    arabicName: 'مدينة 125',
+    englishName: 'City 125',
+    englishSlug: 'city-125',
+    region: 'تبوك',
+    population: 398190,
+    coordinates: {
+      lat: 28.1359,
+      lng: 52.3391
+    }
+  },
+  {
+    _id: '126',
+    arabicName: 'مدينة 126',
+    englishName: 'City 126',
+    englishSlug: 'city-126',
+    region: 'الباحة',
+    population: 99536,
+    coordinates: {
+      lat: 22.8590,
+      lng: 54.7598
+    }
+  },
+  {
+    _id: '127',
+    arabicName: 'مدينة 127',
+    englishName: 'City 127',
+    englishSlug: 'city-127',
+    region: 'الغربية',
+    population: 273582,
+    coordinates: {
+      lat: 26.5705,
+      lng: 42.6531
+    }
+  },
+  {
+    _id: '128',
+    arabicName: 'مدينة 128',
+    englishName: 'City 128',
+    englishSlug: 'city-128',
+    region: 'الوسطى',
+    population: 458712,
+    coordinates: {
+      lat: 20.0021,
+      lng: 38.6108
+    }
+  },
+  {
+    _id: '129',
+    arabicName: 'مدينة 129',
+    englishName: 'City 129',
+    englishSlug: 'city-129',
+    region: 'عسير',
+    population: 20440,
+    coordinates: {
+      lat: 19.7372,
+      lng: 45.9041
+    }
+  },
+  {
+    _id: '130',
+    arabicName: 'مدينة 130',
+    englishName: 'City 130',
+    englishSlug: 'city-130',
+    region: 'الباحة',
+    population: 133927,
+    coordinates: {
+      lat: 28.2439,
+      lng: 54.5052
+    }
+  },
+  {
+    _id: '131',
+    arabicName: 'مدينة 131',
+    englishName: 'City 131',
+    englishSlug: 'city-131',
+    region: 'الشمالية',
+    population: 266996,
+    coordinates: {
+      lat: 29.7598,
+      lng: 44.1433
+    }
+  },
+  {
+    _id: '132',
+    arabicName: 'مدينة 132',
+    englishName: 'City 132',
+    englishSlug: 'city-132',
+    region: 'الغربية',
+    population: 136349,
+    coordinates: {
+      lat: 26.3216,
+      lng: 53.1897
+    }
+  },
+  {
+    _id: '133',
+    arabicName: 'مدينة 133',
+    englishName: 'City 133',
+    englishSlug: 'city-133',
+    region: 'الجوف',
+    population: 340767,
+    coordinates: {
+      lat: 29.6807,
+      lng: 51.4995
+    }
+  },
+  {
+    _id: '134',
+    arabicName: 'مدينة 134',
+    englishName: 'City 134',
+    englishSlug: 'city-134',
+    region: 'القصيم',
+    population: 73465,
+    coordinates: {
+      lat: 26.1081,
+      lng: 45.0965
+    }
+  },
+  {
+    _id: '135',
+    arabicName: 'مدينة 135',
+    englishName: 'City 135',
+    englishSlug: 'city-135',
+    region: 'الجوف',
+    population: 146478,
+    coordinates: {
+      lat: 27.0596,
+      lng: 39.8320
+    }
+  },
+  {
+    _id: '136',
+    arabicName: 'مدينة 136',
+    englishName: 'City 136',
+    englishSlug: 'city-136',
+    region: 'الشمالية',
+    population: 368169,
+    coordinates: {
+      lat: 26.7224,
+      lng: 46.4655
+    }
+  },
+  {
+    _id: '137',
+    arabicName: 'مدينة 137',
+    englishName: 'City 137',
+    englishSlug: 'city-137',
+    region: 'الباحة',
+    population: 152350,
+    coordinates: {
+      lat: 23.9196,
+      lng: 38.0102
+    }
+  },
+  {
+    _id: '138',
+    arabicName: 'مدينة 138',
+    englishName: 'City 138',
+    englishSlug: 'city-138',
+    region: 'عسير',
+    population: 153424,
+    coordinates: {
+      lat: 27.8033,
+      lng: 38.3635
+    }
+  },
+  {
+    _id: '139',
+    arabicName: 'مدينة 139',
+    englishName: 'City 139',
+    englishSlug: 'city-139',
+    region: 'القصيم',
+    population: 236052,
+    coordinates: {
+      lat: 28.9820,
+      lng: 36.4061
+    }
+  },
+  {
+    _id: '140',
+    arabicName: 'مدينة 140',
+    englishName: 'City 140',
+    englishSlug: 'city-140',
+    region: 'الوسطى',
+    population: 432380,
+    coordinates: {
+      lat: 24.1015,
+      lng: 38.9807
+    }
+  },
+  {
+    _id: '141',
+    arabicName: 'مدينة 141',
+    englishName: 'City 141',
+    englishSlug: 'city-141',
+    region: 'القصيم',
+    population: 187825,
+    coordinates: {
+      lat: 30.1817,
+      lng: 37.5045
+    }
+  },
+  {
+    _id: '142',
+    arabicName: 'مدينة 142',
+    englishName: 'City 142',
+    englishSlug: 'city-142',
+    region: 'الغربية',
+    population: 101017,
+    coordinates: {
+      lat: 25.3991,
+      lng: 46.0991
+    }
+  },
+  {
+    _id: '143',
+    arabicName: 'مدينة 143',
+    englishName: 'City 143',
+    englishSlug: 'city-143',
+    region: 'الشمالية',
+    population: 153808,
+    coordinates: {
+      lat: 31.4981,
+      lng: 52.4755
+    }
+  },
+  {
+    _id: '144',
+    arabicName: 'مدينة 144',
+    englishName: 'City 144',
+    englishSlug: 'city-144',
+    region: 'تبوك',
+    population: 106089,
+    coordinates: {
+      lat: 18.0439,
+      lng: 41.5627
+    }
+  },
+  {
+    _id: '145',
+    arabicName: 'مدينة 145',
+    englishName: 'City 145',
+    englishSlug: 'city-145',
+    region: 'القصيم',
+    population: 465661,
+    coordinates: {
+      lat: 24.6448,
+      lng: 41.8689
+    }
+  },
+  {
+    _id: '146',
+    arabicName: 'مدينة 146',
+    englishName: 'City 146',
+    englishSlug: 'city-146',
+    region: 'الوسطى',
+    population: 356969,
+    coordinates: {
+      lat: 24.8110,
+      lng: 55.3338
+    }
+  },
+  {
+    _id: '147',
+    arabicName: 'مدينة 147',
+    englishName: 'City 147',
+    englishSlug: 'city-147',
+    region: 'الوسطى',
+    population: 279525,
+    coordinates: {
+      lat: 29.5646,
+      lng: 47.3875
+    }
+  },
+  {
+    _id: '148',
+    arabicName: 'مدينة 148',
+    englishName: 'City 148',
+    englishSlug: 'city-148',
+    region: 'الغربية',
+    population: 128906,
+    coordinates: {
+      lat: 24.3637,
+      lng: 51.0187
+    }
+  },
+  {
+    _id: '149',
+    arabicName: 'مدينة 149',
+    englishName: 'City 149',
+    englishSlug: 'city-149',
+    region: 'الجوف',
+    population: 151214,
+    coordinates: {
+      lat: 18.4677,
+      lng: 47.3128
+    }
+  },
+  {
+    _id: '150',
+    arabicName: 'مدينة 150',
+    englishName: 'City 150',
+    englishSlug: 'city-150',
+    region: 'القصيم',
+    population: 340003,
+    coordinates: {
+      lat: 19.6481,
+      lng: 41.3953
+    }
+  },
+  {
+    _id: '151',
+    arabicName: 'مدينة 151',
+    englishName: 'City 151',
+    englishSlug: 'city-151',
+    region: 'الجوف',
+    population: 16129,
+    coordinates: {
+      lat: 27.5596,
+      lng: 45.0553
+    }
+  },
+  {
+    _id: '152',
+    arabicName: 'مدينة 152',
+    englishName: 'City 152',
+    englishSlug: 'city-152',
+    region: 'الشرقية',
+    population: 105370,
+    coordinates: {
+      lat: 20.7786,
+      lng: 43.8503
+    }
+  },
+  {
+    _id: '153',
+    arabicName: 'مدينة 153',
+    englishName: 'City 153',
+    englishSlug: 'city-153',
+    region: 'نجران',
+    population: 276172,
+    coordinates: {
+      lat: 31.9140,
+      lng: 38.6292
+    }
+  },
+  {
+    _id: '154',
+    arabicName: 'مدينة 154',
+    englishName: 'City 154',
+    englishSlug: 'city-154',
+    region: 'الجوف',
+    population: 88775,
+    coordinates: {
+      lat: 20.9687,
+      lng: 47.4779
+    }
+  },
+  {
+    _id: '155',
+    arabicName: 'مدينة 155',
+    englishName: 'City 155',
+    englishSlug: 'city-155',
+    region: 'الجنوبية',
+    population: 463099,
+    coordinates: {
+      lat: 27.3806,
+      lng: 46.8969
+    }
+  },
+  {
+    _id: '156',
+    arabicName: 'مدينة 156',
+    englishName: 'City 156',
+    englishSlug: 'city-156',
+    region: 'تبوك',
+    population: 433099,
+    coordinates: {
+      lat: 23.6708,
+      lng: 53.5262
+    }
+  },
+  {
+    _id: '157',
+    arabicName: 'مدينة 157',
+    englishName: 'City 157',
+    englishSlug: 'city-157',
+    region: 'عسير',
+    population: 320750,
+    coordinates: {
+      lat: 23.3392,
+      lng: 47.3013
+    }
+  },
+  {
+    _id: '158',
+    arabicName: 'مدينة 158',
+    englishName: 'City 158',
+    englishSlug: 'city-158',
+    region: 'حائل',
+    population: 140043,
+    coordinates: {
+      lat: 23.5086,
+      lng: 44.0206
+    }
+  },
+  {
+    _id: '159',
+    arabicName: 'مدينة 159',
+    englishName: 'City 159',
+    englishSlug: 'city-159',
+    region: 'عسير',
+    population: 275802,
+    coordinates: {
+      lat: 23.8481,
+      lng: 42.8754
+    }
+  },
+  {
+    _id: '160',
+    arabicName: 'مدينة 160',
+    englishName: 'City 160',
+    englishSlug: 'city-160',
+    region: 'القصيم',
+    population: 418723,
+    coordinates: {
+      lat: 22.4971,
+      lng: 53.0719
+    }
+  },
+  {
+    _id: '161',
+    arabicName: 'مدينة 161',
+    englishName: 'City 161',
+    englishSlug: 'city-161',
+    region: 'القصيم',
+    population: 174949,
+    coordinates: {
+      lat: 20.1412,
+      lng: 50.5975
+    }
+  },
+  {
+    _id: '162',
+    arabicName: 'مدينة 162',
+    englishName: 'City 162',
+    englishSlug: 'city-162',
+    region: 'الباحة',
+    population: 120666,
+    coordinates: {
+      lat: 20.8667,
+      lng: 49.2042
+    }
+  },
+  {
+    _id: '163',
+    arabicName: 'مدينة 163',
+    englishName: 'City 163',
+    englishSlug: 'city-163',
+    region: 'القصيم',
+    population: 350319,
+    coordinates: {
+      lat: 20.4054,
+      lng: 39.2612
+    }
+  },
+  {
+    _id: '164',
+    arabicName: 'مدينة 164',
+    englishName: 'City 164',
+    englishSlug: 'city-164',
+    region: 'حائل',
+    population: 226249,
+    coordinates: {
+      lat: 26.4019,
+      lng: 41.4686
+    }
+  },
+  {
+    _id: '165',
+    arabicName: 'مدينة 165',
+    englishName: 'City 165',
+    englishSlug: 'city-165',
+    region: 'الشرقية',
+    population: 25091,
+    coordinates: {
+      lat: 28.2219,
+      lng: 38.5376
+    }
+  },
+  {
+    _id: '166',
+    arabicName: 'مدينة 166',
+    englishName: 'City 166',
+    englishSlug: 'city-166',
+    region: 'الجوف',
+    population: 291027,
+    coordinates: {
+      lat: 26.5809,
+      lng: 38.5154
+    }
+  },
+  {
+    _id: '167',
+    arabicName: 'مدينة 167',
+    englishName: 'City 167',
+    englishSlug: 'city-167',
+    region: 'الباحة',
+    population: 445967,
+    coordinates: {
+      lat: 30.1473,
+      lng: 39.2481
+    }
+  },
+  {
+    _id: '168',
+    arabicName: 'مدينة 168',
+    englishName: 'City 168',
+    englishSlug: 'city-168',
+    region: 'عسير',
+    population: 224129,
+    coordinates: {
+      lat: 29.0188,
+      lng: 44.2514
+    }
+  },
+  {
+    _id: '169',
+    arabicName: 'مدينة 169',
+    englishName: 'City 169',
+    englishSlug: 'city-169',
+    region: 'الشرقية',
+    population: 173020,
+    coordinates: {
+      lat: 18.6498,
+      lng: 38.2918
+    }
+  },
+  {
+    _id: '170',
+    arabicName: 'مدينة 170',
+    englishName: 'City 170',
+    englishSlug: 'city-170',
+    region: 'الجنوبية',
+    population: 466431,
+    coordinates: {
+      lat: 23.1386,
+      lng: 49.6768
+    }
+  },
+  {
+    _id: '171',
+    arabicName: 'مدينة 171',
+    englishName: 'City 171',
+    englishSlug: 'city-171',
+    region: 'الغربية',
+    population: 87644,
+    coordinates: {
+      lat: 30.9157,
+      lng: 55.7611
+    }
+  },
+  {
+    _id: '172',
+    arabicName: 'مدينة 172',
+    englishName: 'City 172',
+    englishSlug: 'city-172',
+    region: 'تبوك',
+    population: 159819,
+    coordinates: {
+      lat: 29.8494,
+      lng: 37.1704
+    }
+  },
+  {
+    _id: '173',
+    arabicName: 'مدينة 173',
+    englishName: 'City 173',
+    englishSlug: 'city-173',
+    region: 'الغربية',
+    population: 359143,
+    coordinates: {
+      lat: 28.9408,
+      lng: 36.3559
+    }
+  },
+  {
+    _id: '174',
+    arabicName: 'مدينة 174',
+    englishName: 'City 174',
+    englishSlug: 'city-174',
+    region: 'القصيم',
+    population: 32617,
+    coordinates: {
+      lat: 29.4668,
+      lng: 52.7167
+    }
+  },
+  {
+    _id: '175',
+    arabicName: 'مدينة 175',
+    englishName: 'City 175',
+    englishSlug: 'city-175',
+    region: 'الجنوبية',
+    population: 472185,
+    coordinates: {
+      lat: 25.5288,
+      lng: 38.6425
+    }
+  },
+  {
+    _id: '176',
+    arabicName: 'مدينة 176',
+    englishName: 'City 176',
+    englishSlug: 'city-176',
+    region: 'الغربية',
+    population: 87298,
+    coordinates: {
+      lat: 18.1996,
+      lng: 38.0776
+    }
+  },
+  {
+    _id: '177',
+    arabicName: 'مدينة 177',
+    englishName: 'City 177',
+    englishSlug: 'city-177',
+    region: 'الجنوبية',
+    population: 25190,
+    coordinates: {
+      lat: 26.4253,
+      lng: 41.0846
+    }
+  },
+  {
+    _id: '178',
+    arabicName: 'مدينة 178',
+    englishName: 'City 178',
+    englishSlug: 'city-178',
+    region: 'الجنوبية',
+    population: 276061,
+    coordinates: {
+      lat: 28.0012,
+      lng: 52.3854
+    }
+  },
+  {
+    _id: '179',
+    arabicName: 'مدينة 179',
+    englishName: 'City 179',
+    englishSlug: 'city-179',
+    region: 'القصيم',
+    population: 324934,
+    coordinates: {
+      lat: 20.1174,
+      lng: 43.5289
+    }
+  },
+  {
+    _id: '180',
+    arabicName: 'مدينة 180',
+    englishName: 'City 180',
+    englishSlug: 'city-180',
+    region: 'تبوك',
+    population: 186885,
+    coordinates: {
+      lat: 29.8198,
+      lng: 46.2973
+    }
+  },
+  {
+    _id: '181',
+    arabicName: 'مدينة 181',
+    englishName: 'City 181',
+    englishSlug: 'city-181',
+    region: 'الشمالية',
+    population: 95887,
+    coordinates: {
+      lat: 23.6963,
+      lng: 49.6475
+    }
+  },
+  {
+    _id: '182',
+    arabicName: 'مدينة 182',
+    englishName: 'City 182',
+    englishSlug: 'city-182',
+    region: 'نجران',
+    population: 34288,
+    coordinates: {
+      lat: 21.3313,
+      lng: 40.4501
+    }
+  },
+  {
+    _id: '183',
+    arabicName: 'مدينة 183',
+    englishName: 'City 183',
+    englishSlug: 'city-183',
+    region: 'عسير',
+    population: 29855,
+    coordinates: {
+      lat: 27.1279,
+      lng: 40.2604
+    }
+  },
+  {
+    _id: '184',
+    arabicName: 'مدينة 184',
+    englishName: 'City 184',
+    englishSlug: 'city-184',
+    region: 'عسير',
+    population: 271033,
+    coordinates: {
+      lat: 31.4736,
+      lng: 51.3030
+    }
+  },
+  {
+    _id: '185',
+    arabicName: 'مدينة 185',
+    englishName: 'City 185',
+    englishSlug: 'city-185',
+    region: 'الجوف',
+    population: 303533,
+    coordinates: {
+      lat: 19.9887,
+      lng: 44.3174
+    }
+  },
+  {
+    _id: '186',
+    arabicName: 'مدينة 186',
+    englishName: 'City 186',
+    englishSlug: 'city-186',
+    region: 'الشمالية',
+    population: 106033,
+    coordinates: {
+      lat: 20.9933,
+      lng: 39.5790
+    }
+  },
+  {
+    _id: '187',
+    arabicName: 'مدينة 187',
+    englishName: 'City 187',
+    englishSlug: 'city-187',
+    region: 'الباحة',
+    population: 334761,
+    coordinates: {
+      lat: 21.2954,
+      lng: 53.4263
+    }
+  },
+  {
+    _id: '188',
+    arabicName: 'مدينة 188',
+    englishName: 'City 188',
+    englishSlug: 'city-188',
+    region: 'حائل',
+    population: 203938,
+    coordinates: {
+      lat: 19.9579,
+      lng: 47.5353
+    }
+  },
+  {
+    _id: '189',
+    arabicName: 'مدينة 189',
+    englishName: 'City 189',
+    englishSlug: 'city-189',
+    region: 'الشرقية',
+    population: 468089,
+    coordinates: {
+      lat: 21.7050,
+      lng: 41.0099
+    }
+  },
+  {
+    _id: '190',
+    arabicName: 'مدينة 190',
+    englishName: 'City 190',
+    englishSlug: 'city-190',
+    region: 'الشرقية',
+    population: 295600,
+    coordinates: {
+      lat: 20.8780,
+      lng: 40.9083
+    }
+  },
+  {
+    _id: '191',
+    arabicName: 'مدينة 191',
+    englishName: 'City 191',
+    englishSlug: 'city-191',
+    region: 'عسير',
+    population: 193899,
+    coordinates: {
+      lat: 19.7814,
+      lng: 44.1413
+    }
+  },
+  {
+    _id: '192',
+    arabicName: 'مدينة 192',
+    englishName: 'City 192',
+    englishSlug: 'city-192',
+    region: 'جازان',
+    population: 300977,
+    coordinates: {
+      lat: 21.0044,
+      lng: 43.4324
+    }
+  },
+  {
+    _id: '193',
+    arabicName: 'مدينة 193',
+    englishName: 'City 193',
+    englishSlug: 'city-193',
+    region: 'الغربية',
+    population: 155771,
+    coordinates: {
+      lat: 26.7020,
+      lng: 43.8463
+    }
+  },
+  {
+    _id: '194',
+    arabicName: 'مدينة 194',
+    englishName: 'City 194',
+    englishSlug: 'city-194',
+    region: 'الباحة',
+    population: 74900,
+    coordinates: {
+      lat: 22.9606,
+      lng: 51.1863
+    }
+  },
+  {
+    _id: '195',
+    arabicName: 'مدينة 195',
+    englishName: 'City 195',
+    englishSlug: 'city-195',
+    region: 'الجنوبية',
+    population: 426185,
+    coordinates: {
+      lat: 25.2077,
+      lng: 45.2199
+    }
+  },
+  {
+    _id: '196',
+    arabicName: 'مدينة 196',
+    englishName: 'City 196',
+    englishSlug: 'city-196',
+    region: 'الشرقية',
+    population: 300907,
+    coordinates: {
+      lat: 31.9020,
+      lng: 52.9578
+    }
+  },
+  {
+    _id: '197',
+    arabicName: 'مدينة 197',
+    englishName: 'City 197',
+    englishSlug: 'city-197',
+    region: 'القصيم',
+    population: 226809,
+    coordinates: {
+      lat: 31.5253,
+      lng: 55.1503
+    }
+  },
+  {
+    _id: '198',
+    arabicName: 'مدينة 198',
+    englishName: 'City 198',
+    englishSlug: 'city-198',
+    region: 'الوسطى',
+    population: 103029,
+    coordinates: {
+      lat: 19.1688,
+      lng: 37.1167
+    }
+  },
+  {
+    _id: '199',
+    arabicName: 'مدينة 199',
+    englishName: 'City 199',
+    englishSlug: 'city-199',
+    region: 'الشمالية',
+    population: 482302,
+    coordinates: {
+      lat: 19.0152,
+      lng: 50.9390
+    }
+  },
+  {
+    _id: '200',
+    arabicName: 'مدينة 200',
+    englishName: 'City 200',
+    englishSlug: 'city-200',
+    region: 'الجوف',
+    population: 120594,
+    coordinates: {
+      lat: 28.5825,
+      lng: 36.4967
+    }
+  },
+  {
+    _id: '201',
+    arabicName: 'مدينة 201',
+    englishName: 'City 201',
+    englishSlug: 'city-201',
+    region: 'الجوف',
+    population: 165892,
+    coordinates: {
+      lat: 28.6795,
+      lng: 50.5293
+    }
+  },
+  {
+    _id: '202',
+    arabicName: 'مدينة 202',
+    englishName: 'City 202',
+    englishSlug: 'city-202',
+    region: 'جازان',
+    population: 128164,
+    coordinates: {
+      lat: 27.7303,
+      lng: 53.2140
+    }
+  },
+  {
+    _id: '203',
+    arabicName: 'مدينة 203',
+    englishName: 'City 203',
+    englishSlug: 'city-203',
+    region: 'الجوف',
+    population: 224246,
+    coordinates: {
+      lat: 29.7516,
+      lng: 41.2921
+    }
+  },
+  {
+    _id: '204',
+    arabicName: 'مدينة 204',
+    englishName: 'City 204',
+    englishSlug: 'city-204',
+    region: 'القصيم',
+    population: 376216,
+    coordinates: {
+      lat: 18.8390,
+      lng: 51.9382
+    }
+  },
+  {
+    _id: '205',
+    arabicName: 'مدينة 205',
+    englishName: 'City 205',
+    englishSlug: 'city-205',
+    region: 'تبوك',
+    population: 29684,
+    coordinates: {
+      lat: 29.3532,
+      lng: 42.5713
+    }
+  },
+  {
+    _id: '206',
+    arabicName: 'مدينة 206',
+    englishName: 'City 206',
+    englishSlug: 'city-206',
+    region: 'الشرقية',
+    population: 38069,
+    coordinates: {
+      lat: 29.8373,
+      lng: 50.7858
+    }
+  },
+  {
+    _id: '207',
+    arabicName: 'مدينة 207',
+    englishName: 'City 207',
+    englishSlug: 'city-207',
+    region: 'الباحة',
+    population: 13286,
+    coordinates: {
+      lat: 24.5375,
+      lng: 51.3397
+    }
+  },
+  {
+    _id: '208',
+    arabicName: 'مدينة 208',
+    englishName: 'City 208',
+    englishSlug: 'city-208',
+    region: 'الجنوبية',
+    population: 305570,
+    coordinates: {
+      lat: 24.5180,
+      lng: 49.2855
+    }
+  },
+  {
+    _id: '209',
+    arabicName: 'مدينة 209',
+    englishName: 'City 209',
+    englishSlug: 'city-209',
+    region: 'الباحة',
+    population: 81979,
+    coordinates: {
+      lat: 27.1560,
+      lng: 36.0044
+    }
+  },
+  {
+    _id: '210',
+    arabicName: 'مدينة 210',
+    englishName: 'City 210',
+    englishSlug: 'city-210',
+    region: 'الوسطى',
+    population: 306329,
+    coordinates: {
+      lat: 31.5050,
+      lng: 54.9581
+    }
+  },
+  {
+    _id: '211',
+    arabicName: 'مدينة 211',
+    englishName: 'City 211',
+    englishSlug: 'city-211',
+    region: 'القصيم',
+    population: 245210,
+    coordinates: {
+      lat: 30.5780,
+      lng: 44.2775
+    }
+  },
+  {
+    _id: '212',
+    arabicName: 'مدينة 212',
+    englishName: 'City 212',
+    englishSlug: 'city-212',
+    region: 'نجران',
+    population: 285866,
+    coordinates: {
+      lat: 21.1736,
+      lng: 38.6258
+    }
+  },
+  {
+    _id: '213',
+    arabicName: 'مدينة 213',
+    englishName: 'City 213',
+    englishSlug: 'city-213',
+    region: 'الجوف',
+    population: 175622,
+    coordinates: {
+      lat: 28.0790,
+      lng: 52.5200
+    }
+  },
+  {
+    _id: '214',
+    arabicName: 'مدينة 214',
+    englishName: 'City 214',
+    englishSlug: 'city-214',
+    region: 'الشمالية',
+    population: 145815,
+    coordinates: {
+      lat: 27.9783,
+      lng: 37.6936
+    }
+  },
+  {
+    _id: '215',
+    arabicName: 'مدينة 215',
+    englishName: 'City 215',
+    englishSlug: 'city-215',
+    region: 'الجوف',
+    population: 400225,
+    coordinates: {
+      lat: 24.7030,
+      lng: 37.2597
+    }
+  },
+  {
+    _id: '216',
+    arabicName: 'مدينة 216',
+    englishName: 'City 216',
+    englishSlug: 'city-216',
+    region: 'الجنوبية',
+    population: 446460,
+    coordinates: {
+      lat: 31.8810,
+      lng: 52.5079
+    }
+  },
+  {
+    _id: '217',
+    arabicName: 'مدينة 217',
+    englishName: 'City 217',
+    englishSlug: 'city-217',
+    region: 'تبوك',
+    population: 165674,
+    coordinates: {
+      lat: 20.3326,
+      lng: 41.6438
+    }
+  },
+  {
+    _id: '218',
+    arabicName: 'مدينة 218',
+    englishName: 'City 218',
+    englishSlug: 'city-218',
+    region: 'جازان',
+    population: 126722,
+    coordinates: {
+      lat: 21.0159,
+      lng: 49.2834
+    }
+  },
+  {
+    _id: '219',
+    arabicName: 'مدينة 219',
+    englishName: 'City 219',
+    englishSlug: 'city-219',
+    region: 'الجوف',
+    population: 229341,
+    coordinates: {
+      lat: 19.4379,
+      lng: 44.0471
+    }
+  },
+  {
+    _id: '220',
+    arabicName: 'مدينة 220',
+    englishName: 'City 220',
+    englishSlug: 'city-220',
+    region: 'الباحة',
+    population: 272723,
+    coordinates: {
+      lat: 28.6417,
+      lng: 39.8132
+    }
+  },
+  {
+    _id: '221',
+    arabicName: 'مدينة 221',
+    englishName: 'City 221',
+    englishSlug: 'city-221',
+    region: 'الغربية',
+    population: 95289,
+    coordinates: {
+      lat: 20.5843,
+      lng: 55.0441
+    }
+  },
+  {
+    _id: '222',
+    arabicName: 'مدينة 222',
+    englishName: 'City 222',
+    englishSlug: 'city-222',
+    region: 'القصيم',
+    population: 424374,
+    coordinates: {
+      lat: 26.7677,
+      lng: 41.3427
+    }
+  },
+  {
+    _id: '223',
+    arabicName: 'مدينة 223',
+    englishName: 'City 223',
+    englishSlug: 'city-223',
+    region: 'الشرقية',
+    population: 34610,
+    coordinates: {
+      lat: 26.6441,
+      lng: 48.0270
+    }
+  },
+  {
+    _id: '224',
+    arabicName: 'مدينة 224',
+    englishName: 'City 224',
+    englishSlug: 'city-224',
+    region: 'الباحة',
+    population: 281315,
+    coordinates: {
+      lat: 29.5949,
+      lng: 37.0976
+    }
+  },
+  {
+    _id: '225',
+    arabicName: 'مدينة 225',
+    englishName: 'City 225',
+    englishSlug: 'city-225',
+    region: 'الوسطى',
+    population: 308018,
+    coordinates: {
+      lat: 27.9741,
+      lng: 53.7339
+    }
+  },
+  {
+    _id: '226',
+    arabicName: 'مدينة 226',
+    englishName: 'City 226',
+    englishSlug: 'city-226',
+    region: 'الجوف',
+    population: 344147,
+    coordinates: {
+      lat: 20.9086,
+      lng: 49.9698
+    }
+  },
+  {
+    _id: '227',
+    arabicName: 'مدينة 227',
+    englishName: 'City 227',
+    englishSlug: 'city-227',
+    region: 'جازان',
+    population: 307076,
+    coordinates: {
+      lat: 21.6106,
+      lng: 42.2400
+    }
+  },
+  {
+    _id: '228',
+    arabicName: 'مدينة 228',
+    englishName: 'City 228',
+    englishSlug: 'city-228',
+    region: 'جازان',
+    population: 230603,
+    coordinates: {
+      lat: 30.3436,
+      lng: 54.2563
+    }
+  },
+  {
+    _id: '229',
+    arabicName: 'مدينة 229',
+    englishName: 'City 229',
+    englishSlug: 'city-229',
+    region: 'جازان',
+    population: 175422,
+    coordinates: {
+      lat: 30.5904,
+      lng: 42.9293
+    }
+  },
+  {
+    _id: '230',
+    arabicName: 'مدينة 230',
+    englishName: 'City 230',
+    englishSlug: 'city-230',
+    region: 'الشرقية',
+    population: 498160,
+    coordinates: {
+      lat: 25.4478,
+      lng: 55.2556
+    }
+  },
+  {
+    _id: '231',
+    arabicName: 'مدينة 231',
+    englishName: 'City 231',
+    englishSlug: 'city-231',
+    region: 'الغربية',
+    population: 197908,
+    coordinates: {
+      lat: 20.6160,
+      lng: 55.0802
+    }
+  },
+  {
+    _id: '232',
+    arabicName: 'مدينة 232',
+    englishName: 'City 232',
+    englishSlug: 'city-232',
+    region: 'جازان',
+    population: 254625,
+    coordinates: {
+      lat: 22.9339,
+      lng: 43.0495
+    }
+  },
+  {
+    _id: '233',
+    arabicName: 'مدينة 233',
+    englishName: 'City 233',
+    englishSlug: 'city-233',
+    region: 'الباحة',
+    population: 296208,
+    coordinates: {
+      lat: 28.8189,
+      lng: 46.6148
+    }
+  },
+  {
+    _id: '234',
+    arabicName: 'مدينة 234',
+    englishName: 'City 234',
+    englishSlug: 'city-234',
+    region: 'الشمالية',
+    population: 412492,
+    coordinates: {
+      lat: 20.3961,
+      lng: 51.3102
+    }
+  },
+  {
+    _id: '235',
+    arabicName: 'مدينة 235',
+    englishName: 'City 235',
+    englishSlug: 'city-235',
+    region: 'الجوف',
+    population: 74036,
+    coordinates: {
+      lat: 31.3478,
+      lng: 42.2399
+    }
+  },
+  {
+    _id: '236',
+    arabicName: 'مدينة 236',
+    englishName: 'City 236',
+    englishSlug: 'city-236',
+    region: 'الوسطى',
+    population: 355686,
+    coordinates: {
+      lat: 18.2747,
+      lng: 48.0493
+    }
+  },
+  {
+    _id: '237',
+    arabicName: 'مدينة 237',
+    englishName: 'City 237',
+    englishSlug: 'city-237',
+    region: 'الشرقية',
+    population: 248239,
+    coordinates: {
+      lat: 26.0081,
+      lng: 51.0582
+    }
+  },
+  {
+    _id: '238',
+    arabicName: 'مدينة 238',
+    englishName: 'City 238',
+    englishSlug: 'city-238',
+    region: 'تبوك',
+    population: 73893,
+    coordinates: {
+      lat: 26.4204,
+      lng: 54.7494
+    }
+  },
+  {
+    _id: '239',
+    arabicName: 'مدينة 239',
+    englishName: 'City 239',
+    englishSlug: 'city-239',
+    region: 'حائل',
+    population: 299944,
+    coordinates: {
+      lat: 24.7498,
+      lng: 40.1779
+    }
+  },
+  {
+    _id: '240',
+    arabicName: 'مدينة 240',
+    englishName: 'City 240',
+    englishSlug: 'city-240',
+    region: 'الشرقية',
+    population: 143195,
+    coordinates: {
+      lat: 27.2241,
+      lng: 47.0555
+    }
+  },
+  {
+    _id: '241',
+    arabicName: 'مدينة 241',
+    englishName: 'City 241',
+    englishSlug: 'city-241',
+    region: 'الشرقية',
+    population: 108166,
+    coordinates: {
+      lat: 24.3708,
+      lng: 39.0012
+    }
+  },
+  {
+    _id: '242',
+    arabicName: 'مدينة 242',
+    englishName: 'City 242',
+    englishSlug: 'city-242',
+    region: 'نجران',
+    population: 460946,
+    coordinates: {
+      lat: 30.3428,
+      lng: 50.3150
+    }
+  },
+  {
+    _id: '243',
+    arabicName: 'مدينة 243',
+    englishName: 'City 243',
+    englishSlug: 'city-243',
+    region: 'الوسطى',
+    population: 204567,
+    coordinates: {
+      lat: 23.0942,
+      lng: 39.4693
+    }
+  },
+  {
+    _id: '244',
+    arabicName: 'مدينة 244',
+    englishName: 'City 244',
+    englishSlug: 'city-244',
+    region: 'حائل',
+    population: 39203,
+    coordinates: {
+      lat: 18.9092,
+      lng: 47.8674
+    }
+  },
+  {
+    _id: '245',
+    arabicName: 'مدينة 245',
+    englishName: 'City 245',
+    englishSlug: 'city-245',
+    region: 'نجران',
+    population: 395852,
+    coordinates: {
+      lat: 26.7365,
+      lng: 39.2506
+    }
+  },
+  {
+    _id: '246',
+    arabicName: 'مدينة 246',
+    englishName: 'City 246',
+    englishSlug: 'city-246',
+    region: 'الغربية',
+    population: 16935,
+    coordinates: {
+      lat: 26.1756,
+      lng: 55.1948
+    }
+  },
+  {
+    _id: '247',
+    arabicName: 'مدينة 247',
+    englishName: 'City 247',
+    englishSlug: 'city-247',
+    region: 'الغربية',
+    population: 202521,
+    coordinates: {
+      lat: 23.0469,
+      lng: 47.5039
+    }
+  },
+  {
+    _id: '248',
+    arabicName: 'مدينة 248',
+    englishName: 'City 248',
+    englishSlug: 'city-248',
+    region: 'الشمالية',
+    population: 192104,
+    coordinates: {
+      lat: 21.6392,
+      lng: 49.3201
+    }
+  },
+  {
+    _id: '249',
+    arabicName: 'مدينة 249',
+    englishName: 'City 249',
+    englishSlug: 'city-249',
+    region: 'الشمالية',
+    population: 114217,
+    coordinates: {
+      lat: 27.2686,
+      lng: 54.4617
+    }
+  },
+  {
+    _id: '250',
+    arabicName: 'مدينة 250',
+    englishName: 'City 250',
+    englishSlug: 'city-250',
+    region: 'الشمالية',
+    population: 224633,
+    coordinates: {
+      lat: 23.5743,
+      lng: 40.8040
+    }
+  },
+  {
+    _id: '251',
+    arabicName: 'مدينة 251',
+    englishName: 'City 251',
+    englishSlug: 'city-251',
+    region: 'القصيم',
+    population: 383604,
+    coordinates: {
+      lat: 28.5216,
+      lng: 40.1850
+    }
+  },
+  {
+    _id: '252',
+    arabicName: 'مدينة 252',
+    englishName: 'City 252',
+    englishSlug: 'city-252',
+    region: 'الشمالية',
+    population: 252603,
+    coordinates: {
+      lat: 28.4997,
+      lng: 46.7613
+    }
+  },
+  {
+    _id: '253',
+    arabicName: 'مدينة 253',
+    englishName: 'City 253',
+    englishSlug: 'city-253',
+    region: 'الجوف',
+    population: 312560,
+    coordinates: {
+      lat: 21.0467,
+      lng: 42.1239
+    }
+  },
+  {
+    _id: '254',
+    arabicName: 'مدينة 254',
+    englishName: 'City 254',
+    englishSlug: 'city-254',
+    region: 'الوسطى',
+    population: 230388,
+    coordinates: {
+      lat: 23.3958,
+      lng: 45.5677
+    }
+  },
+  {
+    _id: '255',
+    arabicName: 'مدينة 255',
+    englishName: 'City 255',
+    englishSlug: 'city-255',
+    region: 'الباحة',
+    population: 471755,
+    coordinates: {
+      lat: 30.6154,
+      lng: 53.8235
+    }
+  },
+  {
+    _id: '256',
+    arabicName: 'مدينة 256',
+    englishName: 'City 256',
+    englishSlug: 'city-256',
+    region: 'الجنوبية',
+    population: 306214,
+    coordinates: {
+      lat: 21.3372,
+      lng: 43.9164
+    }
+  },
+  {
+    _id: '257',
+    arabicName: 'مدينة 257',
+    englishName: 'City 257',
+    englishSlug: 'city-257',
+    region: 'الجنوبية',
+    population: 205358,
+    coordinates: {
+      lat: 31.6683,
+      lng: 39.8302
+    }
+  },
+  {
+    _id: '258',
+    arabicName: 'مدينة 258',
+    englishName: 'City 258',
+    englishSlug: 'city-258',
+    region: 'الجوف',
+    population: 435184,
+    coordinates: {
+      lat: 23.6945,
+      lng: 52.9598
+    }
+  },
+  {
+    _id: '259',
+    arabicName: 'مدينة 259',
+    englishName: 'City 259',
+    englishSlug: 'city-259',
+    region: 'الشرقية',
+    population: 65686,
+    coordinates: {
+      lat: 29.5511,
+      lng: 54.2077
+    }
+  },
+  {
+    _id: '260',
+    arabicName: 'مدينة 260',
+    englishName: 'City 260',
+    englishSlug: 'city-260',
+    region: 'الشمالية',
+    population: 452907,
+    coordinates: {
+      lat: 26.3562,
+      lng: 38.2181
+    }
+  },
+  {
+    _id: '261',
+    arabicName: 'مدينة 261',
+    englishName: 'City 261',
+    englishSlug: 'city-261',
+    region: 'الجوف',
+    population: 471214,
+    coordinates: {
+      lat: 23.6849,
+      lng: 55.7862
+    }
+  },
+  {
+    _id: '262',
+    arabicName: 'مدينة 262',
+    englishName: 'City 262',
+    englishSlug: 'city-262',
+    region: 'القصيم',
+    population: 262467,
+    coordinates: {
+      lat: 23.8152,
+      lng: 50.2204
+    }
+  },
+  {
+    _id: '263',
+    arabicName: 'مدينة 263',
+    englishName: 'City 263',
+    englishSlug: 'city-263',
+    region: 'الوسطى',
+    population: 91482,
+    coordinates: {
+      lat: 27.5017,
+      lng: 46.2088
+    }
+  },
+  {
+    _id: '264',
+    arabicName: 'مدينة 264',
+    englishName: 'City 264',
+    englishSlug: 'city-264',
+    region: 'الشرقية',
+    population: 485716,
+    coordinates: {
+      lat: 21.7183,
+      lng: 40.5006
+    }
+  },
+  {
+    _id: '265',
+    arabicName: 'مدينة 265',
+    englishName: 'City 265',
+    englishSlug: 'city-265',
+    region: 'تبوك',
+    population: 122161,
+    coordinates: {
+      lat: 22.1361,
+      lng: 41.9895
+    }
+  },
+  {
+    _id: '266',
+    arabicName: 'مدينة 266',
+    englishName: 'City 266',
+    englishSlug: 'city-266',
+    region: 'الباحة',
+    population: 108355,
+    coordinates: {
+      lat: 25.0333,
+      lng: 41.3710
+    }
+  },
+  {
+    _id: '267',
+    arabicName: 'مدينة 267',
+    englishName: 'City 267',
+    englishSlug: 'city-267',
+    region: 'القصيم',
+    population: 319108,
+    coordinates: {
+      lat: 25.0097,
+      lng: 55.3552
+    }
+  },
+  {
+    _id: '268',
+    arabicName: 'مدينة 268',
+    englishName: 'City 268',
+    englishSlug: 'city-268',
+    region: 'الجنوبية',
+    population: 402823,
+    coordinates: {
+      lat: 27.4972,
+      lng: 36.1185
+    }
+  },
+  {
+    _id: '269',
+    arabicName: 'مدينة 269',
+    englishName: 'City 269',
+    englishSlug: 'city-269',
+    region: 'الوسطى',
+    population: 38606,
+    coordinates: {
+      lat: 20.7591,
+      lng: 54.1799
+    }
+  },
+  {
+    _id: '270',
+    arabicName: 'مدينة 270',
+    englishName: 'City 270',
+    englishSlug: 'city-270',
+    region: 'جازان',
+    population: 205193,
+    coordinates: {
+      lat: 27.6814,
+      lng: 42.9732
+    }
+  },
+  {
+    _id: '271',
+    arabicName: 'مدينة 271',
+    englishName: 'City 271',
+    englishSlug: 'city-271',
+    region: 'حائل',
+    population: 262901,
+    coordinates: {
+      lat: 24.3274,
+      lng: 51.9526
+    }
+  },
+  {
+    _id: '272',
+    arabicName: 'مدينة 272',
+    englishName: 'City 272',
+    englishSlug: 'city-272',
+    region: 'الباحة',
+    population: 74460,
+    coordinates: {
+      lat: 19.4540,
+      lng: 42.9962
+    }
+  },
+  {
+    _id: '273',
+    arabicName: 'مدينة 273',
+    englishName: 'City 273',
+    englishSlug: 'city-273',
+    region: 'الشمالية',
+    population: 453269,
+    coordinates: {
+      lat: 26.1387,
+      lng: 43.5420
+    }
+  },
+  {
+    _id: '274',
+    arabicName: 'مدينة 274',
+    englishName: 'City 274',
+    englishSlug: 'city-274',
+    region: 'الشمالية',
+    population: 150071,
+    coordinates: {
+      lat: 23.8349,
+      lng: 53.9503
+    }
+  },
+  {
+    _id: '275',
+    arabicName: 'مدينة 275',
+    englishName: 'City 275',
+    englishSlug: 'city-275',
+    region: 'الجنوبية',
+    population: 375910,
+    coordinates: {
+      lat: 20.9098,
+      lng: 42.8266
+    }
+  },
+  {
+    _id: '276',
+    arabicName: 'مدينة 276',
+    englishName: 'City 276',
+    englishSlug: 'city-276',
+    region: 'الوسطى',
+    population: 169497,
+    coordinates: {
+      lat: 30.9789,
+      lng: 38.5874
+    }
+  },
+  {
+    _id: '277',
+    arabicName: 'مدينة 277',
+    englishName: 'City 277',
+    englishSlug: 'city-277',
+    region: 'نجران',
+    population: 238972,
+    coordinates: {
+      lat: 27.3274,
+      lng: 54.5080
+    }
+  },
+  {
+    _id: '278',
+    arabicName: 'مدينة 278',
+    englishName: 'City 278',
+    englishSlug: 'city-278',
+    region: 'حائل',
+    population: 434404,
+    coordinates: {
+      lat: 18.2698,
+      lng: 36.1123
+    }
+  },
+  {
+    _id: '279',
+    arabicName: 'مدينة 279',
+    englishName: 'City 279',
+    englishSlug: 'city-279',
+    region: 'تبوك',
+    population: 491980,
+    coordinates: {
+      lat: 23.7261,
+      lng: 52.6077
+    }
+  },
+  {
+    _id: '280',
+    arabicName: 'مدينة 280',
+    englishName: 'City 280',
+    englishSlug: 'city-280',
+    region: 'حائل',
+    population: 306050,
+    coordinates: {
+      lat: 30.2692,
+      lng: 39.4171
+    }
+  },
+  {
+    _id: '281',
+    arabicName: 'مدينة 281',
+    englishName: 'City 281',
+    englishSlug: 'city-281',
+    region: 'الشمالية',
+    population: 223735,
+    coordinates: {
+      lat: 23.1420,
+      lng: 47.1571
+    }
+  },
+  {
+    _id: '282',
+    arabicName: 'مدينة 282',
+    englishName: 'City 282',
+    englishSlug: 'city-282',
+    region: 'نجران',
+    population: 320461,
+    coordinates: {
+      lat: 22.9948,
+      lng: 43.0614
+    }
+  },
+  {
+    _id: '283',
+    arabicName: 'مدينة 283',
+    englishName: 'City 283',
+    englishSlug: 'city-283',
+    region: 'الشمالية',
+    population: 67653,
+    coordinates: {
+      lat: 23.0248,
+      lng: 40.5886
+    }
+  },
+  {
+    _id: '284',
+    arabicName: 'مدينة 284',
+    englishName: 'City 284',
+    englishSlug: 'city-284',
+    region: 'الباحة',
+    population: 333340,
+    coordinates: {
+      lat: 26.6363,
+      lng: 48.5823
+    }
+  },
+  {
+    _id: '285',
+    arabicName: 'مدينة 285',
+    englishName: 'City 285',
+    englishSlug: 'city-285',
+    region: 'الغربية',
+    population: 112294,
+    coordinates: {
+      lat: 18.7034,
+      lng: 36.3091
+    }
+  },
+  {
+    _id: '286',
+    arabicName: 'مدينة 286',
+    englishName: 'City 286',
+    englishSlug: 'city-286',
+    region: 'الجنوبية',
+    population: 51354,
+    coordinates: {
+      lat: 29.9147,
+      lng: 38.1478
+    }
+  },
+  {
+    _id: '287',
+    arabicName: 'مدينة 287',
+    englishName: 'City 287',
+    englishSlug: 'city-287',
+    region: 'عسير',
+    population: 104457,
+    coordinates: {
+      lat: 18.5170,
+      lng: 47.0219
+    }
+  }
+];

@@ -1,0 +1,49 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+.env.vercel
+vercel-env-vars.txt
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+.env
+
+# Large blog images
+public/images/blog/cheerful-muslim-family-holding-moving-supplies-in-2024-12-13-01-54-09-utc.jpg
+public/images/blog/group-of-diversity-warehouse-worker-meeting-and-br-2024-10-18-09-28-08-utc.jpg
+public/images/blog/happy-muslim-family-holding-moving-supplies-in-the-2023-11-27-05-21-46-utc.jpg
+public/images/blog/joyful-middle-eastern-family-having-fun-while-unpa-2023-11-27-05-29-52-utc.jpg
+public/images/blog/logistics-manager-controlling-truck-driver-schedul-2023-11-27-04-59-13-utc.jpg
+public/images/blog/loving-arab-family-unpacking-belongings-from-paper-2024-12-04-18-44-10-utc.jpg
+public/images/blog/workers-of-moving-company-in-uniforms-carefully-packing-and-assembling-furniture-SBI-351628450.jpg
+public/images/blog/workers-of-moving-company-in-uniforms-carefully-packing-furniture-of-client-movers-hel-SBI-350494139.jpg
