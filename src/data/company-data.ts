@@ -88,7 +88,7 @@ export const companies: CompanyData[] = [
     serviceTypes: ['furniture-moving', 'moving-with-assembly', 'moving-with-packaging'],
     rating: 4.7,
     reviews: 230,
-    phone: '0500000000',
+    phone: '+966 54 365 4700',
     address: 'جدة، المملكة العربية السعودية',
     featured: true,
     active: true
@@ -103,7 +103,7 @@ export const companies: CompanyData[] = [
     serviceTypes: ['filipino-labor-moving', 'moving-with-assembly', 'moving-with-packaging'],
     rating: 4.9,
     reviews: 175,
-    phone: '0500000003',
+    phone: '+966 54 365 4700',
     address: 'حي العليا، الرياض، المملكة العربية السعودية',
     featured: true,
     active: true
@@ -118,7 +118,7 @@ export const companies: CompanyData[] = [
     serviceTypes: ['furniture-moving', 'moving-with-assembly', 'moving-with-packaging', 'moving-with-storage'],
     rating: 5.0,
     reviews: 82,
-    phone: '0500000000',
+    phone: '+966 54 365 4700',
     address: 'الرياض، المملكة العربية السعودية',
     featured: true,
     active: true
@@ -133,7 +133,7 @@ export const companies: CompanyData[] = [
     serviceTypes: ['furniture-moving', 'express-moving', 'safe-moving'],
     rating: 4.5,
     reviews: 120,
-    phone: '0500000001',
+    phone: '+966 54 365 4700',
     address: 'حي الروضة، جدة، المملكة العربية السعودية',
     active: true
   },
@@ -147,7 +147,7 @@ export const companies: CompanyData[] = [
     serviceTypes: ['furniture-moving', 'house-moving', 'office-moving', 'moving-with-assembly'],
     rating: 4.8,
     reviews: 150,
-    phone: '0500000002',
+    phone: '+966 54 365 4700',
     address: 'حي النخيل، الرياض، المملكة العربية السعودية',
     active: true
   }

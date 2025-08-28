@@ -20,7 +20,7 @@ async function getMockMovingCompanies() {
       rating: 4.8,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'نقل دولي'],
-      contactNumber: '0501234567'
+      contactNumber: '+966 54 365 4700'
     },
     {
       id: '2',
@@ -29,7 +29,7 @@ async function getMockMovingCompanies() {
       rating: 4.5,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'تخزين'],
-      contactNumber: '0551234567'
+      contactNumber: '+966 54 365 4700'
     },
     {
       id: '3',
@@ -38,7 +38,7 @@ async function getMockMovingCompanies() {
       rating: 4.3,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'نقل داخلي'],
-      contactNumber: '0561234567'
+      contactNumber: '+966 54 365 4700'
     },
     {
       id: '4',
@@ -47,7 +47,7 @@ async function getMockMovingCompanies() {
       rating: 4.6,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'خدمات التنظيف'],
-      contactNumber: '0571234567'
+      contactNumber: '+966 54 365 4700'
     },
     {
       id: '5',
@@ -56,7 +56,7 @@ async function getMockMovingCompanies() {
       rating: 4.7,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'تأمين ضد الكسر'],
-      contactNumber: '0581234567'
+      contactNumber: '+966 54 365 4700'
     },
     {
       id: '6',
@@ -65,7 +65,7 @@ async function getMockMovingCompanies() {
       rating: 4.2,
       imageUrl: '/images/placeholder-company.jpg',
       services: ['فك وتركيب', 'تغليف', 'خدمات متكاملة'],
-      contactNumber: '0591234567'
+      contactNumber: '+966 54 365 4700'
     },
   ];
 }

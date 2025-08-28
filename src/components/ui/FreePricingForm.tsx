@@ -31,15 +31,15 @@ export default function FreePricingForm({ initialCitySlug, onFormSubmitted }: Fr
         
         <div className="flex justify-center flex-wrap gap-4 mt-6">
           <a 
-            href="tel:0583316102" 
+            href="tel:+966543654700" 
             className="flex items-center bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition-colors"
           >
             <PhoneIcon className="h-6 w-6 ml-2" />
-            <span className="text-lg font-bold">اتصل الآن: 0583316102</span>
+            <span className="text-lg font-bold">اتصل الآن: +966 54 365 4700</span>
           </a>
           
           <a 
-            href="https://wa.me/966583316102" 
+            href="https://wa.me/966543654700?text=السلام عليكم، أريد الاستفسار عن خدمات نقل العفش. كم تكلفة النقل وما هي الخدمات المتاحة؟" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="flex items-center bg-green-500 text-white px-6 py-3 rounded-lg hover:bg-green-600 transition-colors"

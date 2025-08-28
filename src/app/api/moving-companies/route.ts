@@ -9,7 +9,7 @@ const mockCompanies = [
     rating: 4.8,
     imageUrl: '/images/moving-companies/company1.jpg',
     services: ['نقل أثاث', 'فك وتركيب', 'تغليف'],
-    contactNumber: '0555555555',
+    contactNumber: '+966 54 365 4700',
     website: 'https://example.com'
   },
   {
@@ -19,7 +19,7 @@ const mockCompanies = [
     rating: 4.6,
     imageUrl: '/images/moving-companies/company2.jpg',
     services: ['نقل أثاث', 'تخزين', 'تغليف'],
-    contactNumber: '0566666666'
+    contactNumber: '+966 54 365 4700'
   },
   // Add more mock companies as needed
 ];

@@ -19,11 +19,11 @@ export default function CompanyPromoCard() {
             <div className="text-center mb-3">
               <h3 className="text-xl font-bold">البيت المثالى</h3>
               <div className="flex justify-center items-center mt-2 space-x-2 rtl:space-x-reverse">
-                <a href="tel:0583316102" className="flex items-center bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">
+                <a href="tel:+966543654700" className="flex items-center bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">
                   <PhoneIcon className="h-5 w-5 ml-1" />
                   <span>اتصل</span>
                 </a>
-                <a href="https://wa.me/966583316102" target="_blank" rel="noopener noreferrer" className="flex items-center bg-green-500 text-white px-4 py-2 rounded-full hover:bg-green-600 transition-colors">
+                <a href="https://wa.me/966543654700?text=السلام عليكم، أريد الاستفسار عن خدمات نقل العفش. كم تكلفة النقل وما هي الخدمات المتاحة؟" target="_blank" rel="noopener noreferrer" className="flex items-center bg-green-500 text-white px-4 py-2 rounded-full hover:bg-green-600 transition-colors">
                   <ChatBubbleLeftRightIcon className="h-5 w-5 ml-1" />
                   <span>واتساب</span>
                 </a>
@@ -33,7 +33,7 @@ export default function CompanyPromoCard() {
         </div>
         
         <a 
-          href="tel:0583316102" 
+          href="tel:+966543654700" 
           className="bg-yellow-400 hover:bg-yellow-500 text-primary font-bold py-3 px-6 rounded-full shadow-md transition-colors mt-2 flex items-center"
         >
           <span>احصل على تسعير مجاني الآن</span>

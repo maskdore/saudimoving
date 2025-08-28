@@ -5,6 +5,7 @@ import SessionProvider from "@/components/auth/SessionProvider";
 // import FloatingPricingButton from "@/components/ui/FloatingPricingButton";
 // تعطيل استيراد المكون مؤقتًا حتى يتم إنشاؤه
 import SimplePricingPopup from "@/components/ui/SimplePricingPopup";
+import WhatsAppFloat from "@/components/ui/WhatsAppFloat";
 
 // This helps Next.js understand how to statically generate pages
 export function generateStaticParams() {
@@ -93,6 +94,7 @@ export default function RootLayout({
           {children}
           {/* <FloatingPricingButton /> */}
           <SimplePricingPopup />
+          <WhatsAppFloat />
         </SessionProvider>
         
         {/* Initialize SheetDB API */}
